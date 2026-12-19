@@ -1,0 +1,150 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-11-17</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-11-17</h1><p class="lede">本期 5 篇，按阅读价值排序。</p><div class="metrics"><div><strong>5</strong>全文解读</div><div><strong>1</strong>优先团队</div><div><strong>2</strong>待重试</div></div><aside class="notice">本期部分任务未完成，错误和待重试论文已保留；以下仅展示已完成的全文解读。</aside><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>样本观察：核心证据多来自数值模型，需区分数值结果与硬件指标</h3><p>仅就当天样本看，多篇工作把核心证据放在数值模型上：可编程光子架构的目标拟合、重掺铒激光速率方程、CO光电离TDSE和ITO场-热FDTD，均未给出相应硬件或实验统计。阅读时应把拟合误差、相图与条纹对比度同插损、保真度、器件指标分开，并检查模型参数的不确定性与实验外推边界。</p><div class="sources"><a href="#paper-2611.21582">基于酉块的模块化可编程光子学</a> · <a href="#paper-2611.21893">重掺铒光纤激光器速率方程的微观修正</a> · <a href="#paper-2611.22114">亚周期激光脉冲驱动极性分子CO的后向散射光电子全息</a> · <a href="#paper-2611.22306">透明导电氧化物中的带内与带间光学非线性</a></div></article><article class="trend"><h3>样本观察：掺铒光纤增益补偿与离子对失稳是相干光源的共同约束</h3><p>仅就当天样本看，掺铒光纤同时出现在有源环形电光梳与重掺光纤激光器建模中：前者用腔内增益补偿损耗以维持宽带低重频梳，后者表明离子对合作上转换可触发自脉冲。两篇都提示增益设计不能只看增益谱，还需评估掺杂与泵浦窗口以及热、重频失配等稳定性边界；该观察只基于两篇样本推断。</p><div class="sources"><a href="#paper-2611.22348">增益辅助电光光纤环形谐振腔实现双光梳光谱测量</a> · <a href="#paper-2611.21893">重掺铒光纤激光器速率方程的微观修正</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2611.21582">基于酉块的模块化可编程光子学</a><span>提出K×R砖墙式酉块可编程光子架构，证明R=2K实现U(KN)通用变换并可容忍每块省略一层相位层（纯数值）。 </span></li><li><a href="#paper-2611.22348">增益辅助电光光纤环形谐振腔实现双光梳光谱测量</a><span>全光纤增益辅助电光环形腔（单相位调制器）产生 20-dB 带宽 1.8 THz、重频 5→0.2 GHz 可调的双光梳，无主动稳频拍频线宽约 2 Hz，2 μs 单次读取 FBG 透射谱。 </span></li><li><a href="#paper-2611.21893">重掺铒光纤激光器速率方程的微观修正</a><span>用Lindblad主方程从微观推导重掺铒光纤激光器速率方程，解释离子对合作上转换如何诱发自脉冲并给出参数相图。 </span></li><li><a href="#paper-2611.22114">亚周期激光脉冲驱动极性分子CO的后向散射光电子全息</a><span>用二维TDSE仿真显示，半周期脉冲可把CO分子光电子动量分布中的前向散射、后向散射全息条纹分开辨认，且BSH对取向与CEP平均较稳健、并随核间距系统移动。 </span></li><li><a href="#paper-2611.22306">透明导电氧化物中的带内与带间光学非线性</a><span>用FDTD耦合双温电子模型并加入Kerr与三光子吸收，定量表明ITO在1 TW/cm²飞秒泵浦下带内热光非线性远强于带间效应。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2611.21582" data-search="Modular Programmable Photonics with Unitary Tiles 基于酉块的模块化可编程光子学 University of Rochester University of Rochester optical_design">
+<div class="paper-meta"><span class="pill">University of Rochester</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>基于酉块的模块化可编程光子学</h3><a class="original" href="https://arxiv.org/abs/2611.21582" target="_blank" rel="noopener noreferrer">Modular Programmable Photonics with Unitary Tiles ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-11-16（UTC）</p><p class="reason">读完可判断是否用砖墙模块化拓扑替代MZI网格或单一大阵列，并了解其参数容错边界与数值收敛水平。</p>
+<h4>研究问题</h4><p>可编程光子处理器需在大量光学模式上实现任意酉变换，但2×2 MZI网格随端口数增加而累积耦合器数量、插损和制备误差，单一大端口交错阵列的耦合长度与全局优化难度也会上升。论文要回答如何用局部多端口混合模块拼成可扩展架构，并确定实现全局U(KN)通用变换所需的临界列深度与可容忍的局域参数缺失。</p><h4>核心方法</h4><p>提出K行、R列的砖墙式模块化架构：每个偶数N端口tile由M+1层固定倏逝多端口混合器F与M层可编程相移P交错组成，取M=N+1；奇数列含K个对齐tile，偶数列仅K−1个tile并纵向错位N/2端口。作者用子空间block-QR消元证明全局通用性，进行逐列有效参数维度计数并给出tile参数缺失上限；对200个Haar随机目标用L-BFGS-B做数值拟合，同时区分理想tile与物理相位栈实现。</p>
+<h4>实验结果</h4><ul><li>作者用子空间block-QR消元证明并在数值上验证：该砖墙架构在临界列深度Rcrit=2K处出现明确的全局通用性转变，可实现任意U(KN)目标。</li><li>有效参数维度计数显示，R=2K时D_eff(2K)=K^2N^2=dim_R U(KN)，即参数量恰好达到全局酉群维度。</li><li>对Haar随机目标的数值拟合显示，在R=2K处中位重构误差出现2.5–5个数量级的陡降，且该转变与N基本无关。</li><li>当N≥4、K≥2且R=2K时，每个tile可至少省略一整层相位层，仍不失去全局U(KN)通用性。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>该架构把全局KN端口混合拆成N端口局部tile，使每层倏逝耦合限制在N个通道内；对大端口可编程光子芯片的版图分区和耦合长度控制有参考价值，但需接受列数与错位布线开销（临界列深Rcrit=2K）。</li><li>局部tile不必完全参数完备：在满足块消元所需局部参数下限的前提下，可通过省去相位层或容忍部分相移器失效，并增加总tile/列数来补偿；这适合做容错版图设计，但应先用小N tile验证补偿余量。</li><li>论文的10^-8–10^-4误差均为数值目标拟合结果，不能等同于物理芯片插损或硬件保真度；迁移到实际波导平台前，应把相移误差、热串扰、插损和校准流程单独纳入测试计划。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文只给出理论证明与数值目标拟合，未展示芯片制备或实验测得的插损、相移误差、串扰、热稳定性与闭环校准结果；重构误差不能直接当成硬件保真度或插损指标。</li><li>相位层省略的容忍有边界：M=N−2时测试配置均欠定，M=N−1时中位误差退化到约−4.0至−4.8，且大规模（N=8,K=5）数值平台约10^-4；实际大端口优化的精度与收敛性仍需评估。</li></ul></article><article class="paper" id="paper-2611.22348" data-search="Dual-Comb Spectrometry Enabled by Gain-Assisted Electro-Optic Fiber Ring Resonators 增益辅助电光光纤环形谐振腔实现双光梳光谱测量 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>增益辅助电光光纤环形谐振腔实现双光梳光谱测量</h3><a class="original" href="https://arxiv.org/abs/2611.22348" target="_blank" rel="noopener noreferrer">Dual-Comb Spectrometry Enabled by Gain-Assisted Electro-Optic Fiber Ring Resonators ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-17（UTC）</p><p class="reason">能看清如何用腔内增益补偿绕开被动 EO 梳“低重频即带宽坍塌”的限制，并拿到免主动稳频双梳的相干性、温控与 FSR–frep 失配公差等可直接转化为指标的工程窗口。</p>
+<h4>研究问题</h4><p>锁模双梳的重频受腔长限制难以大范围调谐，维持两梳互相干通常需复杂稳频或后处理；电光梳重频由 RF 驱动决定、互相干好，但单次调制带宽受调制深度限制，而被动谐振腔 20-dB 带宽随基频重频近似平方下降（∝ frep²/κ），低重频时带宽显著坍塌。论文要解决：如何在全光纤、简化操作下同时获得宽带、宽范围可调重频与免主动稳频的相干双梳。</p><h4>核心方法</h4><p>两只光纤环形腔共用同一 CW 种子激光（ID Photonics CoBrite DX1，典型线宽 10 kHz），腔内置掺铒增益光纤与单个相位调制器（PM）；每圈调制产生边带，注入载波与腔本征模重合且重频取 FSR 的 N 次谐波（frep = N×FSR）时边带相干叠加；腔内掺铒增益补偿环程损耗，使多次相干调制级联持续，从而在低重频下仍保持平顶光谱；两腔重频差 Δfrep ≈ |N2·FSR2 − N1·FSR1|。梳输出经光纤放大器放大（100 mW，进一步可达 1.4 W）与脉冲压缩，再由平衡探测器多外差探测，两路 RF 驱动源锁定于同一铷钟；未采用主动腔长或频率反馈。</p>
+<h4>实验结果</h4><ul><li>单环输出光谱覆盖 1555–1580 nm，在 0.02 nm 分辨率 OSA 下 −20 dB 带宽为 15 nm（约 1.8 THz），呈平滑近平顶包络。</li><li>通过选择腔 FSR 的连续谐波阶次，frep 从约 5 GHz 降至 0.2 GHz（25 倍变化）时频谱仅逐渐收窄，−20 dB 带宽仍保持在 10–20 nm。</li><li>两腔工作于 4926.34 与 4930.15 MHz（Δfrep = 3.81 MHz），多外差拍频线宽约 2 Hz（达傅里叶变换极限），无主动稳频时互相干维持近 1 s；拍频间隔对应时域干涉图循环约 0.26 μs。</li><li>以非对称双梳方案在 2 μs 内获得梳线分辨的 FBG 透射谱（梳线间隔 4.9 GHz/40 pm），与 40 pm 分辨率 OSA 参考谱一致，并可按单双梳周期（262.47 ns）连续单次监测。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>若指标要求“低重频（高光谱分辨率）+ 快刷新 + 平坦宽谱”，应优先考虑有源重循环腔（腔内增益补偿损耗 + 单个相位调制器），而不是继续堆叠强度/相位调制级数或定制微波波形：本方案单 PM 即给出 −20 dB 10–20 nm 带宽，重频 5→0.2 GHz 可调且消光比 &gt;75 dB、脉冲自相关 705 fs（对应变换极限 633 fs，比值 1.11）。代价是把设计难点从微波/调制链转移到环形腔温控与 FSR–frep 失配窗口；适用前提是增益谱能覆盖目标波段。</li><li>多外差/双梳系统的互相干可以首先在架构层面解决：两路梳共享同一 CW 种子、RF 驱动共用同一时基，即可在无主动稳频下获得约 2 Hz 拍频线宽与近 1 s 相干时间；相位噪声在 &lt;100 kHz 偏频处跟随 RF 源，&gt;1 MHz 处接近 −135 dBc/Hz，说明噪声预算主要由 RF 源与探测/放大链（ASE、探测器噪声）决定，改善时基和降低探测噪声比增加腔长反馈更有效。可迁移到双光梳测距、双通道相干传感等需免锁相的场合。</li><li>带宽预算应尽量放在腔内调制（相干积累）而非腔外非线性展宽：本文 1.8 THz 为腔内有源梳直接带宽且保持 2 Hz 拍频线宽；而 1.4 W 放大、260 fs 压缩后经 1 m HNLF 展宽到 1150–1950 nm 属腔外超连续，论文在对比中明确排除使用额外非线性介质的系统，理由是此类非线性通常劣化梳相干性。对相干性敏感的测量应优先腔内有源方案，超连续仅用于对相位/相干不敏感的场合。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>光谱覆盖受掺铒增益谱限制（实测 1555–1580 nm）；论文指出需 Raman 或光参量放大等替代增益才能扩展到其他波段，且未给出其他波段的实测数据。</li><li>frep 上限 5 GHz 受所用信号发生器带宽限制（相位调制器带宽 20 GHz 未用满）；FSR–frep 失配区间存在谱塌缩（自激振荡），手触光纤即扰动频谱，需控温（22–25 °C 内谱形变化 &lt;2 nm，120 min 内 20-dB 宽度起伏 &lt;1.3 nm）；无主动稳频时互相干约 1 s。</li><li>分析者判断：光谱应用演示只有 FBG 透射谱（40 pm 梳线间隔），未做气体/分子吸收谱或长时间（分钟以上）DCS 稳定性统计，也未报告 M²、强度噪声等完整激光指标；从 1 s 相干走向现场长期运行仍需工程化验证。</li></ul></article><article class="paper" id="paper-2611.21893" data-search="A microscopic revision of the rate equations of a heavily erbium-doped fiber laser 重掺铒光纤激光器速率方程的微观修正 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>重掺铒光纤激光器速率方程的微观修正</h3><a class="original" href="https://arxiv.org/abs/2611.21893" target="_blank" rel="noopener noreferrer">A microscopic revision of the rate equations of a heavily erbium-doped fiber laser ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-16（UTC）</p><p class="reason">读完可判断重掺EDFL自脉冲建模中哪些参数不可随意拟合、自发辐射项为何必须保留，以及该模型距实验定量预测的差距。</p>
+<h4>研究问题</h4><p>重掺铒光纤激光器中的离子对会引发合作上转换和自脉冲，但传统速率方程依赖经验参数，尤其配对截面比 y 常需拟合到约0.2，缺乏微观来源；同时，自发辐射项对脉冲间隔光子数下限和周期的影响也不清楚。</p><h4>核心方法</h4><p>作者将孤立Er3+视为有效二能级，将离子对建模为含Förster偶极耦合的两离子系统：合作上转换以|ee&gt;→|eg/ge&gt;的耗散跃迁率γu表示，并区分对称与反对称腔耦合通道。在强退相干极限下绝热消去快变量，作平均场分解和系综平均，得到腔内光子数、孤立离子反转与配对态布居的闭合速率方程；再用ln n变换和边值法求极限环，扫描泵浦率、γu与配对比例。</p>
+<h4>实验结果</h4><ul><li>在强退相干极限下，系综平均后的离子对–腔耦合等于两个独立离子贡献之和，不含Dicke超辐射或亚辐射项。</li><li>数值模型显示系统稳态失稳并出现自脉冲。</li><li>模型预测自脉冲出现在χp,crit≈10^-3，远小于文献中的实验估计；作者称该相图刻画的是当前有效模型而非实验定量预测。</li><li>自发辐射源项虽远小于其他速率，却构成脉冲间光子数下限；关闭该项后光子数极小值逐步下降、振荡周期增大。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>若沿用Sanchez型经验速率方程，应注意其拟合的y≈0.2与本文微观推导的y=2相差一个量级，且论文认为不能靠重定义y消除；工程拟合中的配对截面比宜视为有效参数，而非直接解释为离子对物理截面。</li><li>对高掺EDFL的CW稳定工作点，配对比例χp和上转换率γu共同决定自脉冲边界；由于模型χp,crit≈10^-3远低于实验估计，实际选泵浦窗口需留裕量并用实测脉冲阈值反标定。</li><li>自脉冲时域仿真应保留自发辐射源项，即使其速率比主流项小数个量级；否则脉冲间光子数会持续下降并拉长周期，导致周期和阈值预测失真。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>本文为单模、强退相干、平均场近似下的理论/数值研究，未给出光纤激光器实验验证；作者明确指出所给(γu,χp)相图刻画的是当前有效模型，而非实验定量预测。</li><li>模型预测χp,crit≈10^-3远低于约0.1的实验估计，且未纳入γu宽分布、非均匀耦合或更复杂离子聚集体，因此不能定量复现自脉冲阈值。</li></ul></article><article class="paper" id="paper-2611.22114" data-search="Backward-scattering photoelectron holography of a polar molecule driven by a sub-cycle laser pulse 亚周期激光脉冲驱动极性分子CO的后向散射光电子全息 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>亚周期激光脉冲驱动极性分子CO的后向散射光电子全息</h3><a class="original" href="https://arxiv.org/abs/2611.22114" target="_blank" rel="noopener noreferrer">Backward-scattering photoelectron holography of a polar molecule driven by a sub-cycle laser pulse ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-17（UTC）</p><p class="reason">读完可知道亚周期驱动下BSH条纹在分子取向和CEP平均后仍可分辨，以及CE P正负偏离与核间距变化如何改变条纹位置——是否值得复用该条纹判读框架，值得扫读判断。</p>
+<h4>研究问题</h4><p>强场光电子全息（SPH）在少周期或多周期脉冲驱动时，前向散射全息（FSH）、后向散射全息（BSH）与非全息时间双缝（TDS）干涉同时叠加在光电子动量分布（PMD）中，难以分离结构敏感特征。本文针对极性CO分子，研究亚周期脉冲能否把FSH与BSH区分开，并检验BSH对分子取向、取向平均、载波包络相位（CEP）及其平均、以及核间距的依赖，以评估其作为分子结构探针的可行性。</p><h4>核心方法</h4><p>采用二维含时薛定谔方程（2D-TDSE）数值仿真：单主动电子近似、偶极近似、长度规范，劈裂算符实时演化，波函数分裂后转入速度规范并按Volkov解析传播到末态，PMD先算在分子坐标系再旋转到实验室坐标系。CO势函数含O、C核的内外有效电荷及屏蔽、软化参数（Ip=0.52 a.u.）；核间距R与软化参数a0可用于保持Ip不变地扫描几何。驱动场用亚周期脉冲光束（SCPB）模型（复源点法中高斯包络+时间导数修正项），λ=800 nm、峰值强度2×10^14 W/cm²、强度包络FWHM=0.5T0、CEP默认0°、Keldysh参数γ&lt;1、脉冲总时长3T0、脉冲结束后再传播4T0；网格±200 a.u.、Δx=Δy=0.2 a.u.、Δt=0.05 a.u.。另用经典轨迹模型按四分之一周期（QC）区分FSH、TDS与BSH路径，并对取向分布做加权平均、对CEP区间求平均。</p>
+<h4>实验结果</h4><ul><li>半周期脉冲下PMD呈现可分辨的两类结构：px&gt;0为蛛腿状FSH，px&lt;0为弯弧状BSH；经典轨迹分析显示竞争性的O侧电离FSH/TDS路径因场致修饰被强烈抑制，而BSH由C侧两个强QC内的直接波包与后向散射波包相干叠加主导。</li><li>BSH峰位在θ=30°、45°、60°范围内几乎不变（沿py=0提取），而可见度随θ增大系统提高；与之对比，FSH条纹位置随取向明显平移，与θ=45°时电离区电子密度横向位移约y=−2.5 a.u.（x=−10 a.u.处）一致。</li><li>对角分布均匀平均（α=β=0）后BSH条纹仍以可观对比度存在，而蛛腿状FSH基本被抹平；取向分布从⟨cos²θ⟩≈0.72、⟨cosθ⟩=0增至⟨cos²θ⟩≈0.76/⟨cosθ⟩≈0.60再到⟨cos²θ⟩≈0.81/⟨cosθ⟩≈0.83时BSH对比度提升并趋于饱和。</li><li>θ=45°时BSH可见度依赖CEP：CEP=30°仍清晰，负CEP（−15°、−30°）下逐渐被FSH掩盖；在[0°,60°]区间CEP平均后条纹保持较好对比度，[−30°,30°]区间仍有但略降，且CEP平均区间越宽对比度越低。</li><li>固定θ=45°、保持Ip=0.52 a.u.（R=2.5和3.0 a.u.时a0分别取0.76和0.79）扫描R=2.1/2.5/3.0 a.u.，BSH极小值随R增大向更大|px|移动，相邻极小间距随|px|增大而减小，且R越大间距越小、相对位移越大。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>若在实验装置上用亚周期脉冲做后向散射全息测量，可将脉冲CEP工作点偏置到约+10°~20°并控制漂移区间（避免较长负CEP区间），因为正CEP下BSH与FSH的对比度竞争最有利；CEP锁定指标应以“BSH条纹对比度可辨”而非“CEP绝对值稳定”为目标来定，宽度过大的平均区间会按作者数据逐步抹平条纹。该结论仅基于2D-TDSE、800 nm/2×10^14 W/cm²、τ=0.5T0条件，迁移到其他波长/强度需重算。</li><li>在定向/准直不完善的分子气束实验中，可优先把BSH极小值位置作为结构观测量（峰位对θ不敏感、均匀取向平均后仍可辨、且随核间距R单调移动），而把取向敏感位移的FSH条纹当作取向标定通道；这提示探测端应能以高动量分辨沿py=0提取线切以读取极小位置。</li><li>该文的对平均处理是可复用的数据处理流程：对取向按W(θ)∝exp[αcos²θ+βcosθ]加权平均（α控制对齐、β控制首尾取向）、对CEP按区间积分平均，可用同一套平均流程评估现有实验条纹在非理想取向与CEP抖动下的存活度。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>全部结果为二维TDSE+单主动电子近似、偶极平面波极限下的理论仿真，无实验测量，也未给出任何器件或整机指标。</li><li>作者指出实验中还存在聚焦体积平均（focal-volume averaging）与强度空间分布导致的路径权重改变，可能进一步降低条纹可见度，本文未计入该效应；且提到CEP稳定的亚周期脉冲实验产生仍有挑战。</li><li>仅覆盖CO的2D共面取向分布与有限CEP区间（[0°,60°]、[−30°,30°]），核间距扫描仅三个取值（2.1、2.5、3.0 a.u.），未给出可反演核间距的定量标定曲线。</li></ul></article><article class="paper" id="paper-2611.22306" data-search="Intraband vs. interband optical nonlinearities of transparent conducting oxides 透明导电氧化物中的带内与带间光学非线性 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★☆☆☆</span></div>
+<h3>透明导电氧化物中的带内与带间光学非线性</h3><a class="original" href="https://arxiv.org/abs/2611.22306" target="_blank" rel="noopener noreferrer">Intraband vs. interband optical nonlinearities of transparent conducting oxides ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-17（UTC）</p><p class="reason">只需知道结论：ITO在近红外ENZ波段的强非线性主要来自带内热光（累积、非瞬时），带间Kerr与多光子项弱1–2个量级以上，且热效应累积使时变光子晶体难以实现。</p>
+<h4>研究问题</h4><p>近期实验在单周期、TW/cm²量级飞秒泵浦的ITO薄膜上观察到探测透射率快速下降、随后转为慢衰减等复杂动力学，与仅考虑导带电子的密度矩阵模型不符；有工作提出带间Kerr、多光子吸收乃至高次谐波吸收等解释。需要在一个同时包含场与温度空间非均匀性、且带内参数由微观模型严格给出的框架下，定量比较带内热光与带间各机制的相对贡献。</p><h4>核心方法</h4><p>对310 nm厚ITO/玻璃衬底作一维时空FDTD（Yee交错网格、4阶Runge-Kutta），Drude电流方程中ω_p(T_e)与γ_D(T_e,T_ph)由Kane非抛物导带Lindhard积分数值求得并插值（ε∞=3.99、ω_p=3.07e15 rad/s、γ_D=1.29e14 s⁻¹，ℰ_F=1.34 eV、n_e=1.13e21 cm⁻³），Poynting定理给出吸收功率并作为双温热源，实现场-温度双向耦合；再叠加带间Kerr项（χ_b^(3)取估计值1e-19 m²/V²，人为放大10倍）与三光子吸收（β3≈4e-27 m³/W²，阈值ℏω_inter≈4.5 eV故至少需3光子；含J_3PA、自由载流子增殖与余能加热三项）。入射泵浦800 nm/6 fs FWHM/1 TW/cm²，探测1200 nm/44 fs，近正入射θ_i=0°。</p>
+<h4>实验结果</h4><ul><li>纯热光机制下，1 TW/cm²泵浦使电子温度上升数千度，有效等离子频率下降约20%，电子碰撞率大幅增大；T/R/A随泵浦-探测延迟变化约10–30%，热光变化在泵浦脉宽尺度建立、在更长的e-ph耦合主导尺度弛豫，且无快速振荡特征。</li><li>即便把Kerr系数人为夸大10倍，使Δε_Kerr≈6χ_b^(3)E²≈0.5与热光效应可比，1 TW/cm²下透射率相对纯热光情形仅变化约1.65%、反射率约0.21%，即分别小约5倍与50倍；作者指出若要解释文献中的快速特征，ITO的χ^(3)需比该已夸大10倍的取值再高一个量级以上。</li><li>3PA对透射率、反射率、吸收率的影响为O(1e-4)量级，比Kerr更小；原因是3PA处在带间跃迁光谱阈值附近，且其三项效应（非线性电流、加热、过量自由载流子）对介电常数的贡献符号相反、部分抵消，再降低约一个数量级。0.5 TW/cm²下透射率变化仅降到4倍而非强度减半对应的8倍，说明不能对更高强度做简单外推。</li><li>线性区校验：探测场动力学与Fresnel反射/透射理论一致，相对误差不超过百分之一以内（a fraction of a percent）。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>在ITO等TCO上做时间折射/时变光子晶体或超快全光调制，主导机制是吸收后累积的热光效应而非瞬时带间非线性，因此重复频率与损伤阈值将成为硬约束（原文结论：仅极低重频才能避免超过损伤阈值）。光学系统设计时应把热积累与冷却时间纳入工作点选择，而不是只按单脉冲强度优化。</li><li>解读泵浦-探测数据时，ΔT/ΔR的快速特征不宜直接归因于Kerr或多光子；由于吸收率A依赖泵浦-探测延迟，透射率与反射率峰值不一定同位，做特征定位前需检查这一时序错位，并用泵浦-探测交叉偏振等方式隔离衬底Kerr贡献。</li><li>热光非线性强度对η中e-ph与e-e贡献比例（Umklapp权重）敏感，而带间χ^(3)、β3只能借用相近宽禁带半导体的测量值，因此这类数值分析适合判断机制的相对量级与定性结论，不适合直接当成器件指标预测；涉及具体薄膜时应先自行标定。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>模型为一维、无实验验证：忽略扩散与弹道热输运、TCO强非局域性、受激辐射与激发态吸收、相干波混频与二阶/高次谐波过程；极高温度下Sommerfeld展开失效（有效范围约2000–3000 K），当γ_D可与ω_p比拟时插值近似也会失效。</li><li>带间系数缺可靠依据：χ_b^(3)与β3均借用ZnO/ZnS等相近宽禁带半导体的测量值并做放大估计，e-ph/e-e权重未知，作者明确承认这使热光非线性强度存在定量不确定性；此外未含价带非热动力学，无法判定碰撞电离与俄歇复合孰为主导。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>专题：掺铒光纤增益补偿与离子对自脉冲的工程边界</h3><p>围绕掺铒光纤的增益可用性有两条样本路线。路线A为共种子双环形腔，腔内掺铒增益补偿环程损耗，并配合单个相位调制器与FSR谐波选频，单环1555–1580 nm、−20 dB带宽约15 nm；frep从5降至0.2 GHz时仍保持10–20 nm。其窗口受温漂与FSR–frep失配限制：22–25 °C谱形变化&lt;2 nm，失配区可出现自激坍缩，无主动稳频时梳间相干约1 s。路线B针对重掺Er光纤激光器，以离子对合作上转换率γu和配对比例χp解释自脉冲，模型预测χp,crit≈10^-3，但实验估计约0.1，且自发辐射源项必须保留；作者明确该相图并非实验定量预测。两者都涉及增益与反转水平，但器件结构、掺杂条件和验证层级不同，不能直接互换参数。工程上（推断）宜先用实测自脉冲阈值反标定掺杂和泵浦窗口，在环形腔中避开FSR–frep失配区并做温控；高掺增益段先做稳定性筛选，再进入宽带梳设计，数值相图只作裕量扫描而非签核指标。</p><div class="sources"><a href="#paper-2611.22348">增益辅助电光光纤环形谐振腔实现双光梳光谱测量</a> · <a href="#paper-2611.21893">重掺铒光纤激光器速率方程的微观修正</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>
