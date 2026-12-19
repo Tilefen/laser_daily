@@ -1,0 +1,118 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-11-26</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-11-26</h1><p class="lede">本期 1 篇，按阅读价值排序。</p><div class="metrics"><div><strong>1</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><p class="muted">本期没有足够的跨论文证据生成趋势判断。</p></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2611.36949">极简仿生计算全景成像</a><span>单镜折反+微通道阵列+PIENet实现360°×(40°–95°)全景成像，1英寸靶面3K、总长14 mm。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2611.36949" data-search="Minimalist Biomimetic Computational Panoramic Imaging 极简仿生计算全景成像 Zhejiang University Zhejiang University vision">
+<div class="paper-meta"><span class="pill">Zhejiang University</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>极简仿生计算全景成像</h3><a class="original" href="https://arxiv.org/abs/2611.36949" target="_blank" rel="noopener noreferrer">Minimalist Biomimetic Computational Panoramic Imaging ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-11-27（UTC）</p><p class="reason">读完可了解如何用微通道角滤波和计算恢复，把传统7–11片全景镜头压缩为单镜折反架构，并掌握其F/#调控、杂散光抑制与像质代价。</p>
+<h4>研究问题</h4><p>传统全景环带成像为校正大视场Petzval场曲和离轴像差，通常需7–11片透镜及中继组，体积、重量和装调复杂度高，难以用于微型无人机/机器人；同时大视场折反结构易产生强杂散光，平面传感器难以兼顾大靶面高分辨率。</p><h4>核心方法</h4><p>受四眼鱼上下分区视觉启发，设计仅含一片折反全景透镜、微通道玻璃阵列和图像传感器的架构：透镜S1增透、S2/S3反射、S4镀红外截止膜；以镜内离轴“虚拟孔径光阑”作为像差优化变量，并把像方设计为远心，使同一NA微通道约束各视场光束。微通道阵列同时吸收非成像光、替代保护玻璃与红外滤片；后接PIENet，用Zemax PSF卷积及实测固定图案噪声构造退化对，结合VQGAN高质量先验恢复图像。还比较平面/曲面/非直通道及球面/非球面共7种方案，给出F/2.8非球面设计；相对传统方案总长缩短82%、重量降低&gt;81%。</p>
+<h4>实验结果</h4><ul><li>LSF球面单镜原型：焦距3.7 mm、单片透镜重19.8 g、系统总长14 mm，透镜尺寸约硬币大小；对应360°×(40°–95°)半视场环带。</li><li>微通道阵列可直接设定系统F/#：NA 0.10对应LSF的F/5.3；实测厚度0.21/0.28/0.52 mm均大于理论值，使实际F/#略大、PSF略小。</li><li>在1英寸靶面上，环形图像横向直径占3086个传感器像素，即文中“3K分辨率”口径；文章另称有效环形区域约22.6 MP。</li><li>经棋盘格SFR测试，PIENet使整体及子视场MTF曲线下面积接近翻倍；SAM2分割的Mask Quality由80.07升至90.81、Threshold Stability由48.03升至81.68。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>微通道玻璃阵列把“像方NA限制+杂散光吸收+替代保护玻璃/IR滤片”合并为一个无源件，适合空间受限的大视场折反系统；但通道厚度/孔径加工公差会改变实际F/#与PSF，需在装调前标定。</li><li>镜内离轴虚拟孔径可替代实体光阑，把孔径偏心和主光线落点纳入像差优化；若配合像方远心，可让同一NA微通道服务不同视场，减少中继组和系统长度。</li><li>在少镜片条件下，将残余像差和固定图案噪声显式建模并交由生成式恢复，可提升MTF并改善下游视频目标分割；该路线适合机器视觉感知，若用于计量或高保真检测，需警惕生成式先验引入伪纹理。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>原文明确当前系统仍需算法消除畸变（表2中F/2.8非球面LASF的f-θ畸变为-44.3%），且360°×(40°–95°)环带视场的中心θ&lt;40°为盲区（E14、E16、E17）。</li><li>实际制作与验证仅限LSF球面单镜、3种NA微通道传感器和金属镜筒；F/2.8非球面、其余架构及塑料注塑镜筒均为设计或未来工作，且不同F/#成像对照未针对该F/#重新做像差优化（E16、E24）。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>极简折反全景架构中“微通道角滤波+计算恢复”的光学—算法协同设计窗口</h3><p>本样本（仅一篇，属单样本观察，不作行业趋势外推）给出了一条压缩全景环带镜头片数的路线：单镜折反球面镜（S1增透、S2/S3反射、S4红外截止膜）配合微通道玻璃阵列，把像方NA限制、非成像光吸收、保护玻璃与IR滤片合并为一个无源件；同时以镜内离轴“虚拟孔径光阑”作为像差优化变量，并把像方设为远心，使同一NA微通道可服务360°×(40°–95°)各视场。球面LSF与F/2.8非球面是两种取向：前者以球面单镜换取工艺与成本窗口（总长14 mm、单镜约19.8 g），后者以非球面换取F/#与像质，但原文指出未针对该F/#重做像差优化，f-θ畸变仍达-44.3%，属设计而非实测。工艺窗口上，微通道实测厚度0.21/0.28/0.52 mm均大于理论值，使NA 0.10对应的F/5.3实际偏大、PSF偏小，提示通道厚度/孔径公差需在装调前标定。测试条件差异也值得注意：PIENet用Zemax直接积分PSF卷积叠加实测固定图案噪声构造退化对，SFR结果显示整体与子视场MTF曲线下面积近乎翻倍，但该增益建立在生成式先验之上。工程建议（推断）：面向空间受限的机器视觉感知，可选球面单镜+微通道+计算恢复，并接受中心θ&lt;40°盲区与算法消畸变；面向计量或高保真检测，应先按目标F/#独立做像差优化与畸变校正，再评估是否引入生成式先验，以免伪纹理影响判读。</p><div class="sources"><a href="#paper-2611.36949">极简仿生计算全景成像</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>
