@@ -1,0 +1,134 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-11-08</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-11-08</h1><p class="lede">本期 3 篇，按阅读价值排序。</p><div class="metrics"><div><strong>3</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>样本共同点：把关键光学性能拆解为“误差预算—标定—验证”的流程</h3><p>三篇样本都呈现一条“误差预算—标定—验证”主线：集成波导SPDC需要把几何公差映射到相位匹配、群延迟比与非线性重叠；宽视场偏振成像需要量化偏振片有效角的二维偏移；混合键合则把亚微米overlay与界面空洞视为良率瓶颈。这是基于当天样本的推断，不能外推为全行业趋势，但提示光学工程应把关键指标拆成可逐点、逐模处理的系统误差项，并在设计早期就预留可调自由度与验收判据。</p><div class="sources"><a href="#paper-2611.11086">无需周期极化的耦合波导中谱因子化SPDC的可达性判据</a> · <a href="#paper-2611.11159">宽视场偏振成像仪中偏振片角度的透视缩短效应</a> · <a href="#paper-2611.18713">超细间距混合键合的技术挑战</a></div></article><article class="trend"><h3>补偿重心从硬件转向模型与后处理</h3><p>三篇样本在补偿手段上都更依赖模型或数据处理，而非只靠硬件：AlN/TiO₂设计通过联合重调顶宽恢复|Δk₀|&lt;0.9 m⁻¹与ρ≈-0.902；PUNCH/WFI把透视缩短校正放进solpolpy处理管线；混合键合综述提出将X-ray CT、SAM、THz、光学或SEM数据送入统一AI引擎。该观察仅来自本日样本；其可迁移前提是残余畸变位移小、模型物理可解释，且稀缺陷场景需要合成数据扩增。</p><div class="sources"><a href="#paper-2611.11086">无需周期极化的耦合波导中谱因子化SPDC的可达性判据</a> · <a href="#paper-2611.11159">宽视场偏振成像仪中偏振片角度的透视缩短效应</a> · <a href="#paper-2611.18713">超细间距混合键合的技术挑战</a></div></article><article class="trend"><h3>解析近似与单模态判据不足以支撑最终决策</h3><p>三篇样本都提示简化模型只能用于筛选，不能替代最终验证：二模筛选给出的下支传播常数偏差约466 m⁻¹，已接近5 mm半高接收，隔离场近似不能替代全矢量相位匹配；宽视场偏振角需要工程样机星点图像实测拟合畸变；混合键合缺陷检测需要多模态融合并保持可解释性。基于样本的推断是：进入制造或验收前应保留独立求解器或实测标定的复核环节，并明确其限制条件。</p><div class="sources"><a href="#paper-2611.11086">无需周期极化的耦合波导中谱因子化SPDC的可达性判据</a> · <a href="#paper-2611.11159">宽视场偏振成像仪中偏振片角度的透视缩短效应</a> · <a href="#paper-2611.18713">超细间距混合键合的技术挑战</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2611.11086">无需周期极化的耦合波导中谱因子化SPDC的可达性判据</a><span>用相位闭合判据统一筛选无周期极化耦合波导的直接相位匹配、群延迟比与非线性参与，并给出AlN/TiO₂全矢量可行性设计。 </span></li><li><a href="#paper-2611.11159">宽视场偏振成像仪中偏振片角度的透视缩短效应</a><span>PUNCH/WFI超大视场使偏振片有效角产生视场相关偏移，提出几何映射与星点畸变联合标定及solpolpy后处理修正。 </span></li><li><a href="#paper-2611.18713">超细间距混合键合的技术挑战</a><span>综述超细间距混合键合的亚微米对准、表面平坦化、空洞控制与AI多模态缺陷检测，但无光学设计参数和AI量化指标。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2611.11086" data-search="A reachability criterion for spectrally factorable SPDC in coupled waveguides without periodic poling 无需周期极化的耦合波导中谱因子化SPDC的可达性判据 RMIT University RMIT University display">
+<div class="paper-meta"><span class="pill">RMIT University</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>无需周期极化的耦合波导中谱因子化SPDC的可达性判据</h3><a class="original" href="https://arxiv.org/abs/2611.11086" target="_blank" rel="noopener noreferrer">A reachability criterion for spectrally factorable SPDC in coupled waveguides without periodic poling ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-11-08（UTC）</p><p class="reason">读完可掌握相位闭合—参与度—延迟比联立约束的筛选方法，以及AlN/TiO₂恒截面耦合波导的全矢量指标和公差敏感性，判断该路线是否值得迁移到自己的非线性/集成光学平台。</p>
+<h4>研究问题</h4><p>无周期极化的SPDC需要在同一恒截面波导内同时满足直接相位匹配和合适的群速度关系，而耦合杂化在闭合相位失配时会同步固定主波导参与度与群延迟。如何在进入全矢量优化前筛选材料与模式对，并判断相位、延迟和可产出性是否能在同一分支上共存，是本文要解决的问题。</p><h4>核心方法</h4><p>建立非线性AlN主波导A与线性辅助波导B的二模耦合矩阵，在β*=βpA−βsA处施加相位闭合，得到u、主波导参与度fA=1/(1+u²)和延迟比ρ的关系；先做仅延迟筛选，再检查相位闭合选出的fA是否满足延迟目标。随后把可达ρ与B=L|Ds|σp/2映射为一阶Schmidt纯度图，并用COMSOL二维全矢量本征模在恒截面AlN/TiO₂横向梯形波导（450 nm间隙、5 mm长、775/1300/1919 nm）中寻找候选点，再用独立femwell求解器复核。</p>
+<h4>实验结果</h4><ul><li>二模推导表明相位闭合ΔAΔB=κ_i²固定u，并同步固定fA=1/(1+u²)与ρ=r−(mu²+2qu)/(1+u²)；因此仅按ρ做延迟筛选不足，必须检查相位闭合选中的参与度是否等于延迟所需参与度。</li><li>在均匀矩形互作用、高斯泵浦的一阶模型中，Schmidt纯度仅由可达ρ和B=L|Ds|σp/2决定；B=1的宽窗口计算给出P=0.806，接近均匀互作用在对称匹配附近的约0.81基准。</li><li>全矢量AlN/TiO₂恒截面可行性算例得到Ds=427.126 ps/m、Di=-384.145 ps/m、ρ=-0.899，即泵浦—闲频与泵浦—信号群延迟失配反号且接近对称目标。</li><li>同一AlN/TiO₂设计在5 mm、泵浦强度FWHM 0.375 THz时计算得到未滤波Schmidt纯度P=0.789，残余模给出K=1.267。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>设计流程应先用延迟对比度筛掉不可能达到目标ρ的材料/模式对，再要求相位闭合给出的fA等于延迟所需值；满足两条件后仍需全矢量本征模精修，因为两模约束直接决定可优化的自由度。</li><li>相位/延迟匹配要求把闲频模转移到辅助波导，这会降低主波导参与度；按|Γ|∝√fA、产率∝fA的估计存在产出代价。本文AlN/TiO₂设计仍给出|Γ|=2.77×10^-3 V²/W^3/2且d33项贡献99.989%，但优化时不能只看ρ。</li><li>这类杂化波导中几何误差会同时移动载频失配、延迟比和非线性重叠：±30 nm间隙或±20 nm顶宽变化使5 mm固定波长因子低于0.007，恢复Δk0=0不等于恢复ρ；TiO₂折射率偏±0.005时联合调两顶宽可恢复|Δk0|&lt;0.9 m^-1和ρ=-0.902，但属于设计阶段重调而非制造后调谐。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>全部结果为数值可行性分析：TiO₂色散为暂定模型，器件为恒截面5 mm结构，未制造或测量；损耗、接入模耦合和光子对产生率未做器件级表征，论文展望的沿程变间隙近理想高斯核也未计算。</li><li>二模筛选并非独立预测：由隔离场构造的耦合模可使AlN/TiO₂下支传播常数偏低约466 m^-1，已接近5 mm半高接收约5.6×10² m^-1；必须依赖全矢量计算，且一阶ρ=0高纯度区对高阶色散更敏感。</li></ul></article><article class="paper" id="paper-2611.11159" data-search="Foreshortening of Polarizer Angles in Wide Field Polarizing Imagers 宽视场偏振成像仪中偏振片角度的透视缩短效应 机构待核验 display">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>宽视场偏振成像仪中偏振片角度的透视缩短效应</h3><a class="original" href="https://arxiv.org/abs/2611.11159" target="_blank" rel="noopener noreferrer">Foreshortening of Polarizer Angles in Wide Field Polarizing Imagers ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-08（UTC）</p><p class="reason">可快速了解超大视场偏振成像的逐像元角度偏差建模、畸变与偏振角联合修正及误差量级，判断是否需要在自身偏振/宽视场系统中加入类似标定。</p>
+<h4>研究问题</h4><p>PUNCH宽视场偏振成像仪在40°级视场下，离轴像元看到的平面偏振片有效角度受投影缩短，且光学畸变改变光线落点；需量化其对偏振亮度与可测偏振域的影响，并给出事后校正方法。</p><h4>核心方法</h4><p>将平面偏振片在宽视场中的投影类比3D影院偏振，先用平面平行投影和球面天球映射计算各像元有效偏振角，得到-60°/0/+60° MZP三偏振片的二维角度偏差图；再以理想10%线偏振输入评估B、pB、pB′误差与偏振色域收缩。畸变用WFI工程样机540幅夜空星点图像迭代拟合指向与点畸变模型，并与几何偏差合成逐像元修正，最终在solpolpy中处理。</p>
+<h4>实验结果</h4><ul><li>几何估算表明，在WFI视场内，±60°偏振片有效角最大偏移±2.5°，0°偏振片最大约3.5°。</li><li>透视缩短使三偏振片反演的B、pB、pB′从视场中心到边缘出现约0.5%的系统变化。</li><li>WFI光学畸变位移小于10像素，大部分区域仅数像素，边缘最受影响。</li><li>透视缩短效应在solpolpy处理WFI数据时被校正。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>对最大对角视场超过50°的偏振成像系统，应把有效偏振角作为视场与畸变的二维函数逐像元标定；仅做常规平场/几何定标不足以约束强偏振目标的pB系统误差。</li><li>三偏振片MZP的角度偏移可类比RGB色域收缩：对弱偏振太阳光可忽略，但强偏振工业或显示偏振检测应逐像元修正有效轴角。</li><li>用地面星点/点源标定得到畸变模型并在数据处理管线中重映射，比空间硬件补偿更符合质量、功耗与空间认证约束；迁移前提是畸变位移较小且坐标参考框架可靠。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文明确说明该效应对PUNCH/WFI整体不显著，因为进入仪器的光为偏振与非偏振混合、总体弱偏振；对强偏振测量则重要。且受空间任务质量、功耗和认证约束，方案依赖地面事后校正而非硬件补偿。</li><li>（分析者判断）提供的文本未报告在轨端到端pB实测精度，几何近似与工程样机畸变拟合外推到其他偏振调制架构或强偏振目标前需独立验证。</li></ul></article><article class="paper" id="paper-2611.18713" data-search="Technical Challenges for Ultra Fine Pitch Hybrid Bonding 超细间距混合键合的技术挑战 机构待核验 vision">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★☆☆☆</span></div>
+<h3>超细间距混合键合的技术挑战</h3><a class="original" href="https://arxiv.org/abs/2611.18713" target="_blank" rel="noopener noreferrer">Technical Challenges for Ultra Fine Pitch Hybrid Bonding ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-07（UTC）</p><p class="reason">读完可了解混合键合对光学对准精度和在线缺陷检测的需求，但若寻找镜头/照明设计或激光指标，价值有限。</p>
+<h4>研究问题</h4><p>超细间距混合键合向单微米及以下间距推进时，亚微米/纳米级对准误差、CMP碟形与介质侵蚀、界面微空洞/边缘空洞和颗粒污染会直接造成开路或低良率；同时X-ray、SAM、THz、光学/SEM等无损检测在分辨率、吞吐和人工判读一致性上受限，需要可量化的在线缺陷检测与良率闭环。</p><h4>核心方法</h4><p>论文以IMAPS综述形式梳理混合键合从W2W到D2W的工艺与检测挑战：重点分析die厚度/翘曲与overlay耦合、光学对准与反馈台、CMP表面控制和界面空洞；用Besi Datacon 8800 Chameo比较Circle/Cross对准；提出将X-ray CT、SAM、THz、光学/SEM数据送入CNN/PINN/GAN共同引擎，形成良率模型并前馈修正键合。相对单模态人工判读，强调多模态融合与闭环控制。</p>
+<h4>实验结果</h4><ul><li>现代混合键合机依靠高分辨光学对准、现场计量和反馈控制台实现sub-50 nm放置精度；原文未给出该精度的具体测试条件、样本数或波长。</li><li>Besi Datacon 8800 Chameo键合机规格为&lt;200 nm overlay，支持100–300 mm host wafer，采用film frame取片。</li><li>两种对准方法对比中，Circle方式相对对比在x方向改善55 nm、y方向改善76 nm。</li><li>论文提出将X-ray CT、SAM、THz、光学或SEM数据送入共同深度学习引擎，对混合键合缺陷进行检测、分类和定量。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>对工业视觉/失效分析团队，X-ray CT、SAM、THz、光学/SEM各覆盖不同缺陷，单一模态不够；可借鉴物理约束网络（PINN）与GAN扩样，但验收要同时考虑缺陷样本稀缺和模型可解释性。</li><li>对精密光机设计者，D2W键合对准本质是高分辩光学fiducial识别、热漂移补偿与反馈台闭环；若设计类似设备，应把成像物镜/照明/热稳定性与放置精度纳入同一误差预算。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文为IMAPS综述/会议稿，未给出AI检测的mAP、准确率、延迟、数据集规模或盲测结果；闭环计量仍是框架性描述，非量产验证结果。</li><li>X-ray CT在亚微米特征下速度慢且受剂量限制，SAM图像受噪声、有限分辨率和细间距弱对比度影响；缺陷样本天然稀少，需GAN等合成数据扩增，且模型输出需可解释、物理可依据。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>设计阶段公差修正与事后标定：波导相位匹配与宽视场偏振投影的路线取舍</h3><p>两篇样本代表了系统误差的两类处理路线。2611.11086在5 mm恒截面AlN/TiO₂横向梯形波导中（约450 nm间隙、775/1300/1919 nm），用二维全矢量本征模做可行性设计：几何公差±30 nm间隙或±20 nm顶宽会使固定波长相位匹配因子降到0.007以下，联合重调两顶宽可恢复|Δk₀|&lt;0.9 m⁻¹与ρ≈-0.902，但这是设计阶段重调，并非制造后调谐；且结果全为数值分析，未制造、未测损耗与耦合。2611.11159面对对角视场超过50°的偏振成像仪，把平面偏振片投影缩短量化为视场函数：±60°片有效角偏移约±2.5°，0°片约±3.5°，透视缩短在视场内产生约0.5%系统变化；先用540幅夜空星点拟合畸变（位移小于10像素），再由solpolpy逐像元校正，因此对弱偏振太阳光不显著，仅在强偏振目标下重要。两路线差异在于误差是否破坏物理条件：相位失配与非线性重叠一旦偏离，不能靠数据重映射恢复，应在结构上保留可调几何自由度并控制公差；视场投影角是可确定的几何映射，适合事后逐像元重映射。工程建议（推断）：方案阶段同时定义可调量与验收指标，制造后用独立表征验证残余误差，而不要把后处理当作相位/重叠误差的补偿手段。</p><div class="sources"><a href="#paper-2611.11086">无需周期极化的耦合波导中谱因子化SPDC的可达性判据</a> · <a href="#paper-2611.11159">宽视场偏振成像仪中偏振片角度的透视缩短效应</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>
