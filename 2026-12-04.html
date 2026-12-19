@@ -1,0 +1,142 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-12-04</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-12-04</h1><p class="lede">本期 4 篇，按阅读价值排序。</p><div class="metrics"><div><strong>4</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>以计算校正换取大视场或高精度</h3><p>基于本日样本的观察：斜照明OCT用128个角度体积合成数字共聚焦，FPSS用Krylov迭代求解全矢量Maxwell以保留分步传播结构，微腔边带把电子能谱畸变转为二维重采样与解卷积。三者都把硬件难覆盖的自由度交给计算，并保留物理近似边界；这只是样本共性，不能外推为全行业趋势。</p><div class="sources"><a href="#paper-2612.07592">利用斜照明对活体人视网膜进行数字共聚焦成像</a> · <a href="#paper-2612.06209">从光束传播法到全矢量波动解：用于光学衍射层析与纳米光子的定点分步正向模型</a> · <a href="#paper-2612.07078">光子芯片赋能的计算机像差校正用于高性能电子能谱</a></div></article><article class="trend"><h3>误差解耦与最差条件评估成为共同验证重点</h3><p>基于当天样本推断：OCT先对非相干平均配准以区分运动与像差，再交替更新；FPSS区分偏振与反射误差，并改变参考介质虚部换取迭代成本；能谱方案分离确定能量映射与孔径展宽；显示方案分离预测眼相位与眼位残余并扫描最差相位。样本显示可信度取决于报告失效边界，而非仅报告最佳值。</p><div class="sources"><a href="#paper-2612.07592">利用斜照明对活体人视网膜进行数字共聚焦成像</a> · <a href="#paper-2612.06209">从光束传播法到全矢量波动解：用于光学衍射层析与纳米光子的定点分步正向模型</a> · <a href="#paper-2612.07078">光子芯片赋能的计算机像差校正用于高性能电子能谱</a> · <a href="#paper-2612.06718">眼动追踪自动立体显示的相位感知风险约束渲染</a></div></article><article class="trend"><h3>在线时延与内存仍是计算校正的工程瓶颈</h3><p>基于本日样本观察：OCT以1.3秒采集却需25分钟处理；FPSS的显存受Krylov基限制且随机超胞需热启动；能谱参考只能顺序采集、适合慢漂移；显示方案尚未评估候选求值与驱动切换成本。可见算法增益与实时部署间仍有距离，应把内存、迭代数与校准频率纳入系统指标。</p><div class="sources"><a href="#paper-2612.07592">利用斜照明对活体人视网膜进行数字共聚焦成像</a> · <a href="#paper-2612.06209">从光束传播法到全矢量波动解：用于光学衍射层析与纳米光子的定点分步正向模型</a> · <a href="#paper-2612.07078">光子芯片赋能的计算机像差校正用于高性能电子能谱</a> · <a href="#paper-2612.06718">眼动追踪自动立体显示的相位感知风险约束渲染</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2612.07592">利用斜照明对活体人视网膜进行数字共聚焦成像</a><span>全视场斜照明OCT通过角度分集和迭代配准解耦运动与像差，在1.3秒内合成5.5°视场的活体视网膜数字共聚焦体积。 </span></li><li><a href="#paper-2612.06209">从光束传播法到全矢量波动解：用于光学衍射层析与纳米光子的定点分步正向模型</a><span>把分步光束传播标架推广为全矢量、双向、含反射的精确Maxwell求解器，同一套代码可覆盖多切片、SSNP到全波解。 </span></li><li><a href="#paper-2612.07078">光子芯片赋能的计算机像差校正用于高性能电子能谱</a><span>Si3N4微腔把约125条光频边带印到120 keV电子束上，以二维频率参考和计算解卷积校正90°磁扇区能谱像差（仿真） </span></li><li><a href="#paper-2612.06718">眼动追踪自动立体显示的相位感知风险约束渲染</a><span>将预测眼位决定的光学相位与残余不确定度分离，用联合串扰/信号失效概率比较视差屏障显示的衰减函数；斜坡衰减提升最差相位残余容差并降低其相位间波动。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2612.07592" data-search="Digital confocal imaging of in vivo human retina using oblique illumination 利用斜照明对活体人视网膜进行数字共聚焦成像 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★★</span></div>
+<h3>利用斜照明对活体人视网膜进行数字共聚焦成像</h3><a class="original" href="https://arxiv.org/abs/2612.07592" target="_blank" rel="noopener noreferrer">Digital confocal imaging of in vivo human retina using oblique illumination ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-04（UTC）</p><p class="reason">读完可掌握无硬件AO下实现大视场、深度一致共聚焦的采集与后处理思路，以及运动—像差简并的工程化解法。</p>
+<h4>研究问题</h4><p>活体视网膜共聚焦OCT受物理针孔、景深和等晕区限制，只能在局部视场与深度达到衍射极限；硬件自适应光学增加系统复杂度且校正自由度有限，计算AO又难在活体运动下精确估计全视场像差。论文要解决：能否用斜照明全视场OCT采集冗余数据，联合校正运动与像差并合成数字共聚焦三维体积。</p><h4>核心方法</h4><p>搭建马赫-曾德尔全视场傅里叶域OCT，振镜经4f中继成像到视网膜，以不同倾斜角照明；每个受试者1.3 s内采集128个体积，照明角按Fermat螺旋分布。对每个深度取横向傅里叶“孔径场”，用交替最小二乘联合估计输入/输出光瞳与样品谱，将多角度场相干合成数字共聚焦体积；针对二次相位像差与横向运动不可区分，先配准到非相干平均，再与像差校正交替迭代，并做深度重聚焦、调节校正、相位匹配和局部优化。</p>
+<h4>实验结果</h4><ul><li>在体成像覆盖5.5°×5.5°视场，像差校正扩展到数百个等晕区，使用超过百万个校正自由度。</li><li>每个受试者以128个不同照明角度体积在1.3 s内完成采集，振镜按Fermat螺旋图案扫描。</li><li>局部优化数字共聚焦图像可分辨中心凹0°处锥细胞，单细胞约2.5 µm。</li><li>数字共聚焦可将强度PSF的FWHM较常规共聚焦系统窄16%。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>联合估计输入/输出光瞳依赖多角度照明带来的孔径场重叠冗余；在具有角度分集或合成孔径的相干成像中，可用交替最小二乘分离照明与探测波前，但必须先消除运动与二次相位的简并并保证相位稳定。</li><li>当不同角度图像的散斑位移会把离焦/像散误判为样品运动时，先对非相干平均图配准可绕开歧义；该预处理适合任何存在样品运动与二次相位耦合的角度分集系统。</li><li>数字共聚焦的相干传递函数可通过加权展平进一步压窄PSF，但完全展平会放大旁瓣和噪声；实际系统应把CTF展平程度作为分辨率—噪声折中参数（文中影像使用γ=0.5）。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>全流程在128GB RAM与NVIDIA RTX 4090（24GB VRAM）上仍需25分钟（从读入数据到最终局部优化共聚焦体积），而采集仅1.3 s，尚未达到实时在线处理。</li><li>脉络膜内强多次散射使优化不收敛，需改用RPE处确定的瞳孔函数；此外受试者3未能在0°分辨锥细胞，LODC远离中心时SNR下降约10 dB，显示大角度照明、深层散射和个体像差会限制可用视场与对比度。</li></ul></article><article class="paper" id="paper-2612.06209" data-search="From the beam propagation method to full-wave vectorial solutions: a fixed-point split-step forward model for optical diffraction tomography and nanophotonics 从光束传播法到全矢量波动解：用于光学衍射层析与纳米光子的定点分步正向模型 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>从光束传播法到全矢量波动解：用于光学衍射层析与纳米光子的定点分步正向模型</h3><a class="original" href="https://arxiv.org/abs/2612.06209" target="_blank" rel="noopener noreferrer">From the beam propagation method to full-wave vectorial solutions: a fixed-point split-step forward model for optical diffraction tomography and nanophotonics ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-03（UTC）</p><p class="reason">读完可判断在自己的ODT/超表面模型中，何时该放弃单向标量BPM、精度从何而来（偏振还是反射）、以及该方法的显存与迭代成本边界。</p>
+<h4>研究问题</h4><p>分步光束传播法（BPM）结构简单（FFT加点乘）、易微分、可级联，但仅单向标量、忽略偏振与反射、衰减波处理靠经验滤波；而RCWA/FDTD等全波方法失去分步结构与可组合性，难以作为成像/系统设计的正向模型。论文要问：能否在不放弃分步传播结构的前提下，达到矢量Maxwell方程的全波解，并保留文献中各类近似模型作为同一代码的截断。</p><h4>核心方法</h4><p>以切向场(E_x,E_y,H̃_x,H̃_y)为状态，将介电常数围绕各向同性参考介质（gauge）分裂，使平方根只在傅里叶空间对角求取；在z为主轴时局部修正均为幂零剪切（kick与纵向耦合），指数精确可得，并用Strang对称分步实现二阶精度与精确逆映射。双向边界问题不组接传递矩阵，而是把各切片后向振幅作为未知量，正/反向各只沿自身方向传播（衰减波稳定），用Krylov法（BiCGSTAB、IDR(s)、GMRES-DR）解定点方程；截断往返次数即得FPSS-S1/S2、FPSS-T1等（多切片、单次返波、前向SSNP、反射模式双程）近似。另加亚像素各向异性平滑、窗边吸收带与低通滤波选项。</p>
+<h4>实验结果</h4><ul><li>在ODT仿体上（水中球、模型细胞、聚苯乙烯珠，λ0=532 nm，水浸NA 1.2光瞳内、两偏振RMS，对照多球T矩阵法MSTM）：收敛矢量解透射场误差0.14–1.2%，比BPM精确9–18倍；镜面（反射模式）下误差0.12–1.8%，比BPM双程精确12–40倍；聚苯乙烯珠在镜面下BPM/SSNP误差约100%，收敛解1.8%。</li><li>仅收敛矢量解能准确给出后向散射场，误差5.5–8%；前向SSNP反算得50–500%，收敛标量解40–140%，说明后向散射由偏振决定。</li><li>高对比结构对照RCWA：共振光栅（ε=14.4）在壁落在像素边或加亚像素平滑时以约1.8阶收敛，台阶化介电常数在相同网格上差7–20倍；扇贝侧壁Si柱（150×300 nm椭圆、n=3.56、720 nm高、λ=915 nm）用60像素/边误差4×10⁻³，而FMMAX 96层仍为8×10⁻³，19个角度耗时78 s vs 557 s。</li><li>10×10扇贝柱超胞与FDTDX在“偏离局域周期近似的Jones矩阵偏差D”上一致：规整对角布局rms差5.9×10⁻³、相关系数0.990、270 vs 303 s；随机布局D放大约7倍，从零初值FPSS慢2.3–3倍，但从相邻解热启动在转角步长0.02°时往返数降低十倍以上、比FDTDX快约6倍（步长2°时仍慢）。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>若把分步BPM用作ODT/显微正向模型，误差主导项通常是偏振而非反射：弱散射仿体两次往返（S2）已接近收敛解，而强散射（聚苯乙烯珠、脂滴）必须用收敛矢量解；实时定量评估模型损失时应同时跑标量与矢量版本以分离两项误差。适用条件：浸没式透射/反射层析、中等对比度生物样品。</li><li>对Bosch刻蚀等留下的连续侧壁（扇贝形、锥形），切片式传播天然逐层跟踪轮廓，比需按层台阶化的模态法（RCWA）更适合作为逆向设计/工艺公差评估的正向模型；同时应开启亚像素各向异性平滑，否则弯曲壁与网格不齐时会失去收敛阶。</li><li>求解器成本主要由切片厚度条件（最快递减准静态阶需小于约一个衰减长度）与gauge共同决定，而非精度：选切片应在κmaxΔz≈1的拐点；参考介质取结构高低折射率之间并加0.01–0.1的虚部可把往返数降低约4倍，代价是通量守恒出现与Im(n0)成正比的偏差，需用不加样品的能量平衡自测。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>数值仿真为主，未做实验验证，也未做实际重建（作者明确“We do not reconstruct any sample”），仅以MSTM/RCWA/FDTD为参考；MSTM参考本身还修正了介质中Mie截断准则。</li><li>显存由Krylov基（每个向量是一个体数据）决定：36 nm像素的珠需约15 GB，40 µm窗口的60°斜入射细胞在12 GB内连一次往返都装不下；随机超胞从零初值慢于FDTD 2.3–3倍。</li><li>横向FFT施加周期边界，孤立物体需吸收带与宽窗口；斜入射仅限窗口的傅里叶阶方向；一般各向异性张量与矢量梯度、矢量传递型尚未实现，作者未做收敛理论。</li><li>高对比结构下适用尺度限于单元、超胞和数十波长物体，不能覆盖整片超表面或厚结构。</li></ul></article><article class="paper" id="paper-2612.07078" data-search="Photonic-chip-enabled computational aberration correction for high-performance electron spectroscopy 光子芯片赋能的计算机像差校正用于高性能电子能谱 Shenzhen University Shenzhen University optical_design">
+<div class="paper-meta"><span class="pill">Shenzhen University</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>光子芯片赋能的计算机像差校正用于高性能电子能谱</h3><a class="original" href="https://arxiv.org/abs/2612.07078" target="_blank" rel="noopener noreferrer">Photonic-chip-enabled computational aberration correction for high-performance electron spectroscopy ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-12-04（UTC）</p><p class="reason">可快速了解用片上微腔频率梳把电子能谱仪的硬件像差校正转为二维计算校正的架构与仿真边界；若关注集成光子参考或光谱仪校准可读，若只做激光/显示光学则价值有限。</p>
+<h4>研究问题</h4><p>高性能EELS谱仪通常依赖复杂多极电子光学在探测前压制像差；已有光频边带标定多将谱仪视为一维黑箱，忽略二维探测器的非色散方向，无法测量随行变化的能量映射和非线性色散。</p><h4>核心方法</h4><p>将192.0 THz窄线宽CW激光耦合到置于TEM柱内的Si3N4跑道微腔，120 keV电子掠过直波导，通过相位匹配IELS在电子谱上印出约125条参考边带；在90°均匀磁场扇区的二维探测器上，用边带拟合E_cal(x,y)（n_y=4，n_x=3/5）并按局域色散重采样，再以ZLP为核做Richardson–Lucy解卷积，分离依赖b、δ的确定位移与依赖a的展宽。</p>
+<h4>实验结果</h4><ul><li>输入光功率约9 μW时，耦合强度 |g|≈30，边带参考覆盖约±50 eV。</li><li>在该方案中，建模像差残余贡献降至 few meV。</li><li>含探测器旋转、3–5阶畸变与噪声的 practical case 中，ZLP FWHM从1040 meV降至147 meV（约7倍）。</li><li>NiO核心损失与SiO2低损失基准中，校正后Ni L3/L2、TM/TE及宽谱特征在峰位和谱形上与输入真值匹配。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>同一二维探测器上记录频率参考和样品谱，可把依赖探测器行/列的确定畸变与谱线展宽分开处理，且校正不依赖畸变物理来源；对需要现场校准的光学光谱仪/成像光谱仪有迁移价值，前提是参考覆盖工作窗口且PSF可稳定估计。</li><li>微腔边带跨度随输入功率按 |g|∝sqrt(P_in) 扩展，但电子束需约50 nm aloof 间隙；做片上电子-光调制器时，间隙/表面场衰减与束流拦截是首要工程约束，不能只看Q值。</li><li>对光学系统公差/装调也可借鉴：可分辨视场坐标相关的像差可用二维映射校正；不可分辨孔径平均造成的展宽只能靠PSF解卷积，需先区分两类误差。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>全文为建模/射线追踪仿真，输入谱含数字化实验NiO谱与已发表SiO2计算谱，未见光子芯片加工或TEM-EELS实测（E10）。</li><li>参考谱与样品谱需顺序采集，仅能跟踪较慢漂移（E16）；应用仿真还省略有限ZLP、源能量展宽和测量噪声（E9），实测信噪比与50 nm级间隙装调稳定性未验证（E14，分析判断）。</li></ul></article><article class="paper" id="paper-2612.06718" data-search="Phase-Aware Risk-Constrained Rendering for Eye-Tracked Autostereoscopic Displays 眼动追踪自动立体显示的相位感知风险约束渲染 机构待核验 display">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>眼动追踪自动立体显示的相位感知风险约束渲染</h3><a class="original" href="https://arxiv.org/abs/2612.06718" target="_blank" rel="noopener noreferrer">Phase-Aware Risk-Constrained Rendering for Eye-Tracked Autostereoscopic Displays ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-04（UTC）</p><p class="reason">读完可判断该相位感知风险约束渲染方法是否适合你的视差屏障/光场显示方案，以及衰减函数和眼动残差预算如何共同影响串扰与目标信号下限。</p>
+<h4>研究问题</h4><p>眼动追踪视差屏障自动立体显示在光子到达时眼位仍有残余不确定度；预测眼位决定光学相位，残余分布影响可见区与串扰。论文要解决：在该不确定度下应如何渲染左右视图，并联合约束几何串扰与目标信号可用性，而非只优化归一化漏光。</p><h4>核心方法</h4><p>建立视差屏障几何模型，在中心 8×8 像素（192 个子像素）瓦片上用梯形法线密度积分计算有限子像素可见面积；将预测眼位 μ 与高斯残余 r 分离，按左右眼计算总可见面积 U、目标信号 J 与漏光 G，并以 X=G/J≤0.05、B=J/U≥0.50 定义双目联合成功。对分段仿射可见面积求 CDF 成功区间与保守失效概率，比较绝对可见度 q^A 和期望占优 q^E 两评分及 hard/power/ramp 三种衰减，在候选集中选满足 P_f≤0.05 的最大平均信号；另用固定成功区间线性规划作直接驱动基准。</p>
+<h4>实验结果</h4><ul><li>在两套相似视差屏障设计（3D-32、3D-iPad）的标称要求下，A-hard 改为 A-ramp 后，全相位采样 σ* 最小值由 10.150→10.925 mm、10.025→10.825 mm，标称要求 X_tol=0.05、δ=0.05、B_floor=0.50。</li><li>A-hard 改为 A-ramp 后，σ* 的相位间范围由 0.675→0.075 mm（3D-32）和 0.700→0.100 mm（3D-iPad），即范围缩小约 0.6 mm。</li><li>五项要求敏感性扫描中，σ* 相位范围变化介于 −1.200 与 +0.025 mm；范围缩小并非普遍成立，论文另报告最小 σ* 增益为 0.525–1.225 mm。</li><li>在 σ=10.9 mm 时，ramp 参数网格由 0.05 细化到 0.025，iPad 的 A-ramp 可行相位覆盖由 48/504 增至 184/504、E-ramp 由 80/504 增至 144/504，说明高残差边界覆盖对数值网格敏感。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>五项要求扫描中最小 σ* 均提高 0.525–1.225 mm，但相位范围变化可至 +0.025 mm；ramp 的主要稳健收益是抬升最差相位容差，不应假定全相位均匀改善。工程上应按实际 X_tol/B_floor 做全相位扫描，而非只看标称最小 σ*。</li><li>评分与衰减函数需配对评估：power 衰减下 A-power 中位 σ* 低于 A-hard，且绝对可见度仅 63/512、8/504 相位通过而期望占优全相位通过；因此不能仅凭“采用非二值渐变驱动”推断串扰容差改善。</li><li>固定 (0,0.30) ramp 可达到与自适应 A-ramp 相同的最小采样 σ*，但自适应选择在 192/512、264/504 相位提高相位特定容差；产品实现可用离线固定参数降低在线切换开销，在线自适应则可能换取平均信号，但论文未评估驱动切换与候选求值成本。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>仅中心 8×8 像素（192 子像素）瓦片的几何仿真；直线传播、矩形满填充发光体和建模相位偏置忽略折射、衍射、散射、光谱响应、对准与标定亮度；全相位局部可行不代表整板同时可行，也未评估整板聚合串扰。</li><li>两套设计的具体参数和材料未公开，表 1 为近似值；结果依赖假设的高斯水平残差与固定 IPD/观看距离，未用人体测量拟合；论文明确这些是工程评估条件，物理串扰、时域相关性、感知画质与实时性能仍待验证。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>把可校正映射与不可分辨展宽解耦：三条计算校正路线的适用边界</h3><p>围绕“把可建模畸变与不可分辨展宽分开处理”，样本给出三条路线。活体视网膜OCT以128个斜照明体积、1.3秒采集和Fermat螺旋扫描，交替配准与像差迭代，将运动与二次相位解耦，并以γ=0.5的CTF展平压窄PSF；适合弱散射且冗余充足的视网膜层，脉络膜强多次散射会使优化不收敛。电子能谱用192.0 THz、约9 μW的Si3N4微腔产生约125条边带，在90°磁扇区二维探测器上拟合E_cal(x,y)并作Richardson–Lucy解卷积；适合可顺序采参考的慢漂移，不能消除源展宽或噪声，且目前仅仿真。视差屏障显示把预测眼相位与高斯眼位残余分开，按X≤0.05、B≥0.50扫描最差相位；斜坡驱动抬高最小容差，但固定斜坡已达到与自适应相同的最小采样容差，在线成本未评估。推断：工程选型应先用冗余参考或二维映射扣除确定项，再对不可分辨项解卷积或预留裕量；模型侧如FPSS须区分偏振与反射误差、评估参考介质虚部带来的迭代收益，并将保真度、显存和校准频率联合验收，而非只看标称分辨率。</p><div class="sources"><a href="#paper-2612.07592">利用斜照明对活体人视网膜进行数字共聚焦成像</a> · <a href="#paper-2612.06209">从光束传播法到全矢量波动解：用于光学衍射层析与纳米光子的定点分步正向模型</a> · <a href="#paper-2612.07078">光子芯片赋能的计算机像差校正用于高性能电子能谱</a> · <a href="#paper-2612.06718">眼动追踪自动立体显示的相位感知风险约束渲染</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>
