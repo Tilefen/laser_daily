@@ -1,0 +1,142 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-11-21</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-11-21</h1><p class="lede">本期 4 篇，按阅读价值排序。</p><div class="metrics"><div><strong>4</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>从器件物理到终端指标的全波协同设计</h3><p>当天样本均把结构几何、波动方程与终端指标放入同一设计或分析闭环：TFLN波导联立色散与QPM走离，超表面光栅以可微FDTD优化分析矩阵条件数，原子接收机由传递函数导出带宽与SFDR，THz超表面用Bloch模型关联Q与Purcell。这只是四篇样本的观察，不能视为全行业趋势。</p><div class="sources"><a href="#paper-2611.28304">薄膜铌酸锂中利用双色散波的皮焦级自参考</a> · <a href="#paper-2611.28364">偏振分析超表面光栅的逆向设计</a> · <a href="#paper-2611.27942">里德伯原子接收机的微波光子学表述</a> · <a href="#paper-2611.28246">混合Mie-光栅太赫兹超表面中集体平带的观测</a></div></article><article class="trend"><h3>参数灵敏度与制造保真度成为共同瓶颈</h3><p>样本显示仿真收益会被参数敏感与工艺偏差抵消：TFLN周期与啁啾变化可使fceo拍频SNR变化超过25 dB；TiO2自由形貌光栅因高深宽比ALD缩颈而实测偏离；THz硅超表面实测Q低于仿真并归因于吸收和缺陷。该观察仅限样本，却提示设计需预留修调与复算接口。</p><div class="sources"><a href="#paper-2611.28304">薄膜铌酸锂中利用双色散波的皮焦级自参考</a> · <a href="#paper-2611.28364">偏振分析超表面光栅的逆向设计</a> · <a href="#paper-2611.28246">混合Mie-光栅太赫兹超表面中集体平带的观测</a></div></article><article class="trend"><h3>以系统级判据反推光学前端指标</h3><p>多篇样本不再只报告转换效率，而用终端判据约束前端：TFLN以拍频SNR和相位噪声锁定为目标，超表面光栅同时考察效率、二向衰减与条件数，里德伯接收机用噪声系数、SFDR和RIN共模抑制评估链路。这是样本内的分析视角，说明指标定义需与探测和读出条件一致。</p><div class="sources"><a href="#paper-2611.28304">薄膜铌酸锂中利用双色散波的皮焦级自参考</a> · <a href="#paper-2611.28364">偏振分析超表面光栅的逆向设计</a> · <a href="#paper-2611.27942">里德伯原子接收机的微波光子学表述</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2611.28304">薄膜铌酸锂中利用双色散波的皮焦级自参考</a><span>单片TFLN波导协同Kerr展宽与啁啾QPM倍频，16.8 pJ获32 dB fceo拍频，30 pJ实现锁定。 </span></li><li><a href="#paper-2611.28364">偏振分析超表面光栅的逆向设计</a><span>用可微分FDTD伴随拓扑优化设计TiO2偏振分析超表面光栅，在870 nm、52.27°高衍射角下突破近轴限制，并给出初步器件验证。 </span></li><li><a href="#paper-2611.27942">里德伯原子接收机的微波光子学表述</a><span>把里德伯原子RF接收机建模为以激光驱动蒸气为调制器的IMDD模拟光链路，闭式给出噪声、线性度和带宽预算，并用数值模型和已发表测量校验。 </span></li><li><a href="#paper-2611.28246">混合Mie-光栅太赫兹超表面中集体平带的观测</a><span>用介质互连光栅选择性混合Mie谐振，在太赫兹硅超表面实现准平带、高Q与近场LDOS增强；属机理与无源器件验证。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2611.28304" data-search="Picojoule-level self-referencing with dual dispersive waves in thin-film lithium niobate 薄膜铌酸锂中利用双色散波的皮焦级自参考 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>薄膜铌酸锂中利用双色散波的皮焦级自参考</h3><a class="original" href="https://arxiv.org/abs/2611.28304" target="_blank" rel="noopener noreferrer">Picojoule-level self-referencing with dual dispersive waves in thin-film lithium niobate ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-20（UTC）</p><p class="reason">可快速掌握低脉冲能量片上f-2f自参考的波导色散、周期极化与走离协同设计规则及测试条件，判断能否迁移到TFLN或其他χ(2)波导平台。</p>
+<h4>研究问题</h4><p>电信波段f-2f自参考通常把超连续谱产生与体材料倍频分立，界面损耗及弱χ(2)/非理想相位匹配使fceo探测与锁定所需脉冲能量多在百pJ级。要在与紧凑Er光纤或高重频片上光源兼容的十余pJ水平同时完成近倍频程展宽、SHG与f/2f时间重叠，需要协同设计波导色散、准相位匹配和走离。</p><h4>核心方法</h4><p>采用x-cut MgO:TFLN脊波导，总长18 mm（含输入/输出taper 21 mm），由13 mm未极化Kerr展宽段与5 mm周期极化段组成。通过色散工程在1579 nm泵浦两侧形成近1和2 μm的对称DWs，并利用TE00–TM10避免模式交叉产生约960 nm MCDW，另有约1080 nm SWDW。PPLN周期约4.4 μm，置于长波DW倍频所需位置；九组中心周期与±0.2%啁啾中，Λ0±0.1%啁啾拍频效率最高。泵浦为1579 nm、100 MHz、69 fs Er光纤激光，TE耦合。</p>
+<h4>实验结果</h4><ul><li>在片上脉冲能量16.8 pJ时，获得载波包络偏移频率fceo拍频，SNR为32 dB；作者称该水平足以支持稳定锁定。</li><li>与同几何未周期极化参考波导相比，集成PPLN段使fceo拍频最大SNR提高43 dB，并将探测所需脉冲能量降低4倍。</li><li>改变周期极化的中心周期与啁啾可使fceo拍频SNR变化超过25 dB，说明其对极化参数及DW–SH光谱重叠高度敏感。</li><li>在30 pJ锁定脉冲能量下，30 kHz以下fceo相位噪声相对自由运行被压低至−40 dBc/Hz量级。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>单片χ(3)/χ(2)波导可把PPLN起点放在DW开始形成处、终点放在DW增长饱和且f/2f走离处；本例5 mm段累积走离约375 fs，已超过MCDW约150 fs脉宽，继续加长收益有限，可作为相似波导长度设计规则。</li><li>对宽谱DW倍频，啁啾周期极化可扩展QPM接受带宽；但SNR对中心周期与啁啾变化超过25 dB，工程化需预留周期修调或温度/电压调谐窗口以吸收流片偏差。</li><li>用泵浦两侧对称的1与2 μm双DW替代传统扩展到780 nm的SCG，可降低所需Kerr展宽；若迁移到其他χ(2)平台，关键是把长波DW落在QPM带宽内并保持f/2f时域重叠。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>锁定实验把脉冲能量从16.8 pJ提高到约30 pJ，以满足相位探测器−30 dBm的RF输入功率要求；作者指出增加RF放大器可放宽该限制。</li><li>锁定带宽约30 kHz，受泵浦电流执行器与Er光纤增益动力学限制，而非TFLN波导本身；论文未展示更高速执行器、长期稳定性或温度循环结果（后半句为分析者判断）。</li></ul></article><article class="paper" id="paper-2611.28364" data-search="Inverse design of polarization-analyzing gratings 偏振分析超表面光栅的逆向设计 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>偏振分析超表面光栅的逆向设计</h3><a class="original" href="https://arxiv.org/abs/2611.28364" target="_blank" rel="noopener noreferrer">Inverse design of polarization-analyzing gratings ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-20（UTC）</p><p class="reason">读完能判断全波伴随逆向设计对高角度偏振分析光栅的增益，以及自由形貌在TiO2/ALD工艺中的可制造性代价。</p>
+<h4>研究问题</h4><p>传统超表面偏振分析光栅依赖Jones矩阵傅里叶光学设计，隐含平面波与近轴近似，且忽略高衍射角下的纵向场与相邻纳米柱耦合；当光栅角增大到50°以上时，四阶全Stokes分析矩阵严重病态。需要一种直接基于麦克斯韦方程的全波逆向设计方法，并在高角度下验证器件可行性。</p><h4>核心方法</h4><p>以Jones矩阵正向设计得到的离散纳米柱为初值，投影为像素化介电常数组；用可微分FDTD（Tidy3D）的伴随梯度，在x/y偏振平面波激励下提取(±1,0)、(0,±1)四阶的复振幅Jones矩阵，并转为Mueller矩阵首行作为各阶分析Stokes矢量。优化目标取四个分析矢量在Poincaré球上构成的四面体体积，兼顾效率、二向衰减和分析态区分度；以形态学开闭运算构造制造惩罚，在75步后加入，α=0.001，并逐步锐化二元投影。</p>
+<h4>实验结果</h4><ul><li>在λ=870 nm、周期3.3 µm（一级衍射角15.10°）的设计示例中，逆向设计光栅四阶总效率由约50%提高到近80%，各阶二向衰减增加数个百分点。</li><li>角度扫描中，低角区每阶效率提升超过5%；高角（&gt;50°）时正向设计二向衰减降至40%以下、条件数升至10^4量级，而逆向设计实现每阶平均效率16.8%、平均二向衰减&gt;94%，条件数接近理论最优3√3。</li><li>制备的TiO2光栅样品周期1.1 µm、高700 nm、衍射角52.27°，在870 nm连续波下用LP+QWP+HWP调制并以积分球功率计测量；目标四阶最小实测效率0.067、最小二向衰减0.78，分析态四面体有旋转/畸变但仍保持四面体分布。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>把全Stokes分析矩阵的条件数/四面体体积直接作为优化目标，而不仅优化各级效率；高角度偏振成像光栅尤其需要这样做，因为正向设计可能在效率尚可时仍给出条件数10^4量级的不可用分析矩阵。适用条件：多阶作为独立偏振分析通道的snapshot或Mueller系统。</li><li>以传统Jones正向设计作为初值、先优化偏振性能再在约75步后加入形态学制造惩罚，是兼顾收敛与可制造性的流程；迁移到自有超表面平台时，应按特征尺寸和光刻/刻蚀窗口重设惩罚启动步与α。</li><li>自由形貌逆向设计进入产线前，应把EBL/ALD最小开口、深宽比与抗倒塌纳入约束，并用SEM回填几何做全波复算；否则仿真增益可能被制造偏差吞掉。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>自由形貌的最小横向特征与高深宽比导致TiO2/ALD工艺中出现缩颈/桥接和胶柱倒塌，实测明显偏离仿真；论文明确指出制造保真度是该方法的主要缺点，形态学惩罚并未消除该问题。</li><li>实验仅为单个高角度器件的初步表征，论文未报告多样本与误差统计；另一3.3 µm周期高角复杂设计制成后未做光学表征，870 nm以外光谱性能仅放在补充材料。</li></ul></article><article class="paper" id="paper-2611.27942" data-search="A Microwave-Photonics Formulation of the Rydberg-Atom Receiver 里德伯原子接收机的微波光子学表述 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>里德伯原子接收机的微波光子学表述</h3><a class="original" href="https://arxiv.org/abs/2611.27942" target="_blank" rel="noopener noreferrer">A Microwave-Photonics Formulation of the Rydberg-Atom Receiver ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-20（UTC）</p><p class="reason">读完可把原子蒸气EIT/AT接收机当作IMDD光链路做噪声、线性度和带宽预算，并获得探头RIN/FM、耦合功率和孔径预增益的设计规则。</p>
+<h4>研究问题</h4><p>现有里德伯原子接收机分析多分别讨论灵敏度、压缩点或截点，缺少把转换增益、噪声系数、瞬时带宽、截点和SFDR统一到同一个传递函数、并可套用RF链路预算及孔径噪声系数的闭式框架；也需明确热蒸气接收机的激光RIN/FM、探测功率和本振几何分别限制什么。</p><h4>核心方法</h4><p>将接收机等价为IMDD模拟光链路：连续波探测激光作光载波，激光驱动的四能级温原子蒸气作强度调制器，其传递函数T(E_RF)由多普勒平均的四能级相干得到；在弱探测下用留数积分写成闭式，再由T的斜率、宽度、曲率和光载波噪声统一导出转换增益、瞬时带宽、群时延、二阶/三阶截点、SFDR和噪声系数。失真按本振拍频与Beer–Lambert指数串联展开；用速度分辨密度矩阵/Lindblad模型和已发表实验点无拟合校验，并给出87Rb 17.04 GHz设计算例。</p>
+<h4>实验结果</h4><ul><li>与速度分辨数值模型相比，闭式在等对比度下斜率吻合0.05%、二阶/三阶截点吻合0.3%、带宽吻合10%。</li><li>工作探测强度下设计算例的传递斜率为0.18 (V/m)−1，1 mV/m场产生1.8×10−4的透射功率调制。</li><li>按1 cm²参考孔径，工作NEF对应噪声系数33 dB（光噪声底23 dB）；按短偶极有效孔径分别为29 dB和19 dB。</li><li>设计算例SFDR为67 dB·Hz^2/3（光噪声底）和61 dB·Hz^2/3（工作NEF）；带内二阶产物限定时为57和52 dB·Hz^1/2。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>固定对比度与线型时，缩小EIT窗口只以响应度换带宽，κ_T·f3dB与窗口宽度无关；提高耦合光功率在固定光深下可同时提高斜率和带宽，可作为模拟光链路或原子传感器前端预算规则，但受可用耦合光功率限制。</li><li>探测光RIN是乘性共模噪声，可用同束参考抽头做平衡探测/主动稳幅，或用双探针差分读出抵消共模强度与频率噪声；适用于载波功率受限、RIN主导的模拟光传感链路。</li><li>对非侵入式场传感，在蒸气室前用反射面预聚束不额外引入噪声，但会使入射参考的强干扰更早进入压缩，适合灵敏度提升时同步重算线性度预算。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>闭式限于弱探测：在散粒噪声最优探测强度附近饱和使斜率约减半、带宽降至加宽窗口一半的0.57，群时延被低估约三分之一；模型未计入Rydberg–Rydberg碰撞与电离。</li><li>实际瓶颈是本振几何与噪声：本振需以RF场送达原子，实验室常用喇叭辐射，接收机并非被动，热蒸气噪声系数高于天线+LNA；已发表接收机三阶截点实测为模型两倍，差异未解决。</li></ul></article><article class="paper" id="paper-2611.28246" data-search="Observation of collective flatbands in hybrid Mie-grating THz metasurfaces 混合Mie-光栅太赫兹超表面中集体平带的观测 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>混合Mie-光栅太赫兹超表面中集体平带的观测</h3><a class="original" href="https://arxiv.org/abs/2611.28246" target="_blank" rel="noopener noreferrer">Observation of collective flatbands in hybrid Mie-grating THz metasurfaces ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-20（UTC）</p><p class="reason">读完可判断“介质互连区作为模式选择性几何扰动”这一自由度是否值得迁移到你的超表面、THz无源器件或窄带传感设计中。</p>
+<h4>研究问题</h4><p>在自支撑全介质太赫兹超表面中，如何在保持集体模式弱色散的同时，通过几何自由度选择性调控多极杂化、辐射损耗和Q因子，并判断高Q平带能否真正转化为局域电偶极的LDOS/Purcell增强。</p><h4>核心方法</h4><p>将二维圆柱硅Mie谐振阵列与沿y方向的一维介质互连光栅集成为自支撑THz超表面，以互连区作为有源光子元件，通过改变光栅宽度w=25/50/75/100 μm（周期258 μm、半径120 μm）选择性扰动MDx与EDy杂化。实验用角分辨TE/TM透射谱、双探针THz近场显微和10 μm步进扫描，结合Bloch分辨FDTD Purcell计算，关联色散、Q因子、PLDOS与模式体积。</p>
+<h4>实验结果</h4><ul><li>设计为自由支撑硅Mie-光栅超表面，圆柱谐振器半径R=120 μm、晶格周期P=258 μm；实验比较了w=25、50、75、100 μm四组光栅宽度。</li><li>角分辨透射谱显示TE下hMDx支呈弱色散准平带；TM下光栅引起的红移使hMDx与EQz带隙闭合，形成类Dirac锥，实测与仿真主要色散特征一致。</li><li>hMDx的Q因子随光栅宽度增加显著提高，仿真中w=110 μm时接近500，而hEDy的Q几乎不变；实测Q偏低，但趋势一致。</li><li>10 μm步进近场扫描显示，准平带频率处的PLDOS增强最强区域沿相邻圆柱的介质互连区分布，而非仅局限于单个圆柱。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>互连区可作为模式选择性扰动：MDx位移电流主要在yz平面，与y向光栅强重叠，而EDy主要在xz平面、重叠弱，因此可只调hMDx的频移和线宽而基本不动hEDy，适合做非局域超表面的几何Q调谐。</li><li>高Q不等于有限时窗近场PLDOS一定增强：实测近场增强随线宽变窄反而下降，而稳态Bloch计算Purcell上升；做发射体耦合设计时应区分瞬态近场读出与稳态Purcell/BZ积分，不能只看Q。</li><li>提高Q需同时考虑模式体积；互连光栅加宽使模式扩展、Veff增大，导致Purcell增强趋于饱和，因此若目标是强单发射体耦合，不应只追求最高Q，而应联合优化Q/Veff和发射体位置。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>实验Q低于仿真，原文归因于材料吸收、加工缺陷和有限阵列边界辐射泄漏；正文未列出实测Q的具体数值，仅展示趋势对比（E12）。</li><li>验证限于THz自由支撑硅超表面及远场/近场光学表征，未展示激光器、成像或显示系统级应用；向红外/可见尺度的尺寸缩放与损耗控制需另行验证。</li><li>有限近场采集时间窗和Bloch周期点源假设会使测得PLDOS趋势与稳态Purcell不同；孤立发射体的总Purcell增强还需二维布里渊区积分。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>几何自由度如何转化为可制造的光学性能</h3><p>三篇样本给出不同路线。TFLN波导采用13 mm Kerr展宽段加5 mm啁啾PPLN，关键窗口是极化周期、±0.1%啁啾及DW–SH光谱重叠，SNR对周期/啁啾变化可超过25 dB；TiO2偏振光栅用可微FDTD拓扑优化，先优化四面体体积，75步后加入形态学惩罚，但高深宽比ALD仍出现缩颈并使实测偏离；THz硅超表面以互连光栅宽度选择性地扰动MDx，结构较易加工，Q随宽度增加却受实测吸收和缺陷限制。测试条件分别为1579 nm脉冲拍频、870 nm连续波衍射、THz角分辨与近场。工程建议（推断）：应在粗优化阶段后加入最小特征和深宽比惩罚，对周期和光栅宽度预留温度、电压或版图修调窗口，并在流片后用SEM或近场几何回填做全波复算。</p><div class="sources"><a href="#paper-2611.28304">薄膜铌酸锂中利用双色散波的皮焦级自参考</a> · <a href="#paper-2611.28364">偏振分析超表面光栅的逆向设计</a> · <a href="#paper-2611.28246">混合Mie-光栅太赫兹超表面中集体平带的观测</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>
