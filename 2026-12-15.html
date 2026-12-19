@@ -1,0 +1,174 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-12-15</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-12-15</h1><p class="lede">本期 8 篇，按阅读价值排序。</p><div class="metrics"><div><strong>8</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>片上MZI光谱仪：物理直读与数字重构两条路线的分化</h3><p>这是基于当天两篇硅光光谱仪样本的观察，不外推全行业。一篇以臂长差成倍递增的MZI阵列为物理傅里叶基，非相干合束到单探测器，靠相位扫描直读光谱，避免数字反演，但分辨率随级数增长；另一篇用少量热光开关级（1024态）配0.01 nm步进校准矩阵做欠定重构，以算法换分辨率和可重构陷波能力。两者在器件数、探测器集成度与算法依赖上互补。</p><div class="sources"><a href="#paper-2612.26066">面向光谱智能的信息中心光子学</a> · <a href="#paper-2612.25041">无多路复用劣势的宽带高分辨数字傅里叶变换光谱</a></div></article><article class="trend"><h3>用差分、多态与多样本读出压制共模背景</h3><p>这是基于当天样本的推断。四篇论文在单次强度读数对比度不足时转向参考或重复测量：双色反号极值加高温热参考做比值相减；对周期输入只取四象限相位对应的少数傅里叶系数；以截断Chebyshev背景与L1稀疏分量分离宽带背景上的窄线；并用扩散模型多次采样的方差而非均值估计无散斑强度。共同思路是把干扰视为可由多态或多重视测抵消的共模项，代价是标定状态数与测量时间上升。</p><div class="sources"><a href="#paper-2612.23394">α-MnTe交错磁畴的宽场双色磁光显微成像</a> · <a href="#paper-2612.26066">面向光谱智能的信息中心光子学</a> · <a href="#paper-2612.25041">无多路复用劣势的宽带高分辨数字傅里叶变换光谱</a> · <a href="#paper-2612.24563">基于扩散恢复模型方差的图像质量提升：SAR与医学超声成像应用</a></div></article><article class="trend"><h3>扫描与运动的时间维度被显式建模和补偿</h3><p>这是基于当天三篇样本的观察。事件相机用像素级时间戳在子扫描尺度记录投影扫边，再以恒速轨迹把带时间戳的4D点反算到同一时刻；平移随机相位全息板把速度映射为±1级相反的多普勒频移，且需按相关对比度而非收光功率设定镜像对准公差；点扫描干涉则由平移台步进与行程限定横向分辨率与视场。共同取舍是用时间建模和标定换取对扫描频率或运动速度的放宽，性能上限仍受运动模型与标定不确定度约束。</p><div class="sources"><a href="#paper-2612.26218">在三维中展开快门：基于双目事件相机与结构光照明的运动物体高效4D测量</a> · <a href="#paper-2612.25073">全息热光中由多普勒诱导的频率反关联与时间超聚束</a> · <a href="#paper-2612.26066">面向光谱智能的信息中心光子学</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2612.26066">面向光谱智能的信息中心光子学</a><span>硅光32级MZI全光傅里叶引擎，实现500 nm带宽、320 kHz采样与2.59 Mbit/s光谱数据吞吐，并演示FBG传感、光声识别和3D形貌检测。 </span></li><li><a href="#paper-2612.25041">无多路复用劣势的宽带高分辨数字傅里叶变换光谱</a><span>封装集成硅光dFT光谱仪在1260–1640 nm实现10 pm分辨，并用可重构陷波滤除强泵浦线，缓解多路复用劣势。 </span></li><li><a href="#paper-2612.26218">在三维中展开快门：基于双目事件相机与结构光照明的运动物体高效4D测量</a><span>用双目事件相机记录扫过场景的投影对比边，直接重建带子扫描时间戳的4D点云，并通过轨迹补偿卷帘式畸变。 </span></li><li><a href="#paper-2612.26778">用于光束线仿真的弯曲Laue晶体波光学模型</a><span>弯晶Laue单色器波光学模型：单积分传播子嵌入OASYS/WOFRY，可秒级算焦点与衍射轮廓。 </span></li><li><a href="#paper-2612.25525">基于布里渊散射的纳米光纤自加热监测</a><span>用外差布里渊背散射监测拉锥二氧化硅纳米光纤的光致温升：1550 nm、95 mW 即升 1 K，1 W 升 15 K。 </span></li><li><a href="#paper-2612.23394">α-MnTe交错磁畴的宽场双色磁光显微成像</a><span>用540/578 nm双色差分宽场磁光显微，单次成像α-MnTe交错磁畴并分离Kerr与Voigt以读出序参量符号和Néel轴取向。 </span></li><li><a href="#paper-2612.25073">全息热光中由多普勒诱导的频率反关联与时间超聚束</a><span>移动随机相位全息光栅把633 nm单色激光的±1级变成相反多普勒频移，数值模拟得到频率反关联与时间超聚束。 </span></li><li><a href="#paper-2612.24563">基于扩散恢复模型方差的图像质量提升：SAR与医学超声成像应用</a><span>用预训练扩散模型多次采样的方差估计相干成像乘性散斑，并加logistic-线性校正，SAR/超声去斑优于多种基线。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2612.26066" data-search="Information-centric photonics for spectroscopic intelligence 面向光谱智能的信息中心光子学 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>面向光谱智能的信息中心光子学</h3><a class="original" href="https://arxiv.org/abs/2612.26066" target="_blank" rel="noopener noreferrer">Information-centric photonics for spectroscopic intelligence ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-16（UTC）</p><p class="reason">读完可判断全光MZI傅里叶光谱引擎在高速FBG解调、光声传感和晶圆/指纹3D检测中的指标边界与系统取舍。</p>
+<h4>研究问题</h4><p>小型化光谱仪多以带宽、分辨率、尺寸等静态指标评价，难以支撑持续、大规模的光谱数据流；重建型光谱仪又把复杂度转嫁给后端算法，易受计算延迟、正则化先验和时变输入影响。作者提出以信息吞吐和累计数据尺度为核心的设计与评测框架，并需要一种无需数字重建的片上高速光谱引擎。</p><h4>核心方法</h4><p>提出全光物理原生傅里叶引擎（APFE）：在220 nm SOI上制作32级非平衡MZI阵列，臂长差按nΔL递增形成物理傅里叶谐波基，热光移相器编程各通道相位，输出经合束网络非相干叠加到单一InGaAs PD。通过按谐波阶次同步扫描相位实现光谱直读；或对选定MZI施加0、π/2、π、3π/2四象限相位，直接提取傅里叶系数。芯片2.7×4.3 mm²，光子生产成本估计5–7美元。</p>
+<h4>实验结果</h4><ul><li>APFE的光谱数据吞吐超过2.59 Mbit/s。</li><li>封装APFE的3 dB时间带宽约320 kHz；在跨越十个月的测试中，SNR维持54–58 dB。</li><li>在约500 nm NIR工作范围内，单/双峰测试分辨率约1.2–2.5 nm，峰位平均绝对误差14.4 pm。</li><li>点扫描干涉3D形貌实现2.46 µm横向分辨率和9.20 nm轴向（1σ）分辨率。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>用臂长差成倍递增的MZI阵列物理构造傅里叶基，并把各通道非相干合束到单PD，可把光谱读出转成时间域相位扫描，省去探测器阵列；该架构适合低成本高速FBG解调/过程光谱，但分辨率和速度分别受级数K与移相带宽约束。</li><li>对FBG、光纤干涉仪等有强周期/干涉特征的输入，可用四象限相位只取少量傅里叶系数，省掉全谱恢复；但若输入为任意连续谱或需要全谱定量，仍需直接读出模式。</li><li>点扫描干涉+芯片光谱读出适合晶圆/指纹等小视场、高精度形貌与缺陷复检；但横向2.46 µm且依赖平移台（速度至10 mm/s、行程50×50 mm²），不能直接等同于全场面阵检测。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>正文实验为32级MZI，分辨率约1.2–2.5 nm；64/128/256级更细分辨率在正文未明确为实测样机结果，扩展潜力需核实。</li><li>3D形貌为点扫描干涉架构，依赖Zolix XY5050平移台（亚微米步进、速度至10 mm/s、行程50×50 mm²），横向2.46 µm，不适合大视场快照式检测；晶圆缺陷检测为实验室演示。</li><li>光子芯片生产成本估计5–7美元，但包含控制和读出电子后为80–90美元；“sub-$10”仅指光子部分，不等于整机成本。</li></ul></article><article class="paper" id="paper-2612.25041" data-search="Broadband, high-resolution digital Fourier-transform spectroscopy without the multiplex disadvantage 无多路复用劣势的宽带高分辨数字傅里叶变换光谱 MIT MIT laser">
+<div class="paper-meta"><span class="pill">MIT</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>无多路复用劣势的宽带高分辨数字傅里叶变换光谱</h3><a class="original" href="https://arxiv.org/abs/2612.25041" target="_blank" rel="noopener noreferrer">Broadband, high-resolution digital Fourier-transform spectroscopy without the multiplex disadvantage ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-12-15（UTC）</p><p class="reason">读完可了解如何用同一MZI开关网络兼做高分辨光谱与高消光notch，并掌握宽带背景上窄吸收线的定量重构与封装集成指标。</p>
+<h4>研究问题</h4><p>集成光子光谱仪在有限芯片面积内难以同时获得宽带宽与高分辨率；重构算法对宽带背景上密集窄吸收线的峰形和面积恢复不足，且传统傅里叶/重构光谱在强泵浦线下受多路复用劣势影响，弱信号易被光子噪声掩盖。</p><h4>核心方法</h4><p>在AIM Photonics有源SOI平台制作dFT芯片：5级级联热光开关（10个开关，ΔL=1.5 µm，1024个数字态），并加模拟热光移相器和末端选通开关以调臂间相位与幅度；片上Ge探测器，封装并配TEC热管理。用0.01 nm步进校准矩阵G（4096×38001）进行欠定重构：通用谱仅用D1正则；吸收谱将平滑背景用截断Chebyshev基表示、窄线用L1稀疏分量恢复。同一网络通过逐态对齐相消条纹并平衡两臂，兼作可重构notch滤波器。</p>
+<h4>实验结果</h4><ul><li>实现10 pm光谱分辨率、1260–1640 nm工作带宽，带宽/分辨率比为38,000。</li><li>多波段SLD宽带谱与台式OSA对比，重构R²为0.970和0.985。</li><li>乙炔吸收谱中，Chebyshev背景+L1稀疏线重构得到的吸收峰积分面积与台式OSA测量一致。</li><li>notch滤波模式下，由G_notch提取的平均消光为20.9 dB。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>把光谱测量与可重构notch做在同一MZI开关/移相网络上，并用抽头功率反馈平衡两臂，可在片上获得高消光泵浦抑制，减少级联滤波器的插入损耗与复杂度；适用于Raman、荧光、泵浦-探测等强单色泵浦场景。注意实测残余受暗电流限制，&gt;60 dB仅为设计分析投影。</li><li>对宽带背景叠加密集窄吸收线的光谱，建议采用截断Chebyshev背景+L1稀疏线分量，并以吸收峰积分面积而非R²评价；D1单独使用会平滑窄线并系统性高估面积。</li><li>通用重构可先用仅D1单正则参数降低超参搜索与计算量；一旦目标含密集窄吸收线，应切换到Chebyshev+L1两分量，以避免平滑造成的定量偏差。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>宽带测量有效范围目前受片上Ge探测器在1600 nm以上响应下降限制，长波段信噪比降低；窄带单线仍可分辨。</li><li>notch实测残余信号受Ge PD暗电流限制；&gt;60 dB消光为基于波导损耗与开关相位偏差假设的设计分析投影，并非实测值。</li></ul></article><article class="paper" id="paper-2612.26218" data-search="Unrolling the shutter in 3D: Efficient 4D measurements of moving objects with stereo event cameras and structured illumination 在三维中展开快门：基于双目事件相机与结构光照明的运动物体高效4D测量 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>在三维中展开快门：基于双目事件相机与结构光照明的运动物体高效4D测量</h3><a class="original" href="https://arxiv.org/abs/2612.26218" target="_blank" rel="noopener noreferrer">Unrolling the shutter in 3D: Efficient 4D measurements of moving objects with stereo event cameras and structured illumination ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-16（UTC）</p><p class="reason">读完可判断在低速扫描、高速运动物体场景下，事件式结构光4D测量相对帧式GOBO方案的精度、完整度与速度估计优势，以及标定和补偿链路的工程代价。</p>
+<h4>研究问题</h4><p>动态物体在单次结构光扫描内移动，会使不同投影编码在相机像素中混叠，传统帧式方案被迫提高扫描速度，或把运动模型嵌入重建并受运动与场景形态限制。核心问题是：能否降低投影扫描频率，利用事件相机在子扫描时间尺度上的稀疏采样，在显著运动下仍重建带时间戳的三维点，并补偿由此产生的类卷帘畸变。</p><h4>核心方法</h4><p>系统由投影器和两台事件相机组成立体测量头：投影器用旋转掩模轮扫过一条明暗对比边，事件相机记录由此产生的对比度变化。算法按像素事件时间间隔聚类，用Otsu自适应分离刺激簇与噪声；在极线约束下做一对多时间匹配，并以6参数旋转对比平面模型（用静态时钟靶标定）滤除鬼点，三角化得到带子扫描时间戳的4D点。最后用恒速直线运动模型和静态真值点云优化轨迹，把各时刻点反算到统一时刻，补偿卷帘式畸变。为与帧式GOBO结构光4D传感器直接比较，两者光谱解耦并测量同一动态场景。</p>
+<h4>实验结果</h4><ul><li>动态测试覆盖子扫描运动193+13/-12 px/s或77.4+5.3/-4.7 px/scan（物体距传感器609–693 mm），明显超出准静态假设。</li><li>事件式传感器在多数运动工况下，重建速度与指令速度的偏差保持在10%以内。</li><li>事件式与帧式对比显示：降低扫描频率时，事件式与静态参考的一致性提高，而对比帧式系统总体恶化。</li><li>在完整度高于10%的工况中，多数事件式结果的完整度为帧式结果的约2/3到3倍以上。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>事件相机+扫边结构光把时间分辨率从帧率转移到像素级事件时间戳，适合“慢扫描、快物体”的在线三维检测；前提是被测表面有可用反射对比，且投影几何与时延可标定。</li><li>先重建带子扫描时间戳的4D点、再做运动补偿，比把运动模型嵌入重建更易扩展到深度不连续场景；但需要已知轨迹或可靠的轨迹估计，当前恒速直线验证只是基线。</li><li>用光谱解耦的帧式结构光系统作同步真值，并以共同像素掩膜比较中位残差和完整度，可作为新4D传感器与既有产线视觉系统的基准测试流程。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文明确计算完全离线、尚不能实时；运动补偿仅验证恒速直线平移，并依赖静态真值点云作参照，未证明旋转、非匀速或任意轨迹。</li><li>作者对事件相机偏置/阈值等参数仅做有限探索；最低扫描频率与最高速度组合下完整度仍会明显下降。静态参考重复性为36 µm RMSE（99百分位），跨模态对齐不确定度为330 µm RMS（3928个标记点），限制了精度评估下限。</li></ul></article><article class="paper" id="paper-2612.26778" data-search="A wave-optics model of bent Laue crystals for beamline simulations 用于光束线仿真的弯曲Laue晶体波光学模型 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>用于光束线仿真的弯曲Laue晶体波光学模型</h3><a class="original" href="https://arxiv.org/abs/2612.26778" target="_blank" rel="noopener noreferrer">A wave-optics model of bent Laue crystals for beamline simulations ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-16（UTC）</p><p class="reason">读完可了解如何把弯曲Laue晶体作为单积分波光学元件嵌入光束线代码，并用衍射轮廓与积分反射率做单色器选型。</p>
+<h4>研究问题</h4><p>高能同步辐射光束线常用弯曲完美晶体Laue几何单色与聚焦，但有限厚度内Borrmann扇中的动力学衍射会产生两个焦点，位置和强度不能由几何光学或简单透镜公式预测；现有波光学代码多只支持平板Bragg晶体，有限差分Takagi–Taupin计算又难以嵌入整条光束线仿真。</p><h4>核心方法</h4><p>基于常应变梯度下Takagi–Taupin方程的闭式传播子，将弯晶作为WOFRY/OASYS波光学元件：对入射波前在Borrmann扇内做单次积分得到出射场，支持平板/圆柱弯曲、各向同性/各向异性（有效弹性因子ρ_eff）、对称/非对称切型、任意入射波前及点源前后传播；先计算并复用Kummer特殊函数，再结合Fresnel传播，可做x/q扫描和衍射轮廓。修正χ0、χh、χh̄的时间约定并用于双Laue单色器切型选择。</p>
+<h4>实验结果</h4><ul><li>与已发表计算对比，焦点位置多数在约1%内、最差约3%，焦宽在6%内；作者指出两处已发表焦宽可能有误。</li><li>155 µm金刚石111弯晶（R=−1 m、17 keV）中，积分反射率随非对称角快速增加，α=−40°时比对称情形增至19倍。</li><li>双Laue晶体对在|α|≥10°时保持单晶约90%的积分反射率，并基本保持单晶选择的带宽与通量。</li><li>针对ESRF ID11的70 keV Si 111双Laue单色器，取|α|=12.5°时接收角为47–50 µrad，对应ΔE/E≈1.7×10−3。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>弯晶单色器选型可先用Rowland条件固定半径以消除能量-位置相关，再按目标分辨率而非最大通量选非对称角；ID11案例以约一半最大积分反射率换取ΔE/E≈1.7×10−3，说明通量与分辨率需显式权衡。</li><li>波光学积分扫描可用N与1.1N两次结果作收敛哨兵：若轮廓明显变化则存在混叠；该检查可直接迁移到Fresnel/角谱类仿真。</li><li>将只依赖晶体配置的特殊函数预计算并在所有扫描点复用，可把q扫描降到秒级，适合把色散晶体元件纳入整线波光学优化。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>模型为一维、单色，尚未包含多色波前与光线追踪耦合。</li><li>计算未计入第一晶体的热载荷和热变形；双晶组合也未包含热变形效应。</li></ul></article><article class="paper" id="paper-2612.25525" data-search="Self-heating monitoring in nanofiber via Brillouin scattering 基于布里渊散射的纳米光纤自加热监测 CNRS CNRS laser">
+<div class="paper-meta"><span class="pill">CNRS</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>基于布里渊散射的纳米光纤自加热监测</h3><a class="original" href="https://arxiv.org/abs/2612.25525" target="_blank" rel="noopener noreferrer">Self-heating monitoring in nanofiber via Brillouin scattering ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-12-15（UTC）</p><p class="reason">可快速获得亚波长光纤的自加热定量阈值、长度/直径依赖和布里渊测温标定，判断是否需要在自身高约束波导中引入类似热监测。</p>
+<h4>研究问题</h4><p>亚波长二氧化硅纳米光纤中光场限制强、有效面积小，高功率连续光吸收会引起自加热，进而改变折射率/声速并影响非线性与传感测量；但自加热阈值、长度依赖及无损监测方法缺乏定量表征。</p><h4>核心方法</h4><p>采用热刷拉锥标准SMF28，制备腰区约950 nm、过渡区40 mm、腰长20/100 mm的两根绝热纳米光纤，1550 nm总插入损耗低于0.07 dB（透过率约98%）；用OBR 4600瑞利背散射确认几何一致性。以1550 nm CW泵浦，基于外差自发布里渊背散射监测L03声学共振（约9.18 GHz），同一激光既加热又测温，不施加拉伸，在环境温压下由布里渊频移反演温升（9.183 GHz处0.844 MHz/°C）；以温升1 K定义自加热阈值，并比较长度和直径影响。</p>
+<h4>实验结果</h4><ul><li>两根直径945 nm和955 nm的纳米光纤在1550 nm、95 mW CW泵浦下温升均约1 K。</li><li>泵浦功率高于30 mW后布里渊频移随功率线性增加，20 mm短纤和100 mm长纤斜率分别为13.4 MHz/W和11.3 MHz/W。</li><li>入射泵浦功率1 W时，L03共振移至9.194 GHz，对应11.5 MHz频移和15 K温升。</li><li>作者估算其他直径的自加热功率阈值随纳米光纤直径的平方增加。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>布里渊频移适合做高约束波导/光纤器件的原位热监测，但必须控制应变；本实验未拉伸时频移仅由热变化贡献，且作者指出幅度信息难以将光声效率与温升解耦，因此工程上应优先用频移而非幅度作为温度判据。</li><li>阈值对长度不敏感但功率斜率随长度变化，提示短腰区单位泵浦功率的温升更高；紧凑非线性纳米光纤器件中即使1 K阈值相同，散热设计仍应按短腰区局部热负荷评估。</li><li>阈值随直径平方恶化的定标表明，提高功率密度会快速降低自热阈值；做高功率1550 nm纳米光纤非线性器件时，应把直径/功率密度作为热预算的一阶约束，而不仅看线性损耗。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文只在环境温压、无气体吸收、1550 nm泵浦、两根直径945/955 nm且腰长20/100 mm的样品上验证；1 K阈值是作者定义的判据，向其他波长和更宽直径范围外推主要依赖估算，尚未系统验证。</li><li>布里渊频移对应变与温度同时敏感；实验通过不拉伸并避免操作样品抑制应变，但极细光纤仍易受机械扰动，且布里渊幅度不能可靠分离光声效率与温升。</li></ul></article><article class="paper" id="paper-2612.23394" data-search="Wide-field two-colour magneto-optical microscopy of altermagnetic domains in α-MnTe α-MnTe交错磁畴的宽场双色磁光显微成像 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>α-MnTe交错磁畴的宽场双色磁光显微成像</h3><a class="original" href="https://arxiv.org/abs/2612.23394" target="_blank" rel="noopener noreferrer">Wide-field two-colour magneto-optical microscopy of altermagnetic domains in α-MnTe ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-14（UTC）</p><p class="reason">可快速了解如何用双波长反号极值和热参考差分从共模背景中提取弱Kerr/Voigt信号，并判断该方法能否迁移到偏振敏感宽场检测。</p>
+<h4>研究问题</h4><p>传统扫描磁光显微和PEEM可分辨α-MnTe交错磁畴，但逐点扫描慢、依赖同步辐射；宽场宽带Kerr成像又因可见光窄带内Kerr谱正负振荡而自抵消。同时Kerr只对时间反演奇分量敏感，难以区分面内三个等价Néel轴。论文要解决如何用实验室宽场光学系统单次获取畴形貌并同时读出序参量符号与取向。</p><h4>核心方法</h4><p>在50 nm α-MnTe/InP(111)外延膜上搭建宽场极向磁光显微镜：宽谱LED经半片窄带滤波片分时切换至540 nm（15 nm带宽）与578 nm（21 nm带宽），分别对准极向Kerr谱反号极值；60×/0.7长工作距物镜给出约500 nm分辨率，检偏器偏离正交5±0.5°，以TN以上310 K图像作逐波长热参考并做比值相减，抑制照明、反射率和透过率共模起伏且无需磁饱和参考。制备3 μm条/500 nm槽、沿三个〈11̄00〉易轴排列的光刻光栅以钉扎Néel矢量，并在±80 mT面外场下热循环制备单畴；利用场冷极性反转前后图像线性组合分离Kerr（时间反演奇）与Voigt（偶）分量。</p>
+<h4>实验结果</h4><ul><li>70 K单畴态测得能量依赖的极向Kerr旋转最高约50 mdeg；310 K无可检测Kerr旋转。</li><li>在约束Néel矢量的光刻光栅中，&gt;100×80 μm²宏畴可由±80 mT面外场热循环可逆切换。</li><li>分离时间反演奇/偶分量后，Kerr与Voigt分量分别给出交错磁序参量的符号和Néel轴相对照明偏振的取向。</li><li>单色540 nm宽场成像的畴对比在180 K才出现，像素强度直方图由单峰变为双峰，对应相反Kerr信号畴的形成。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>双窄带反号极值+热参考比值相减可把弱磁光旋转转为高对比度差分图，并抑制光源、反射率与透过率共模起伏；迁移到偏振宽场检测时需确认目标信号在所选两带反号且存在可逆参考态。</li><li>将时间反演奇/偶分量通过正负场冷图像的线性组合分离，可同时读出Kerr符号与Voigt取向；适用于需区分旋光与线性双折射/取向的宽场测量，但需精确控制照明偏振和样品晶轴。</li><li>约500 nm分辨率、60×/0.7长工作距物镜和5±0.5°检偏偏置是弱Kerr信号宽场成像的关键工作点；光刻光栅钉扎Néel轴可提供大面积均匀单畴作为对齐与标定区域。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文显示单色540 nm对比在180 K才出现，远低于薄膜约300 K的TN；235–187 K因样品漂移无法可靠测量，且热参考归一化不能消除热收缩应变等非磁性温度效应。</li><li>分析判断：当前演示依赖低温恒温器、场冷制备单畴和约500 nm空间分辨率，未图案化区畴尺寸接近分辨率；向在线宽场检测迁移时需评估温控、偏振漂移与双波段图像配准。</li></ul></article><article class="paper" id="paper-2612.25073" data-search="Doppler-induced frequency anticorrelation and temporal extrabunching in holographic thermal light 全息热光中由多普勒诱导的频率反关联与时间超聚束 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>全息热光中由多普勒诱导的频率反关联与时间超聚束</h3><a class="original" href="https://arxiv.org/abs/2612.25073" target="_blank" rel="noopener noreferrer">Doppler-induced frequency anticorrelation and temporal extrabunching in holographic thermal light ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-15（UTC）</p><p class="reason">读完可知道移动随机光栅如何把单色激光分成相反百赫兹频移的共轭模，以及镜像对准和信号-LO程差对关联对比度的定量影响；但无实验数据。</p>
+<h4>研究问题</h4><p>全息热光由激光照明运动随机全息图产生两束共轭散斑场，已被用于模拟光子对的空间关联；但在单色照明下，两个共轭衍射级是否具有频率反关联、空间超聚束是否有时间对应尚不清楚。机械平移同时引入相反多普勒频移，需与普通运动散射体的多普勒展宽区分，并确定镜像收集与相干读出的条件。</p><h4>核心方法</h4><p>采用80×64、单元120 µm的随机二元相位全息阵列，每单元周期32–48 µm、初相0–2π独立均匀，2 µm栅格量化；633 nm照明，沿x以5.6–18.4 mm/s线性变速平移256 ms。透镜在后焦面镜像收集±1级，用同源本振和90°光混频作I/Q相干读出以判别频移符号；对照为12 µm随机相位屏。每源10,000块独立板、高斯束腰1.20 mm、1.5 kSa/s、384点、3.91 Hz频点；直接探测用双Dove棱镜的镜像反转Mach–Zehnder，6 kSa/s。</p>
+<h4>实验结果</h4><ul><li>在镜像收集的数值模拟中，两个共轭级在相反失谐 f2=-f1 处形成反斜脊，中位 g(2)(f,-f)=1.990±0.005；结果对应633 nm、w=1.20 mm、10,000块随机全息板、256 ms加速扫描。</li><li>镜像反转Mach–Zehnder直接探测中，扫描中心零延迟 gAA(2)=2.88、gAB(2)=1.01，而单级为1.95；镜像重组使零延迟自相关约为单级的1.5倍，而交叉相关近1。</li><li>随扫描速度从8 mm/s增至16 mm/s，合成拍频质心由406 Hz升至809 Hz，特征拍周期近减半。</li><li>垂直偏置0.30 mrad时，臂2仍保留99.1%的收光功率，但镜像相关中位数降至1.056；相关对比度对镜像失配远比对功率敏感。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>若把该方案迁移到外差HBT或相干测频，I/Q读出可消除单拍频只能给|f|的符号歧义；但有限线宽激光器需匹配信号与LO群延迟，保留90%相干拍频功率要求ΔνL[MHz]|Δℓg,j|[m]≤5.03，否则相关中位数会下降（10 MHz线宽下18 m失配已使模拟值降至1.650一线），适用于有同源本振的相干系统。</li><li>镜像模式的空间重叠决定关联对比度：0.30 mrad偏置时功率几乎不降但g(2)已降至1.056，预测过量相关半衰角约0.140 mrad；若迁移到类似Fourier收集系统，装调公差应按相关对比度而非功率预算设定，增大束腰可放宽角容忍度，但该数值仅针对633 nm、w=1.20 mm和0.10 mrad接收带。</li><li>移动随机光栅的±1级多普勒频移约117–575 Hz并随速度变化，可作为低频外差/相关测量的频率轴与速度标定方法；但只适合百赫兹频差和毫秒级响应，不能外推到高速测量或成像系统。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>全部结果来自数值模拟（10,000块独立全息板、理想I/Q与直接探测，另含线宽/接收机噪声模型），论文未报告实际光栅加工、衍射效率、装调或实验测量结果。</li><li>频移仅百赫兹量级、时间尺度毫秒，依赖机械平移随机全息阵列和镜像模式收集；实际系统中机械稳定性、光栅制造误差与光束质量的影响未在文中量化（分析判断）。</li></ul></article><article class="paper" id="paper-2612.24563" data-search="Image Quality Improvement based on the Variance of Diffusion Restoration Models : an Application to SAR and Medical Ultrasound Imagery 基于扩散恢复模型方差的图像质量提升：SAR与医学超声成像应用 CNRS CNRS optical_design">
+<div class="paper-meta"><span class="pill">CNRS</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>基于扩散恢复模型方差的图像质量提升：SAR与医学超声成像应用</h3><a class="original" href="https://arxiv.org/abs/2612.24563" target="_blank" rel="noopener noreferrer">Image Quality Improvement based on the Variance of Diffusion Restoration Models : an Application to SAR and Medical Ultrasound Imagery ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-12-15（UTC）</p><p class="reason">若你在做OCT/激光散斑相干成像或复图像反演，可扫读其方差估计与动态范围校正模型；对镜头/光机设计帮助有限。</p>
+<h4>研究问题</h4><p>SAR和医学超声等相干成像中，乘性散斑、加性噪声与系统PSF模糊同时存在；常规去斑多在取幅度/包络或对数压缩后处理，丢失原始统计并忽略加性噪声和模糊，扩散生成模型则多把多样本结果平均或仅作不确定性图，未用于乘性噪声下定量恢复。</p><h4>核心方法</h4><p>在未幅度检测的beamformed复图像上建立线性观测模型 s=H(m⊙p)+n，把实、虚部输入预训练DDPM的DDRM线性反演求解器；用多次随机采样得到的经验方差估计无散斑echogenicity p，并提出logistic-plus-linear经验模型刻画扩散随机性随p的非线性（高动态范围时在log10域拟合，再网格逆插值校正）。在ImageNet灰度化预训练模型上微调，未用SAR/超声数据；真实数据中将H简化为空间不变卷积核，并用11个平面波相干复合补偿。</p>
+<h4>实验结果</h4><ul><li>表1数值实验中，Case1、γ=0.01下修正方法p+的MAE 0.09±0.03、MSE 0.01±0.01、SSIM 0.40±0.13、PSNR 19.12±2.17 dB；其余Case/γ下p+在表中总体居前。</li><li>在真实SAR数据上，所提p^和p+定量上多数超过SRAD，并与其他方法竞争。</li><li>在ER体模数据集上，p^背景几乎无回声、不真实；校正后p+背景更接近现实。</li><li>简化H后，论文报告采样时间由一分钟降至两秒（其设置含256×256图像、50次迭代与NVIDIA A100）。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>对OCT/激光散斑复图像，可把扩散模型多次随机采样的方差而非均值作为强度估计量；论文在未取幅/未对数压缩的实虚部上实现，提示OCT若保留复信号并已知或估计PSF，可用同样统计反演，但需按OCT散斑统计重新标定。</li><li>工程上可用空间不变卷积核、实虚部分别DDRM和约20~200次样本换取秒级推理；若光学系统PSF空间变化显著，需分块或用非平稳核，否则模型误差会增加。</li><li>跨域迁移前先做目标域标定：论文方差-强度曲线由ImageNet自然图像拟合且模型未用SAR/US微调；SAR仅5幅TerraSAR-X，US为PICMUS（128阵元、5.208 MHz、11平面波、f-number 1.75），复杂结构可能需域内微调或重新拟合ζ系数。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>作者明确承认：为降低计算量假设空间不变模糊，真实SAR/超声中空间变化PSF会带来模型误差；扩散迭代仍影响推理时间。</li><li>验证未覆盖OCT/SAS，作者列为未来工作；ImageNet先验在复杂结构可能需域内微调，且论文未给出光学系统/激光参数或光学实验。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>片上MZI光谱引擎的两条路线：物理傅里叶直读与开关阵数字重构</h3><p>两条路线都建立在非平衡MZI网络加单点探测上，但分工不同。APFE（2612.26066）在220 nm SOI上做32级臂长差递增MZI，输出非相干合束到单InGaAs PD，按谐波阶次同步扫相位直读光谱，无需数字反演；实测3 dB带宽约320 kHz、十个月SNR 54–58 dB、500 nm范围内1.2–2.5 nm分辨率与14.4 pm峰位MAE，更细分辨率依赖更高阶数，正文未给实测样机。dFT（2612.25041）在AIM有源SOI上只用5级热光开关（10个开关、ΔL=1.5 µm、1024态）加模拟移相器与末端选通开关，片上Ge PD并经TEC热管理封装，靠0.01 nm步进、4096×38001校准矩阵做欠定重构，得到1260–1640 nm、10 pm分辨率；同一网络可作notch，实测平均消光20.9 dB（受Ge PD暗电流限制），&gt;60 dB仅为设计投影，Ge响应在1600 nm以上衰减限制有效跨度。工程判断（推断）：需要无反演延迟的持续数据流、1–2 nm分辨率足够的FBG解调或过程监测，宜选直读型；需10 pm级分辨、强泵浦抑制或可重构滤波且能承担标定与TEC，宜选开关阵型。两者都须把热串扰、探测器长波响应与标定漂移列为首要评估项。</p><div class="sources"><a href="#paper-2612.26066">面向光谱智能的信息中心光子学</a> · <a href="#paper-2612.25041">无多路复用劣势的宽带高分辨数字傅里叶变换光谱</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>
