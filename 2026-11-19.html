@@ -1,0 +1,166 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-11-19</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-11-19</h1><p class="lede">本期 7 篇，按阅读价值排序。</p><div class="metrics"><div><strong>7</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>计算光谱/偏振成像转向编码与反演</h3><p>基于当天样本的推断：高速宽场高光谱、梯度超表面、多照明RGB和单像素成像都不再依赖逐波长扫描或离散滤光片，而是用时间、空间、照明或结构梯度编码光谱/偏振，再用傅里叶、稀疏或正则反演重建。代价是速度、分辨率与硬件复杂度之间出现新的取舍，且重建质量更依赖标定、噪声和先验模型，不能据此断言全行业已整体转向该路线。</p><div class="sources"><a href="#paper-2611.26097">高速宽场高光谱成像：事件相机耦合共光路双折射干涉仪</a> · <a href="#paper-2611.25598">用于多维光学信息探测的无缝梯度像素</a> · <a href="#paper-2611.25520">多照明光谱反射率重建：一种利用数字摄影的高光谱成像方法</a> · <a href="#paper-2611.25700">利用时间混叠的实时单像素成像：统一校准与复合读出框架</a></div></article><article class="trend"><h3>高功率激光诊断更强调实际工况定量化</h3><p>基于当天样本的推断：金刚石拉曼加热、拍瓦激光单发次焦斑与相干链路纵向功率监测都把测量对象从理想小信号或离线指标推进到实际高功率/在役工况，分别给出热源项、全功率焦斑和链路异常位置。三者共同要求把热畸变、偏振/脉宽、算法窗口与实验公差纳入定量模型；但样本分属不同系统，不能外推为所有高功率激光与光通信的普遍做法。</p><div class="sources"><a href="#paper-2611.24856">金刚石中的拉曼诱导克尔效应与加热</a> · <a href="#paper-2611.25552">千瓦焦级拍瓦激光器单发次焦斑尺寸的直接测量</a> · <a href="#paper-2611.25353">相干DSP ASIC上的分布式光纤监测：纵向功率监测的实现</a></div></article><article class="trend"><h3>系统标定与误差建模成为精度瓶颈</h3><p>基于当天样本的推断：无论是事件相机干涉高光谱、铝球扫描焦斑、多照明反射率还是带宽受限单像素成像，论文都把相当篇幅用于照明谱、位置、时序、探测器冲激响应或统计模型标定；微弱失配即可改变重建结果，例如GDD失配、微秒级时序偏移和高斯分量不可辨识。可见在这些样本中，算法反演的上限更多由系统误差与标定稳定性决定，而非单纯探测通道数。</p><div class="sources"><a href="#paper-2611.26097">高速宽场高光谱成像：事件相机耦合共光路双折射干涉仪</a> · <a href="#paper-2611.25552">千瓦焦级拍瓦激光器单发次焦斑尺寸的直接测量</a> · <a href="#paper-2611.25520">多照明光谱反射率重建：一种利用数字摄影的高光谱成像方法</a> · <a href="#paper-2611.25700">利用时间混叠的实时单像素成像：统一校准与复合读出框架</a> · <a href="#paper-2611.24856">金刚石中的拉曼诱导克尔效应与加热</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2611.26097">高速宽场高光谱成像：事件相机耦合共光路双折射干涉仪</a><span>用事件相机记录连续扫描双折射干涉条纹，约200 ms获取一个宽场傅里叶高光谱数据立方体。 </span></li><li><a href="#paper-2611.24856">金刚石中的拉曼诱导克尔效应与加热</a><span>用相位敏感非简并泵浦-探测完整提取金刚石电子/拉曼χ⁽³⁾，并以光热偏转量化共振拉曼双光子吸收的局域加热。 </span></li><li><a href="#paper-2611.25552">千瓦焦级拍瓦激光器单发次焦斑尺寸的直接测量</a><span>用铝球遮挡扫描与贝叶斯双高斯拟合测量LFEX四束单发次焦斑，热畸变使D50增至102–164 µm、峰值强度降至1.0–2.2×10^18 W/cm²。 </span></li><li><a href="#paper-2611.25598">用于多维光学信息探测的无缝梯度像素</a><span>准BIC硅纳米柱无缝梯度超表面把波长、偏振和近场折射率编码为空间强度图样，单次近红外成像实现光谱/偏振重构与无标记传感。 </span></li><li><a href="#paper-2611.25353">相干DSP ASIC上的分布式光纤监测：纵向功率监测的实现</a><span>在3 nm 800G相干DSP ASIC中实现在役纵向功率监测，1005 km内定位异常且不损Q因子与模块功耗。 </span></li><li><a href="#paper-2611.25520">多照明光谱反射率重建：一种利用数字摄影的高光谱成像方法</a><span>用多组已知LED照明下的RGB图像和光滑正则化逐像素重建高光谱反射率，在色卡与蝴蝶样本上与直接高光谱测量接近。 </span></li><li><a href="#paper-2611.25700">利用时间混叠的实时单像素成像：统一校准与复合读出框架</a><span>把探测器链的时间拖尾从失真变成编码资源：标定完整历史算子，并用槽内/槽间复合读出直接从混叠观测重建单像素图像与视频。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2611.26097" data-search="High-Speed Widefield Hyperspectral Imaging 高速宽场高光谱成像：事件相机耦合共光路双折射干涉仪 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>高速宽场高光谱成像：事件相机耦合共光路双折射干涉仪</h3><a class="original" href="https://arxiv.org/abs/2611.26097" target="_blank" rel="noopener noreferrer">High-Speed Widefield Hyperspectral Imaging ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-19（UTC）</p><p class="reason">可了解如何用事件读出替代傅里叶高光谱的密集帧采集，以及恒亮/调制照明两种事件重建策略在速度、光谱保真度和数据稀疏性上的取舍。</p>
+<h4>研究问题</h4><p>传统傅里叶变换高光谱成像需在光程扫描中逐点采集密集全视场干涉图，单数据立方体常需数千帧和约15分钟，受读出带宽、存储与运动敏感性限制；事件相机虽能稀疏记录强度变化，但此前方案多依赖光谱扫描照明或额外帧式探测器。</p><h4>核心方法</h4><p>在4×显微物镜后接入NIREOS GEMINI共光路双折射干涉仪（TWINS），以50 mm焦距镜头将干涉图像成像到1280×720 Prophesee EVK4事件相机。连续平移双折射楔（−0.4~+0.4 mm，2 mm/s），比较恒亮LED与6 kHz方波调制LED两种事件读出：前者输出导数型干涉图，需在傅里叶域按干涉空间频率补偿；后者借暗态复位形成强度型干涉图，可直接傅里叶变换重建。另以反射式微粒和运动共动坐标变换演示动态场景重建。</p>
+<h4>实验结果</h4><ul><li>相对传统步进扫描帧式参考（约15 min），两种事件采集方案均实现超过3个数量级的加速，进入实时采集速度。</li><li>恒亮LED/导数型方案在−0.2~+0.2 mm有效干涉区间、2 mm/s楔扫描下约200 ms完成采集，折合约5个高光谱数据立方体/秒。</li><li>6 kHz LED调制辅助方案达到实验测量的17.9 nm光谱分辨率和2.5个数据立方体/秒的有效采集率。</li><li>对四种滤光片的重建光谱与光谱仪参考的Pearson相关均值由导数型约84%提高到调制型91%。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>事件相机响应对数强度变化，连续扫描FT干涉仪天然给出导数型干涉图；若只关心归一化光谱形状，可在频域除以干涉空间频率补偿，但该1/ν权重会放大低对比度区噪声，适合光通量充足且以相对光谱识别为目标的系统。</li><li>在照明端加固定频率方波调制，以暗态作为复位参考，可把事件流转换为强度型干涉图并扩大有效扫描范围；代价是采集率由约5 Hz降至2.5 Hz、零值稀疏度由94.2%降至82.7%，适合LED或投影照明可同步调制的宽场高光谱系统。</li><li>TWINS干涉仪电机原为步进扫描设计，连续扫描的机械漂移与位置误差会限制相位和高频光谱信息；迁移到在线检测时宜改用连续扫描执行机构并配同步位置编码，在傅里叶重建前用事件计数轨迹做共动补偿。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>重建幅度不是绝对强度、透射率或反射率；事件阈值、量化和内部参考状态会影响幅值，本文仅用归一化光谱形状与Pearson相关评估，绝对辐射标定尚未完成。</li><li>GEMINI电机按步进扫描优化，未研究高于2 mm/s的平移速度；5 Hz采集率被作者明确为系统级概念验证而非事件传感器时间上限，连续扫描的位置误差也是限制。</li></ul></article><article class="paper" id="paper-2611.24856" data-search="Raman-induced Kerr effect and heating in diamond 金刚石中的拉曼诱导克尔效应与加热 NIST NIST laser">
+<div class="paper-meta"><span class="pill">NIST</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>金刚石中的拉曼诱导克尔效应与加热</h3><a class="original" href="https://arxiv.org/abs/2611.24856" target="_blank" rel="noopener noreferrer">Raman-induced Kerr effect and heating in diamond ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-11-18（UTC）</p><p class="reason">读完可掌握如何用双色泵浦-探测把电子与拉曼χ⁽³⁾分开，并获得可直接进入热模型的偏振相关热源项及关键实验公差。</p>
+<h4>研究问题</h4><p>金刚石的n2测量因拉曼贡献随脉宽、偏振和双色失谐变化而分散，单束法与ISRS对高频声子（1332 cm−1）的电子/拉曼分离和精度受限；同时高功率金刚石拉曼激光中，泵浦-斯托克斯共振附近由拉曼双光子吸收引起的热沉积缺少可量化的偏振热源项。</p><h4>核心方法</h4><p>采用基于光谱干涉的相位敏感非简并泵浦-探测：1024 nm、250 fs泵浦；OPA探测在860–940 nm调谐，经ZnSe展宽到长于泵浦以单次采集时域响应；样品为(001) CVD金刚石，厚(514±5) μm。以θ=0–350°（10°步进）和Δω/2π=25–60 THz的相移数据，对电子χ⁽³⁾张量及拉曼“平滑/光栅”项联合加权拟合，提取n2,&lt;100&gt;、σ、δ和fR。第二组以GDD匹配的1030/905 nm啁啾脉冲（11/15 ps）测透射能损，用633 nm CW HeNe做光热束偏转。</p>
+<h4>实验结果</h4><ul><li>在近1 μm的绝对测量中，n2,&lt;100&gt;=(7.1±0.9)×10−16 cm²/W，拟合得σ=−0.39±0.04、δ=0.28±0.03、fR=0.063±0.006。</li><li>结合n2,&lt;100&gt;与fR，拉曼极化率|αR|=(3.7±0.3)×10−16 cm²。</li><li>在声子共振附近，长脉冲极限下的有效拉曼双光子吸收系数β在假定Γ下最大可达4 cm/GW。</li><li>双色共振激发时，脉冲时间重叠较时间分离使总透射能减少44.6 nJ，对应能量沉积到光学声子。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>双束泵浦-探测中的拉曼光栅项呈cos²(2θ)角度依赖且靠近声子共振增强，而单束“平滑”项角度依赖不同；做n2绝对标定或高功率激光建模时，若只测单一偏振或单一脉宽，可能把双束拉曼耦合误并入电子χ⁽³⁾。</li><li>由绝对n2和fR导出的βR可作为高功率金刚石拉曼激光的体热源项，用于按泵浦-斯托克斯失谐和偏振评估热管理；它区别于线缺陷吸收及电子双光子产生的自由载流子吸收。</li><li>在受激拉曼光热成像或热导率计量中，两束脉冲的GDD失配会直接降低加热效率；应把啁啾匹配和空间重叠作为关键实验公差，因为12% GDD失配即可使预测热沉积降约4.5倍。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>当前配置可测到Δω/(2πc)≈300 cm−1，更低频声子需改进泵浦光抑制或改用ISRS；CVD金刚石局部微应变诱导的双折射可能影响测量（证据E21、E22）。</li><li>热沉积实测峰值100 mJ/cm³比理想啁啾匹配预测448 mJ/cm³低约4.5倍；原文归因于GDD失配与空间重叠不完美，12% GDD失配即可解释（证据E18、E19）。</li></ul></article><article class="paper" id="paper-2611.25552" data-search="Direct measurement of the on-shot focal-spot size of a kilojoule-class petawatt laser 千瓦焦级拍瓦激光器单发次焦斑尺寸的直接测量 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>千瓦焦级拍瓦激光器单发次焦斑尺寸的直接测量</h3><a class="original" href="https://arxiv.org/abs/2611.25552" target="_blank" rel="noopener noreferrer">Direct measurement of the on-shot focal-spot size of a kilojoule-class petawatt laser ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-19（UTC）</p><p class="reason">读完可掌握无终级波前采样的遮挡扫描焦斑测量流程，以及压缩器前置变形镜对保持窄核和提升峰值强度的作用。</p>
+<h4>研究问题</h4><p>LFEX拍瓦激光终级光学未测波前，用户无法获得单发次焦斑尺寸和靶面峰值强度；主放大器闪光灯泵浦热畸变会改变焦斑，且四束中仅H2在压缩器前有变形镜DFM400，需要给出可复核的整机测量方法与各束参考值。</p><h4>核心方法</h4><p>在靶焦面放置直径25–300 µm镀铝玻璃球，逐发次扫描球径，用靶室外量热计测绕球透射能量、以压缩前IMAP能量归一；准直光用近场相机同样测透射率。用双分量高斯混合模型拟合归一化环围能量，PyMC贝叶斯推断得到D50、窄/宽分量能量分数和峰值强度，并纳入±10 µrad指向抖动；FLASH二维轴对称流体模拟估计等离子体膨胀约5 µm。与OMEGA-EP等采样波前重建不同，该方法不需要终级采样光学，直接测达靶能量。</p>
+<h4>实验结果</h4><ul><li>闭环优化所有变形镜后，最佳准直光H2的D50=34 (+4/−5) µm（H1–H3为34–56 µm），约为10 µm衍射极限的3倍。</li><li>全功率热畸变下H2的D50展宽到102 (+9/−8) µm，250 J、1.3 ps时峰值强度降至2.2 (+0.6/−0.9)×10^18 W/cm²，约为准直光条件的1/9。</li><li>全功率四束D50为102–164 µm，为全孔径衍射极限10 µm的10–16倍（准直光为3.4–11倍）。</li><li>全功率下H2窄分量能量分数由68%降至38%，宽分量相应由32%升至62%。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>高能激光终级没有波前采样时，可用镀铝球遮挡扫描加环围能量贝叶斯拟合给出靶面实际D50和峰值强度；适合作为设施用户参考或运行验收，不适合诊断具体像差，且小半径分辨率受最小球25 µm和等离子体膨胀约5 µm限制。</li><li>主放大器热畸变是焦斑展宽主因，放大器内DFM75/125无法完全补偿；将变形镜放在压缩器后（DFM400）可清除压缩器和终级光学波前误差，使窄核能量分数提高约15个百分点并在相近D50下峰值强度约翻倍。若系统追求峰值强度而非仅D50，应优先在热畸变和压缩器之后做闭环校正。</li><li>双分量拟合显示宽分量在轴上强度占比虽小（S约2–7%），仍可携带32–49%的总能量；仅用D50或轴上强度会漏掉中空间频段误差贡献，建议在焦斑规范中同时跟踪窄/宽分量能量分数。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文明确：方法仅给每束方位角平均的环围能量，不能诊断像差；小半径分辨率受最小球25 µm与等离子体膨胀约5 µm限制；四束合成焦斑尚未测量，将由升级后的波前诊断补充。</li><li>论文明确：全功率数据用最大充电电压下降低种子能量模拟，依据输出通量远低于饱和通量且B积分约0.1 rad；H1/H3/H4全功率双分量模型不可辨识，只能单高斯拟合。</li></ul></article><article class="paper" id="paper-2611.25598" data-search="Seamless Gradient Pixels for Multidimensional Optical Information Interrogation 用于多维光学信息探测的无缝梯度像素 Beijing Institute of Technology / Zhejiang University Beijing Institute of Technology Zhejiang University optical_design">
+<div class="paper-meta"><span class="pill">Beijing Institute of Technology</span><span class="pill">Zhejiang University</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>用于多维光学信息探测的无缝梯度像素</h3><a class="original" href="https://arxiv.org/abs/2611.25598" target="_blank" rel="noopener noreferrer">Seamless Gradient Pixels for Multidimensional Optical Information Interrogation ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-11-19（UTC）</p><p class="reason">读完可判断连续梯度超表面能否替代离散滤光片阵列，并了解分辨率、光谱范围、偏振精度与重构算法、Q值及制造公差之间的工程取舍。</p>
+<h4>研究问题</h4><p>传统高分辨率光谱/偏振测量依赖离散滤光片阵列、旋转偏振片或时间扫描，系统复杂且采集慢；现有梯度超表面多面向单一参数读取，缺少把远场光场探测与近场折射率传感统一到单芯片的架构。</p><h4>核心方法</h4><p>在二氧化硅衬底上制备带缺口的非对称硅纳米柱准BIC超表面（周期1 μm、柱高200 nm），以半径缩放因子η和取向角θ为连续梯度，把(λ, ψ)映射到正交(x, y)强度图样；缺口尺寸调Q与共振，蛇形一维像素延长编码路径，双正交梯度像素用单张近红外图像重构光谱与偏振。与离散滤光片阵列不同，相邻元原子无缝空间复用，无需独立通道滤光区；自由形态梯度还可定制波长/偏振选择图样。光谱以带箱约束的ℓ1正则最小二乘(LASSO)解码，偏振用正弦基重构；同一芯片扩展至远场水吸收和近场折射率传感。</p>
+<h4>实验结果</h4><ul><li>单像素光谱重构在250 μm占位内达到亚100 pm分辨率、100 nm光谱范围。</li><li>双正交梯度像素的窄带光谱重构覆盖80 nm范围，最小测试波长间隔1 nm（理论估计0.5 nm）。</li><li>偏振角重构覆盖0–180°，最小误差0.29°。</li><li>在固定照明波长1502 nm下，局部折射率变化引起共振条纹位置Δx移动，实现近场折射率传感与成像。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>连续结构梯度与相邻元原子空间复用使高分辨率不必依赖极高Q值，估计Q值几百即可，可降低对极端共振和严苛光刻公差的依赖；迁移到片上光谱/偏振传感时，应以标定和稀疏重构算法换取硬件简化。</li><li>把波长和偏振分别投影到x、y正交方向，可将二维参数空间直接变成空间强度图样，避免依赖重型神经网络，适合小型快照光谱-偏振相机架构。</li><li>近场传感与入射光场共用同一强度读出时存在耦合；原文提出用两个不同响应灵敏度的通道构成系数矩阵来解耦。实际迁移应预留双灵敏度或参考通道并完成系数标定。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>原文明确指出，同时存在入射光变化与局部介电环境变化时，需未来采用两个不同响应灵敏度的传感通道来解耦；当前单通道不能独立重构二者。</li><li>分析判断：演示主要限于近红外约1500–1630 nm、实验室光学平台和已制备的单个/少量器件；未给出量产一致性、温漂、长期稳定性或大阵列像素间一致性数据。</li></ul></article><article class="paper" id="paper-2611.25353" data-search="Distributed Fiber Monitoring on a Coherent DSP ASIC: Implementation of Longitudinal Power Monitoring 相干DSP ASIC上的分布式光纤监测：纵向功率监测的实现 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>相干DSP ASIC上的分布式光纤监测：纵向功率监测的实现</h3><a class="original" href="https://arxiv.org/abs/2611.25353" target="_blank" rel="noopener noreferrer">Distributed Fiber Monitoring on a Coherent DSP ASIC: Implementation of Longitudinal Power Monitoring ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-19（UTC）</p><p class="reason">可快速判断片上LPM的算法降内存、DSP旁路架构和CPR/Δz整定是否适用于自家相干模块或光纤链路监测方案。</p>
+<h4>研究问题</h4><p>相干DSP与可插拔模块通常只能给出整条链路的累计CD、DGD、SOP、PDL等指标，无法空间定位；LPM虽能由接收业务提取纵向功率剖面，但其最小二乘矩阵需数百MB至GB存储和求逆，且依赖调制格式，难以满足OSFP模块的功耗与面积约束。</p><h4>核心方法</h4><p>把最小二乘LPM改为解析式辅助估计：利用闭式空间相关函数由链路与信号参数直接确定卷积核，不构造或存储G†G，统计上保持LS解并兼容QPSK/16QAM/PCS-QAM；在Rx DSP线性补偿后抽头，用硬判决重建发射波形并用PS/TS替换已知符号，片上完成功率剖面累加平均，结果经I²C读出，不导出原始波形；核心逻辑面积小于DSP芯片面积的1%。</p>
+<h4>实验结果</h4><ul><li>在1005 km、400ZR+（DP-QPSK，118.2 GBd）链路上，片上LPM与OTDR参考的RMS误差为0.43 dB（不含跨段过渡区），空间采样分辨率为Δz=2.1 km。</li><li>在450 km、800ZR+（DP-16QAM，118.2 GBd）链路上，LPM与OTDR的RMS误差为0.60 dB。</li><li>链路中注入2.3 dB损耗、1.8 dB额外增益和1.8 dB损耗三处异常时，正常与异常剖面差超过4σ的LPM噪声，三处均被定位。</li><li>LPM开/关连续测量中pre-FEC Q因子变化保持在±0.04 dB内，未观察到可测信号质量退化。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>在DSP中把LPM作为接收链路的旁路抽头并在片上完成平均，可免去高速原始波形导出与外部控制器依赖；对可插拔模块，关键是保持主DSP链路无扰动，论文中Q因子±0.04 dB且模块功耗无可测增加，说明该旁路架构适合功耗受限的在役监测。</li><li>跨厂商发射机互通已达到0.63 dB（QPSK）和0.70 dB（16QAM）的剖面RMS偏差，但发射端第一跨差异较大并随CD致ISI沿链路衰减；工程部署若跨厂商共存，应关注第一跨校准与发射波形/带宽差异，而非只看全程RMS。</li><li>LPM的精度由可调参数窗口决定：Δz=2.1 km位于稳定区，CPR平均窗增大使剖面收敛但过大会削弱激光相位噪声跟踪；在役模块需联合整定CPR窗、空间采样步长和累计符号数，避免NL相位被CPR吃掉或问题病态化。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>实验仅覆盖400ZR+ QPSK与800ZR+ 16QAM，PCS-QAM仅由解析式估计器设计上兼容，未给出实测；WDM负载由频谱整形ASE模拟，异常由VOA/EDFA人为插入，链路为G.652D实验链路。</li><li>重建发射波形依赖硬判决，判决错误会引入功率剖面的系统下偏和SNR惩罚，高阶64QAM更明显；论文用PS/TS替换部分硬判决，但基于FEC重编码的无错方案计算与存储开销大。 </li></ul></article><article class="paper" id="paper-2611.25520" data-search="Multi-Illumination Spectral Reflectance Reconstruction: A method for hyperspectral imaging using digital photography 多照明光谱反射率重建：一种利用数字摄影的高光谱成像方法 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>多照明光谱反射率重建：一种利用数字摄影的高光谱成像方法</h3><a class="original" href="https://arxiv.org/abs/2611.25520" target="_blank" rel="noopener noreferrer">Multi-Illumination Spectral Reflectance Reconstruction: A method for hyperspectral imaging using digital photography ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-19（UTC）</p><p class="reason">读完可掌握多照明高光谱重建的建模、照明/相机标定和正则参数选择，判断是否能用普通相机替代高成本高光谱相机。</p>
+<h4>研究问题</h4><p>传统光谱反射率测量中，光纤光谱仪空间分辨率低，数码相机光谱通道少；单照明RGB反演受同色异谱和病态逆问题影响，机器学习方法又依赖训练数据且泛化性受限。论文要解决如何在保持空间分辨率的同时，用普通RGB相机和多个已知光谱照明重建逐像素光谱反射率，并预测不同观察者的视觉响应。</p><h4>核心方法</h4><p>建立 P=Cρ 线性传感模型，将多照明、多通道像素值拼接，以像素值均方误差加反射谱一阶导数/拉普拉斯光滑正则为目标，按像素求解带 0≤ρ≤1 约束的最小二乘；正则参数 w 可用最稳定自适应法选取。实验在自制暗箱内用 8 种 LED（R/G/B/W/T/V 及 395、365 nm UV），改装去 UV/IR 截止滤光的 Nikon D7100 配 Coastal Optics 60 mm 1:4 UV-VIS-IR Apo 微距镜头，RAW 固定 1/100 s，4×4 像素合并后 1509×1005、视场 16.9×11.2 cm；用光谱仪和 Spectralon 白板测照明谱并做空间光强二阶多项式校正，另建单色仪扫描高光谱装置作参考，重建波段为 370–720 nm。</p>
+<h4>实验结果</h4><ul><li>在 Munsell 色样上，重建误差随照明数增加而下降，并在约 4–5 种照明后趋于平台。</li><li>在 24 色块 ColorChecker 实拍数据上，重建反射率与高光谱测量的中位 CIEDE2000 色差约为 2–3 JND。</li><li>在 CAVE 合成高光谱场景上，逐像素重建图像几乎处处与真值在 JND 内不可区分。</li><li>在蝴蝶标本的四个色斑上，重建反射谱与光谱仪和高光谱测量吻合良好。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>多照明把光谱维转成照明维，适合大面积色度或缺陷检测；前提是照明谱线性独立、覆盖目标波段，且相机响应保持线性并做空间照明校正。</li><li>若扩展到 UV/NIR，需同时更换 UV/IR 截止滤光片或镜头并实测相机灵敏度和光源谱；本文 370–720 nm 限制说明波段边缘误差和照度不足会直接限制重建。</li><li>实测噪声下正则化 w 应明显大于无噪声合成数据的 w；可用帕累托最稳定法或分区/少量实测标定选 w，避免过拟合振荡。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>半透明样本在明亮反射背景暗箱中会引入透射光，导致黄色/橙色区域反射率系统性偏高；论文未建模荧光、虹彩等机制，也未测透射谱和双向反射分布。</li><li>不同照明图像必须严格配准；RGB 去马赛克降低空间分辨率；本文重建受相机灵敏度和氙灯输出限制仅覆盖 370–720 nm，未验证 UV 重建。</li></ul></article><article class="paper" id="paper-2611.25700" data-search="Real-Time Single-Pixel Imaging via Exploiting Temporal Mixing: A Unified Calibration and Composite Readout Framework 利用时间混叠的实时单像素成像：统一校准与复合读出框架 机构待核验 display">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>利用时间混叠的实时单像素成像：统一校准与复合读出框架</h3><a class="original" href="https://arxiv.org/abs/2611.25700" target="_blank" rel="noopener noreferrer">Real-Time Single-Pixel Imaging via Exploiting Temporal Mixing: A Unified Calibration and Composite Readout Framework ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-19（UTC）</p><p class="reason">若使用带宽受限的单像素探测器、DMD和ADC做高速成像，可据此判断是否值得用全历史标定、槽内/槽间复合读出和直接重建，替代逐槽稳态等待或先做波形反演。</p>
+<h4>研究问题</h4><p>高速单像素成像中，DMD等空间调制速率接近或超过探测器—放大—ADC接收链带宽时，相邻图案的响应拖尾造成时间混叠，破坏测量正交性和压缩感知先验；提升带宽或先做波形反演又受增益—带宽折衷与病态噪声放大限制。</p><h4>核心方法</h4><p>在LED照明的反射式DMD单像素系统上，以全黑/全白二值参考序列联合辨识接收链的因果线性冲激响应与ADC—DMD时序对应，构建历史权重矩阵W和有效算子A=WP；再将槽间互补均值差与槽内时间斜率两类线性读出R同时作用于观测和有效图案，得到z=RWP~x，并以TV正则直接联合求解目标，而不恢复单图案投影。进一步把调制率、互补图案排序C11/C44、模拟/数字滤波和槽内采样相位作为联合设计变量，并把历史模型扩展到两帧耦合的直接视频重建。</p>
+<h4>实验结果</h4><ul><li>留出参考波形验证中，归一化预测误差NRMSE保持在1.0%（1.8 kHz链）和2.4%（18 kHz链）以下，支持将接收链作为完整历史线性算子标定。</li><li>350 Hz接收链的Joint仿真重建达到23.86 dB（Cameraman）和28.47 dB（Peppers）。</li><li>固定采样计划的对照中，1.8 kHz响应相对理想无记忆采样给出2.20–4.38 dB的PSNR增益，说明亚调制采样收益来自历史空间编码而非仅降噪。</li><li>在1.8 kHz接收链上实现免硬件同步的实时成像，最高256×256像素、约25帧/s，证明调制速率可远超接收链带宽。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>带宽受限探测器的选型逻辑可被反转：只要接收链近似线性时不变且标定稳定，可保留窄带高跨阻增益，并让DMD调制率高于接收带宽，用槽内瞬态提供额外空间约束；但该收益依赖扰动以低频为主，宽带噪声升高时优势会缩小。</li><li>槽内采样相位、互补图案排序和滤波应在系统设计阶段联合优化：同槽多相位差分可产生目标依赖的有效图案；低白噪声时相邻C11略优，而高白噪声占比时C44高2.42 dB；强低通下Joint会把权重转向槽内分支（ρin从0.08%升至99.8%）。</li><li>可将接收链冲激响应与空间调制解耦：冻结ˆh，仅用嵌入式参考更新时序并重算W，即可跨ADC/DMD速率、跨日期和独立探测链复用；但时序配准是硬约束，±5 µs错位已使NRMSE由0.752%升至约2.3%，在线部署需参考保护段和时延标定。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>当上游白噪声从0.1%升至1% RMS时，350 Hz Joint虽远优于同带宽常规读出，但略低于50 kHz最佳常规配置；论文还指出持续饱和、热漂移和强度依赖非线性会破坏时序配准/前向一致性。</li><li>动态定量评估以留出观测预测RMSE而非逐像素视频真值；跨帧耦合在4组录像中3组改善、1组误差增加6.07%，作者称可能源于分段恒定帧近似但未独立确认；转盘/液晶SLM等跨调制器迁移仍属概念性讨论（分析者判断）。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>计算光谱成像的四条编码路线与工程适用条件</h3><p>当天样本给出四条路线：事件相机耦合连续扫描双折射干涉仪以约200 ms采集宽场数据立方体，恒亮/调制照明分别输出导数型与强度型干涉图，后者达17.9 nm分辨率和2.5 Hz，但幅度非绝对且需运动扫描；梯度超表面把波长、偏振映射到空间图样，单次近红外成像实现光谱-偏振及近场传感，其亚100 pm单像素光谱、80 nm双正交窄带覆盖等指标依赖Q值、纳米加工和LASSO标定；多照明RGB用4–5种以上LED把光谱维转成照明维，370–720 nm重建达约2–3 JND，适合大面积颜色/缺陷检测，但需严格配准与照明谱校正；单像素DMD则把探测器时间拖尾纳入前向算子，以1.8 kHz链实现256×256、约25帧/s，时序偏移±5 µs即使误差显著上升。推断性工程建议：追求快照无运动、超紧凑且目标波段近红外时优先超表面；大视场低成本可见光检测可选多照明RGB；动态宽场相对光谱识别可选事件傅里叶方案；带宽受限高速二维成像可选单像素历史标定路线，但四者都应先做系统误差预算与标定复用验证。</p><div class="sources"><a href="#paper-2611.26097">高速宽场高光谱成像：事件相机耦合共光路双折射干涉仪</a> · <a href="#paper-2611.25598">用于多维光学信息探测的无缝梯度像素</a> · <a href="#paper-2611.25520">多照明光谱反射率重建：一种利用数字摄影的高光谱成像方法</a> · <a href="#paper-2611.25700">利用时间混叠的实时单像素成像：统一校准与复合读出框架</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>
