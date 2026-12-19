@@ -1,0 +1,126 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-12-12</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-12-12</h1><p class="lede">本期 2 篇，按阅读价值排序。</p><div class="metrics"><div><strong>2</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>器件物理非理想性被显式纳入光学编码与解码模型</h3><p>基于当天两篇样本可作有限推断：无论是可编程硅光网格还是DMD条纹投影，性能瓶颈都不只来自理想光学模型，而来自器件实际几何、损耗与坐标定义。前者需处理耦合/路由损耗和探测器电平分辨率，后者需处理输入像素与微镜中心失配；两者都通过建模并调整编码/解码条件来减小系统误差。</p><div class="sources"><a href="#paper-2612.20444">可编程集成光子网格的传输中计算</a> · <a href="#paper-2612.19703">面向高精度条纹投影轮廓术的微镜中心感知相位匹配与投影误差校正</a></div></article><article class="trend"><h3>量化位深与检测分辨率成为精度和扩展性的边界条件</h3><p>当天样本显示，离散化并非后处理细节：硅光网格中多电平输出要求接收端能区分细粒度光强，否则训练副本会漂移；条纹投影中8位投影和相机量化会在长周期条纹下放大深度偏差，10位/12位采集更接近未量化结果。由此看，编码位深、接收/采集分辨率和判决阈值需与光路或测量几何联合设计。</p><div class="sources"><a href="#paper-2612.20444">可编程集成光子网格的传输中计算</a> · <a href="#paper-2612.19703">面向高精度条纹投影轮廓术的微镜中心感知相位匹配与投影误差校正</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2612.20444">可编程集成光子网格的传输中计算</a><span>四路非相干光在商用硅光MZI网格中单次完成平均且无符号错误，LLM训练损失距数字基线&lt;0.65%，并量化损耗与检测分辨率对扩展的限制。 </span></li><li><a href="#paper-2612.19703">面向高精度条纹投影轮廓术的微镜中心感知相位匹配与投影误差校正</a><span>建立DMD输入像素与菱形微镜中心失配的深度偏差模型，并按微镜中心设计条纹与四邻域解码，使物理量块RMS降约30%–37%。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2612.20444" data-search="Computation-In-Transit with Programmable Integrated Photonics 可编程集成光子网格的传输中计算 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>可编程集成光子网格的传输中计算</h3><a class="original" href="https://arxiv.org/abs/2612.20444" target="_blank" rel="noopener noreferrer">Computation-In-Transit with Programmable Integrated Photonics ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-13（UTC）</p><p class="reason">读完可判断MZI蝶形光强平均是否适合你的集成光子/光互连链路，并掌握损耗、热光功耗和多电平检测的扩展边界。</p>
+<h4>研究问题</h4><p>分布式AllReduce在每个交换节点都要把光信号转回电域再转发，单跳转换与交换耗能20–30 pJ/bit，远高于算术本身；论文要验证可编程硅光网格能否在路由光信号的同时直接完成多端点光强平均，从而把多轮跨域通信压缩为一次光域传输。</p><h4>核心方法</h4><p>以可编程单元PUC（两个50/50耦合器和差分相移φ的MZI）为基本单元：φ=π/0实现BAR/CROSS路由，φ=π/2实现SPLIT；两路独立非相干光在探测器积分时间内干涉交叉项均值为零，两个输出均为输入光强的算术平均。将SPLIT按蝶形网络排布，N路输入经log2N级、每级N/2个SPLIT得到全局平均，路由与平均复用同一网格。用仿射映射把有符号三值符号编码为非负发射功率（−1/0/+1对应0、P0/2、P0），在商用iPronics SmartLight Processor（72个PUC、40端口、SOI平台）上做四输入实验，并建立端口数、内部PUC数与多电平探测分辨率约束的解析扩展模型。</p>
+<h4>实验结果</h4><ul><li>有符号三值编码（相邻电平间隔Δ=1/8）的四输入平均实验中，30种输入组合、12000次读数无平均符号误判；最大单组合标准差4.6×10^-4 mW，最接近判决门限的测量仍距门限0.09个间隔。</li><li>在商用SmartLight处理器上测得每PUC传输损耗0.56 dB（最小0.33 dB、最大0.72 dB），SPLIT状态每个PUC额外3.03 dB衰减；SPLIT级联损耗因此限制归约级数与网格可扩展规模。</li><li>按文中Table 2的四输入平均电路口径，每网络跳总能耗约0.5 pJ/bit，对比电域网络内归约（SHARP）的20–30 pJ/bit。</li><li>摘要报告将传输中计算用于大语言模型分布式训练的梯度平均时，定点量化训练损失与数字基线相差0.65%以内。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>非相干光强平均省去相位锁定和相干探测，适合每端点独立激光的分布式光互连或光强求和；但光纤-芯片耦合损耗、路径损耗和光电二极管差异会压缩多电平判决裕量，需要逐输入功率校准和逐输出归一化。</li><li>SPLIT的3 dB固有分光损耗与每PUC路由损耗随log2N级联，所以规模上限应作为链路预算问题处理：联合优化插入损耗、单PUC损耗、发射功率与接收端最小可分辨功率，而不只看网格PUC数量。</li><li>模拟平均后加入阈值检测/离散量化可抑制噪声累积导致的模型副本漂移；对模拟光计算系统，这是用有限量化误差换取长期稳定性的设计取舍。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>LLM训练结果来自软件回放硬件测量，并未让训练流量真实通过光网格；硬件实验只验证四输入平均，不能据此判断更大N的在线系统表现。</li><li>有符号三值实验只覆盖81种输入组合中的30种；PUC初始相位依赖厂商校准，输入功率校准与输出端口归一化需在实验前/后处理，且未给出自有PUC校准流程。</li></ul></article><article class="paper" id="paper-2612.19703" data-search="Micromirror-aware phase matching for projector-induced error correction in high-precision fringe projection profilometry 面向高精度条纹投影轮廓术的微镜中心感知相位匹配与投影误差校正 Beijing Institute of Technology / Changchun University of Science and Technology Beijing Institute of Technology Changchun University of Science and Technology display">
+<div class="paper-meta"><span class="pill">Beijing Institute of Technology</span><span class="pill">Changchun University of Science and Technology</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>面向高精度条纹投影轮廓术的微镜中心感知相位匹配与投影误差校正</h3><a class="original" href="https://arxiv.org/abs/2612.19703" target="_blank" rel="noopener noreferrer">Micromirror-aware phase matching for projector-induced error correction in high-precision fringe projection profilometry ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-12-12（UTC）</p><p class="reason">读完可判断是否需把DMD微镜实际中心坐标纳入条纹设计、标定与解码，并获得误差模型和实验降幅作为改造依据。</p>
+<h4>研究问题</h4><p>条纹投影轮廓术（FPP）中，DLP等数字投影器的输入像素网格与菱形微镜实际中心并不重合；若二者沿条纹相位梯度有位移，即使相位恢复准确，用设计相位解码也会产生投影仪坐标偏移，进而使三角测量深度产生系统偏差。已有工作关注像素形状、坐标约定或重映射，但缺少把该失配传播到深度偏差的解析模型，也缺少与成像条件关联的定量预测。</p><h4>核心方法</h4><p>建立失配误差传播模型：由输入像素位置与微镜中心的位移计算编码相位差，经四步解调得到相机像素处相位偏移，再用理想相位梯度矩阵反解投影仪坐标偏移，并通过三角测量雅可比的一阶近似预测深度偏差。据此提出两项配套措施：一是按DLP4500菱形微镜阵列的实际中心坐标设计并8位量化条纹；二是在解码端用相邻四个微镜中心的数字参考相位做边界线性插值和二维等相位线求交，恢复亚微镜投影坐标。物理实验用DLP4500投影仪与ME2P相机、同一标定对比传统FPP。</p>
+<h4>实验结果</h4><ul><li>在Blender对同一平面的仿真中，8位投影、256个采样点下，28组参数设置和4种相机量化位数中，预测与重建的失配深度偏差RMS之差平均0.14 μm、最大0.60 μm，验证一阶误差传播模型。</li><li>物理量块实验（DLP4500投影仪+ME2P相机、同一标定）中，平面、球杆左球、右球和八台阶合并的RMS拟合残差分别由0.110、0.095、0.112、0.119 mm降至0.070、0.061、0.071、0.084 mm，降幅36.0%、36.0%、36.7%、29.8%。</li><li>在8位投影的条纹周期扫描中，长周期端RMS深度偏差随8位相机采集更明显上升；10位和12位采集结果则接近未量化曲线，作者指出长周期相位梯度更浅，使深度对相机强度量化更敏感。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>在采用菱形或错位微镜DMD的条纹投影系统中，投影仪坐标应定义在微镜物理中心，并让条纹设计、数字参考相位建立与解码共用该定义；只要输入像素—微镜中心位移在相位梯度方向有分量，即使相位恢复准确也会留下坐标偏移，位移垂直于梯度时可退化到无差异。</li><li>把投影/相机模糊宽度作为失配偏差模型的输入而非固定条件：在所测范围内增大模糊通常可降低RMS失配深度偏差，但长周期条纹下8位量化会成为更明显限制，需与位深和周期联合权衡。</li><li>DMD亚像素坐标恢复可用两条非平行相位方向的四邻域插值求交，其二维定位误差在任一方向查表有误差时小于一维查表；适合已有两方向相位条纹且标定稳定的结构光系统。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>物理验证仅见一台DLP4500投影仪、一台ME2P相机、静态量块和三件浮雕物，且每个物体每种方法只采集一组条纹序列；未验证其他微镜排布、温度/装调漂移或在线连续测量。</li><li>误差模型为三角测量的一阶近似；物理评价主要给拟合残差、形状误差与视觉边界改善，未报告相对可溯源标准器的绝对深度偏差或测量不确定度。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>器件感知的编码—解码：硅光MZI网格与DMD条纹投影的误差治理对比</h3><p>两篇样本的共同线索是把器件物理约束前置到光学编码与解码。硅光路线以非相干光强平均为核心，在SOI可编程MZI网格中复用路由与分光，四输入实验采用有符号三值非负光强映射，并以阈值检测抑制模拟噪声；其扩展受每PUC传输损耗、分光级联损耗、端口数和接收端多电平分辨率共同约束。DMD路线则以微镜物理中心定义条纹坐标，用相邻四微镜数字参考相位插值求交恢复亚微镜坐标，并用一阶误差传播模型预测失配深度偏差；实验条件为DLP4500、8位投影、ME2P相机及同一标定，长周期下相机量化更敏感。工程上（推断）若系统误差由器件坐标或链路损耗主导，应把实际几何/损耗标定纳入编解码闭环，并按最坏周期和量化位深做联合预算；模拟累积场景宜加入阈值或离散判决，几何测量场景宜先统一物理坐标约定再优化算法。</p><div class="sources"><a href="#paper-2612.20444">可编程集成光子网格的传输中计算</a> · <a href="#paper-2612.19703">面向高精度条纹投影轮廓术的微镜中心感知相位匹配与投影误差校正</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>
