@@ -1,0 +1,126 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-11-24</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-11-24</h1><p class="lede">本期 2 篇，按阅读价值排序。</p><div class="metrics"><div><strong>2</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>样本观察：光场编码与计算解调成为共同环节</h3><p>基于当天两篇样本的观察：两者都把待测光场信息先编码（空间复用散斑或宽带泵浦对），再用神经网络或傅里叶变换解调，测量链路由硬件直接读出转向“光场编码+计算重建”。这提示计算解调正成为光学测量的共同环节，但仅属本批样本观察，不能外推全行业。</p><div class="sources"><a href="#paper-2611.33724">深度学习赋能的薄扩散器快速空间复用波前传感</a> · <a href="#paper-2611.34361">基于瞬态透镜探测的傅里叶变换光热光谱</a></div></article><article class="trend"><h3>样本观察：信噪比与标定决定可用边界</h3><p>同一批样本显示，系统可用性更受信噪比、标定和通道/光谱串扰限制：第一篇在10–30 dB噪声下比较重建，并指出通道残差与低光子通量问题；第二篇需用参考泵浦谱归一化，弱信号平均10次扫描并暴露泵浦谱凹陷误差。工程上应把标定与SNR预算前置。</p><div class="sources"><a href="#paper-2611.33724">深度学习赋能的薄扩散器快速空间复用波前传感</a> · <a href="#paper-2611.34361">基于瞬态透镜探测的傅里叶变换光热光谱</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2611.33724">深度学习赋能的薄扩散器快速空间复用波前传感</a><span>用RAFT光流估计位移并以Zernike回归重建波前，单幅复用散斑可重建三通道波前，三通道重建耗时由2801.6 ms降至23.1 ms。 </span></li><li><a href="#paper-2611.34361">基于瞬态透镜探测的傅里叶变换光热光谱</a><span>用超连续谱泵浦对和800 nm瞬态热透镜探测实现可见光傅里叶变换光热吸收谱，16 s单次扫描SNR 210。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2611.33724" data-search="Deep-learning-enabled rapid spatially multiplexed wavefront sensing with a thin diffuser 深度学习赋能的薄扩散器快速空间复用波前传感 XIOPM XIOPM optical_design">
+<div class="paper-meta"><span class="pill">XIOPM</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>深度学习赋能的薄扩散器快速空间复用波前传感</h3><a class="original" href="https://arxiv.org/abs/2611.33724" target="_blank" rel="noopener noreferrer">Deep-learning-enabled rapid spatially multiplexed wavefront sensing with a thin diffuser ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-11-25（UTC）</p><p class="reason">读完可掌握用RAFT加Zernike回归把复用散斑波前重建从迭代DIC的秒级计算压到数十毫秒的架构、训练流程与实测精度边界。</p>
+<h4>研究问题</h4><p>传统波前传感多沿单一导星方向测量，只能代表有限等晕区，难以校正宽视场随视场变化的像差；薄扩散器空间复用可在单幅散斑中并行编码多个等晕区波前，但迭代数字图像相关（DIC）重建计算量大，难以跟踪动态像差。</p><h4>核心方法</h4><p>相对迭代DIC加数值积分，提出两阶段框架：按通道减参考得到残差，用HD-WFS散斑微调的RAFT光流网络（5次循环更新）估计位移；将位移、散度/旋度及散斑强度共8类特征输入卷积网络，回归15阶非活塞Zernike系数。三步训练并联合系数、OPD与梯度损失。仿真N=3、512×512（λ=525 nm，p=6.5 μm，d=3 mm）；实验用SLM产生3个532 nm荧光珠导星，20×/NA0.45物镜，1°扩散器引入像差，HD-WFS模块的1°扩散器位于sCMOS前3 mm。</p>
+<h4>实验结果</h4><ul><li>仿真N=3、512×512网格下，100个无噪声测试样本的平均OPD RMSE为19.0 nm，与传统迭代DIC加数值积分的20.1 nm相当。</li><li>三通道OPD从预加载散斑重建耗时23.1 ms（NVIDIA RTX 4090 GPU），对比多线程MATLAB DIC在Intel Core i7-14650HX CPU上的2801.6 ms。</li><li>在15 dB SNR且使用相同RAFT位移场时，Zernike回归比数值积分更好保留主要波前特征，OPD RMSE由69.41 nm降至24.21 nm。</li><li>实验三通道重建与顺序单通道DIC参考相比，通道RMSE为17.3、16.1、10.2 nm；复用DIC对应为39.2、17.9、24.3 nm。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>用微调RAFT全对相关替代DIC局部子区搜索、用Zernike模态回归替代数值积分，可把多通道散斑重建的瓶颈从迭代相关转到网络推理；迁移到自有散斑波前或相位测量时，需用本系统背景、照明不均和噪声合成训练数据，并注意位移估计仍占总时73.8%。</li><li>参考减除不能完全消除其他通道贡献，通道残差仍有串扰；增加复用通道时虽可并行处理而不明显增加延迟（原文分析），但散斑对比度下降会限制单幅图可靠编码的波前数，通道扩展需留对比度余量。</li><li>同一RAFT位移场下，Zernike回归在10–30 dB噪声范围内一致优于数值积分，说明对位移残差和噪声的抑制主要来自模态先验；可用于低SNR波前传感，但低光子通量条件下的实验验证仍属未来工作。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>实验没有独立波前真值，仅以顺序单通道DIC重建作参考；且实验仅演示三通道，未给出更多复用通道或真实动态变化像差的验证。</li><li>当前重建依赖5次RAFT循环迭代，位移估计约17.0 ms、占73.8%，是主要计算瓶颈；低光子通量鲁棒性仅列为未来方向，未做实验验证。</li></ul></article><article class="paper" id="paper-2611.34361" data-search="Fourier-Transform Photothermal Spectroscopy with Transient-Lens Detection 基于瞬态透镜探测的傅里叶变换光热光谱 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>基于瞬态透镜探测的傅里叶变换光热光谱</h3><a class="original" href="https://arxiv.org/abs/2611.34361" target="_blank" rel="noopener noreferrer">Fourier-Transform Photothermal Spectroscopy with Transient-Lens Detection ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-25（UTC）</p><p class="reason">可快速看清如何把超连续谱泵浦对、共路双折射延迟线和800 nm离共振探针集成为宽带光热吸收谱仪，并评估泵浦谱归一化、热弛豫与扫描时间对信噪比的制约。</p>
+<h4>研究问题</h4><p>现有瞬态透镜吸收光谱多在单波长或需扫描激发波长；已有宽带光热方法依赖红外光梳或同步辐射傅里叶变换，扫描慢且受弱红外功率和1/f噪声限制。论文要验证：在可见区用宽带超连续谱泵浦脉冲对和瞬态透镜读出，能否不扫描波长而在16 s级扫描中重建样品吸收谱。</p><h4>核心方法</h4><p>80 MHz钛宝石振荡器800 nm输出，一路以1.2 nJ聚焦进PCF产生500–1000 nm超连续谱，经750 nm短通滤波和10 kHz斩波后，由双折射楔形TWINS干涉仪形成相位稳定、延迟可调的泵浦脉冲对；样品处泵浦/探针1/e²半径为29.7/25.5 µm、交叉角3.3°，探针在泵浦焦点前聚焦。泵浦吸收加热形成瞬态热透镜，800 nm离共振探针经光阑和硅光电二极管检测，锁相放大在10 kHz解调；盖玻片反射的泵浦自相关由参考光电二极管记录以归一化泵浦谱。对信号作零延迟相位校正、切趾和傅里叶变换，得到光热激发谱，再除以参考谱得到吸收谱。</p>
+<h4>实验结果</h4><ul><li>在phloxine B水溶液（540 nm吸收峰、200 µm流动池吸光度~0.44）上完成可见光傅里叶变换光热吸收谱演示；单次正反向16 s扫描的SNR为210。</li><li>重建的光热吸收谱与商用分光光度计测得的phloxine B吸收谱总体一致。</li><li>将样品吸光度从0.44（470 µM）依次降至0.013（13.9 µM），约34倍浓度范围，用于评估低浓度探测能力。</li><li>对弱信号样品，平均10次扫描显著降低谱畸变，使重建谱与参考吸收谱一致。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>共路双折射TWINS干涉仪无需主动锁相即可产生相位稳定飞秒泵浦对，适合宽带FT泵浦-探测；但吸收谱需除以泵浦参考谱，泵浦谱凹陷会直接放大成谱伪影，工程上应提高泵浦谱平坦度和参考谱SNR，并做零延迟相位校准。</li><li>液体样品通过10 kHz调制和连续流动把热积累/耗散对比度拉开，从而在16 s级扫描获得高SNR；若迁移到薄膜或成像，需要按样品热扩散时间重新匹配调制频率（本文29.7 µm泵浦光斑在水中热弛豫约1.55 ms）。</li><li>光热转换效率频率依赖在低荧光量子产率或窄带样品中可近似为常数（本文500–570 nm变化约2–3%），但对宽谱高量子产率样品需引入频率依赖修正，否则吸收谱线形会偏。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文明确：仅在phloxine B水溶液、200 µm流动池和微摩尔浓度（470–13.9 µM）上做单点光谱演示；未验证薄膜、宽场成像或二维光谱。</li><li>论文明确：泵浦谱弱或有结构处会引入误差（~510 nm下降沿、570 nm凹陷、560–650 nm噪声）；高吸光度样品因Eq.8非线性使谱峰展宽，弱信号需平均约10次扫描（~2.6 min）。</li><li>论文明确：推导假设光热转换效率为常数，并忽略磷光和光产物；本文用φf≈0.2和500–570 nm内约2–3%变化说明近似合理，宽谱或高荧光产率样品需修正。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>空间复用与光谱复用：计算光学测量的路线取舍</h3><p>两文均以“光场编码+计算解调”获取高维信息，但路线取舍不同。2611.33724用薄扩散器空间复用多个导星散斑，RAFT光流估位移、CNN回归Zernike系数，优势是一次采集并行重建多通道波前；在512×512、三通道仿真与三导星实验中，重建约23.1 ms，但实验以顺序单通道DIC为参考，依赖通道对比度与串扰控制。2611.34361用500–1000 nm超连续谱泵浦脉冲对、双折射TWINS延迟线和瞬态透镜探测，在10 kHz调制下作傅里叶解调，适合流动液体吸收谱；单次16 s扫描SNR 210，弱样品需约10次扫描（约2.6 min），泵浦谱结构和热弛豫时间成为窗口约束。工程建议【推断】：多通道动态波前且算力可用时选空间复用+学习解调，先做通道串扰与低SNR标定；液体痕量吸收谱选FT光热，先平坦化泵浦参考谱并按样品热扩散匹配调制频率。</p><div class="sources"><a href="#paper-2611.33724">深度学习赋能的薄扩散器快速空间复用波前传感</a> · <a href="#paper-2611.34361">基于瞬态透镜探测的傅里叶变换光热光谱</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>

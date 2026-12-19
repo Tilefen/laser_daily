@@ -1,0 +1,126 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-11-18</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-11-18</h1><p class="lede">本期 2 篇，按阅读价值排序。</p><div class="metrics"><div><strong>2</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>样本观察：以强度图像为核心的无干涉波前/模态诊断</h3><p>这两篇样本都指向同一条技术路线：不做干涉测量，而用相机采集强度图，再通过数值模型反演相位或模式系数。一篇以633 nm激光照射菲涅耳波带片，做21步轴向扫描，获过焦强度序列后用Fresnel域Gerchberg-Saxton迭代恢复相位；另一篇以633 nm激光经SLM生成HG叠加态，在多个倾角与传播距离采集强度图，并用最大似然估计模系数。两篇都用符号化仿真与实测对照，说明这种“采集图像并迭代重建”的方法可重复验证。只是本次样本的观察，不足以推断全行业趋势。</p><div class="sources"><a href="#paper-2611.25116">傅里叶光学的Python计算与实验框架</a> · <a href="#paper-2611.25427">基于倾斜透镜的高维结构光层析</a></div></article><article class="trend"><h3>样本观察：坐标缩放与配准误差成为重建保真度的主要瓶颈</h3><p>两篇样本都遇到同一个工程问题：计算链路的尺度必须与物理系统严格对齐。第一篇用Δx≤λz/D和每周期采样数校核网格，并按放大率核验束宽与衍射级位置；警告欠采样会同时导致束宽、放大率和衍射级位置失真。第二篇对强度图做各向异性坐标缩放，以恢复圆对称；在Nmax=10时，强度保真度降至0.9174，且把两幅图增至六幅，保真度也仅从约91%升到92.2%，说明残留错位与z不确定的影响超过增加测量次数。这是基于当天两篇样本的归纳。</p><div class="sources"><a href="#paper-2611.25116">傅里叶光学的Python计算与实验框架</a> · <a href="#paper-2611.25427">基于倾斜透镜的高维结构光层析</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2611.25116">傅里叶光学的Python计算与实验框架</a><span>用Python实现近轴傅里叶光学传播、衍射元件建模、FZP过焦实验对比与GS相位恢复的完整框架。 </span></li><li><a href="#paper-2611.25427">基于倾斜透镜的高维结构光层析</a><span>用倾斜透镜实现跨HG模阶的纯态信息完备层析，在D=66维空间取得约96%平均重构保真度。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2611.25116" data-search="A Computational and Experimental Framework for Fourier Optics in Python 傅里叶光学的Python计算与实验框架 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>傅里叶光学的Python计算与实验框架</h3><a class="original" href="https://arxiv.org/abs/2611.25116" target="_blank" rel="noopener noreferrer">A Computational and Experimental Framework for Fourier Optics in Python ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-18（UTC）</p><p class="reason">读完可掌握一套带尺寸缩放校验的Python近轴仿真流程，并知道如何用FZP过焦实验和GS算法连接仿真与测量。</p>
+<h4>研究问题</h4><p>光学系统设计与光束诊断常需快速、可复现的波动光学仿真，但现有MATLAB教程式实现迁移成本高，且数值网格的物理尺寸缩放、采样约束和仿真—实验衔接容易被忽略。论文要解决如何在Python中建立尺度正确、可验证的傅里叶光学传播与衍射元件建模流程，并用实验采集和相位恢复闭环验证。</p><h4>核心方法</h4><p>以离散傅里叶变换和近轴传递函数propTF为核心，建立二维空间网格、频率坐标和fftshift/ifftshift规范；用薄透镜二次相位掩模、二元振幅光栅、FZP相位全息和二值化掩模建模折射/衍射元件；用RMS二阶矩校验束宽与放大率；搭建633 nm准直激光+FZP+轴向扫描相机的过焦测量台，将相机ADU按满阱、QE、曝光和像元面积换算为W/m²；最后用Fresnel域Gerchberg-Saxton算法在两平面间迭代恢复相位。</p>
+<h4>实验结果</h4><ul><li>薄透镜仿真中，物距p=0.15 m、像距q=0.25 m时几何放大率|Mt|=1.667；初始高斯束RMS宽25.00 µm，按放大率预测像面41.67 µm，propTF波光学仿真恢复为41.67 µm。</li><li>二元振幅光栅仿真取λ=500 nm、周期d=10 µm，在z=100 mm处±1级与0级横向分离为±5 mm，与近轴解析计算一致。</li><li>FZP实验采用λ=633 nm空间滤波准直激光、3.45 µm像元相机和21步、总长2.0 m的轴向扫描，重建过焦X-Z强度分布并与近轴波传播理论比较。</li><li>Fresnel域GS算法在无随机噪声仿真中迭代50次，相对强度误差单调降至约10^-14量级，并恢复Plane A的二次相位分布。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>做近轴衍射/FZP仿真前，先用Δx≤λz/D和每周期采样数校核网格；否则束宽、放大率和衍射级位置可能因欠采样或混叠而失真，适合作为光学设计早期代理模型的检查项。</li><li>已有轴向扫描相机台的激光/FZP检测可复用“过焦强度序列+GS相位恢复”做无参考波前诊断，减少干涉仪依赖；但需先在带噪声实验数据上验证收敛与相位唯一性。</li><li>该Python框架适合快速搭建传播—掩模—相位恢复链路并做设计筛选，但只覆盖标量近轴情形，不能直接替代含偏振、非近轴大NA或光瞳截断的严格镜头公差/杂散光分析。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文采用标量近轴傅里叶光学，未处理矢量偏振和非近轴/大NA传播；薄透镜聚焦分析假设无光瞳截断，有限孔径对焦斑放大的影响被明确留作后续工作。</li><li>GS相位恢复的10^-14级收敛是在无随机噪声仿真中给出，未展示实验噪声或部分相干条件下的误差；实验验证限于633 nm FZP过焦扫描，未覆盖多波长、多视场或系统级公差。</li></ul></article><article class="paper" id="paper-2611.25427" data-search="High-Dimensional Structured Light Tomography with a Tilted Lens 基于倾斜透镜的高维结构光层析 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>基于倾斜透镜的高维结构光层析</h3><a class="original" href="https://arxiv.org/abs/2611.25427" target="_blank" rel="noopener noreferrer">High-Dimensional Structured Light Tomography with a Tilted Lens ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-19（UTC）</p><p class="reason">读完可掌握倾斜透镜有效焦距的正确表达式、跨模阶相位算符及强度图层析流程，判断能否用于自己的光束质量/结构光表征。</p>
+<h4>研究问题</h4><p>传统像散模转换器只能在固定总模阶 N=n+m 子空间内工作，单次幺正变换无法分辨不同阶子空间之间的相对相位；同时文献对倾斜透镜有效焦距和转换面表述不一，限制了仅用强度图像做高维空间模层析。</p><h4>核心方法</h4><p>把倾斜双凸/平凸透镜建模为切向与矢向有效焦距不同的像散元件，由倾斜球面ABCD矩阵导出 f_x、f_y，并把 HG_nm 模经倾斜透镜与自由传播后的作用写成 e^{i(nφ_x+mφ_y)} 的幺正算符；该式同时含 (n−m) 像散模转换项和 (n+m) 阶间相位项。实验用633 nm激光、LCOS-SLM及4F系统产生随机HG叠加模（w0=0.7 mm），在 θ=0–30°、z=0.22–0.30 m 记录强度；图像经各向异性坐标缩放后用最大似然估计模系数，并在Nmax=10（D=66）用两组(z,θ)图像检验纯态信息完备性。</p>
+<h4>实验结果</h4><ul><li>实验测得的高斯束宽与式(4b)给出的切向/矢向有效焦距预测吻合。</li><li>理论与实验强度分布的平均保真度随最高HG阶数增加而下降：由Nmax=1的0.9832降至Nmax=10的0.9174。</li><li>在Nmax=10子空间内，原文报告所有纯态可被唯一重构，即两组强度图的测量满足纯态信息完备性。</li><li>全数据集的空间态平均重构保真度为96.14%。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>倾斜透镜可在不搭建干涉仪、也不做SLM逐模投影加单模光纤耦合的情况下，用两组不同(z,θ)的强度图获取跨模阶相对相位；适合结构光光源/激光器横模特性的纯度与相干性表征，但前提是待测场为纯/相干态，并完成坐标缩放与精确配准。</li><li>高阶模式对像素级错位和坐标缩放误差更敏感：实测强度保真度由Nmax=1的0.9832降至Nmax=10的0.9174，且所有倾角下平均值仅略高于0.93；Nmax=10时把两图增至六图仅将重构保真度由约91%提到92.2%，说明配准、光路像差和SLM模式生成误差是主要瓶颈，工程上应优先校正这些误差而非单纯增加测量图数。</li><li>倾斜透镜在大倾角下不应使用 f_x=f0 cosθ、f_y=f0/cosθ 这类简化有效焦距；做束传播或像散补偿建模时需采用含折射率和入射/折射角的式(4)，尤其在30°量级倾角下差异更明显。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>测量仅满足纯态信息完备性；Nmax=10时两组强度图不足以唯一重构非相干混合态。</li><li>实验误差来自图像残余错位、z0与z的不确定、SLM目标模生成不完美、相机噪声及光路像差，增加图像数不能补偿这些实验缺陷；分析者判断，推导采用的薄透镜近似及厚透镜/装调偏心等实际误差尚未验证。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>专题：强度图像反演方案比较——轴向过焦扫描GS迭代与倾斜透镜像散模态层析</h3><p>两篇样本共享“采集强度图像、依靠数值反演恢复相位信息”的框架，但反演对象与测试流程不同。方案一面向元件级波前：633 nm准直激光照射菲涅耳波带片，21步、总长2.0 m的轴向扫描获过焦序列，在Fresnel域以两平面GS迭代恢复相位，无随机噪声仿真约50次迭代降至10^-14量级，但实验仅作强度分布对比，未验证带噪数据的收敛与相位唯一性。方案二面向场级模态系数：把倾斜透镜建模为切向、矢向焦距不同的像散元件，用0、10、20、30°倾角与0.22–0.30 m传播距离的两组强度图，反演Nmax=10（D=66）的HG纯态系数，全数据集平均保真度96.14%，且大倾角下简化有效焦距式的偏差更明显。取舍上，前者需轴向扫描但硬件简单，后者无需扫描、测量次数少，却依赖纯态先验与精确配准。[推断]工程选型时，若对象是单个衍射或成像元件、且具备轴向运动与充足先验仿真算力，可优先用GS过焦方案；若需对高维相干模式分解且光路可稳定控制倾角，则倾斜透镜层析更紧凑。无论采用哪一条路线，建议都先用采样约束校核网格，并在反演前完成坐标缩放与图像配准，而不是优先增加测量图数。</p><div class="sources"><a href="#paper-2611.25116">傅里叶光学的Python计算与实验框架</a> · <a href="#paper-2611.25427">基于倾斜透镜的高维结构光层析</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>

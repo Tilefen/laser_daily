@@ -1,0 +1,142 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-12-16</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-12-16</h1><p class="lede">本期 4 篇，按阅读价值排序。</p><div class="metrics"><div><strong>4</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>1</strong>待重试</div></div><aside class="notice">本期部分任务未完成，错误和待重试论文已保留；以下仅展示已完成的全文解读。</aside><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>样本观察：系统可用性受校准、参数与外围约束支配</h3><p>基于当天四篇样本的推断：光学系统的性能瓶颈不只由核心光路决定，而常被标定、参数不确定性和外围约束支配。LiA用逐通道标定与暗通道选择吸收制造公差，多结激光器效率对隧穿参数和空间烧孔敏感，人眼成像依赖束-眼配准指标，单次层析则受条纹缺失与边缘覆盖限制。该观察仅限本批样本，不能外推为全行业趋势。</p><div class="sources"><a href="#paper-2612.28855">Lanes-in-Angle：面向芯片间链路的二维角度分复用</a> · <a href="#paper-2612.28567">多结激光二极管的隧穿与光学耦合建模：空间烧孔与隧穿参数的作用</a> · <a href="#paper-2612.25766">基于共对准因子框架的活体人眼双光子眼底成像动态光学稳定性</a> · <a href="#paper-2612.28306">基于深度学习的干涉条纹图像表面位置估计与三维形貌重建</a></div></article><article class="trend"><h3>样本观察：模型、伪标签与参考基准支撑评估但实测有限</h3><p>基于当天样本的推断：四篇均以模型、伪标签或参考仪器建立评估闭环，但验证边界各异。LiA依赖射线蒙特卡洛、全波与HSPICE预测BER和能耗；多结激光器采用等温自洽仿真；人眼研究为小样本描述性验证；干涉条纹法以白光干涉仪为参考且仅测硬币。样本显示评估链条越依赖模型或伪标签，越需要明确未覆盖工况与失效区域，不能据此断言行业共性。</p><div class="sources"><a href="#paper-2612.28855">Lanes-in-Angle：面向芯片间链路的二维角度分复用</a> · <a href="#paper-2612.28567">多结激光二极管的隧穿与光学耦合建模：空间烧孔与隧穿参数的作用</a> · <a href="#paper-2612.25766">基于共对准因子框架的活体人眼双光子眼底成像动态光学稳定性</a> · <a href="#paper-2612.28306">基于深度学习的干涉条纹图像表面位置估计与三维形貌重建</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2612.28855">Lanes-in-Angle：面向芯片间链路的二维角度分复用</a><span>矩形玻璃导光条做二维角度复用；V1热限每根约点亮3,600路，37根承载2,600 Tb/s/die，仿真约0.21 pJ/bit。 </span></li><li><a href="#paper-2612.28567">多结激光二极管的隧穿与光学耦合建模：空间烧孔与隧穿参数的作用</a><span>多结隧穿激光器的自洽光电建模表明，空间烧孔与隧穿参数可使转换效率偏差数个百分点。 </span></li><li><a href="#paper-2612.25766">基于共对准因子框架的活体人眼双光子眼底成像动态光学稳定性</a><span>提出共对准因子CAF，用同步SLO反射与双光子荧光逐帧量化束-眼配准，并实时平移屈光透镜以稳定人眼双光子眼底成像。 </span></li><li><a href="#paper-2612.28306">基于深度学习的干涉条纹图像表面位置估计与三维形貌重建</a><span>将2D单次光学层析的条纹检测视为语义分割，用规则法伪标签训练U-Net++，在硬币上比较高度误差与覆盖。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2612.28855" data-search="Lanes-in-Angle: Two-Dimensional Angle-Division Multiplexing for Chip-to-Chip Links Lanes-in-Angle：面向芯片间链路的二维角度分复用 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>Lanes-in-Angle：面向芯片间链路的二维角度分复用</h3><a class="original" href="https://arxiv.org/abs/2612.28855" target="_blank" rel="noopener noreferrer">Lanes-in-Angle: Two-Dimensional Angle-Division Multiplexing for Chip-to-Chip Links ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-17（UTC）</p><p class="reason">读完可掌握矩形导光条二维角度复用的光学/公差设计逻辑，以及热限、通道容量、能耗和可制造性之间的定量权衡，适合评估是否能迁移到多通道光互连或角度复用光学系统。</p>
+<h4>研究问题</h4><p>面向算力芯片与HBM间的厘米级互连：电互连的RC限制使高速链路仅约2 mm，而并行光纤/波导方案又受芯数、对准复杂度和SerDes能耗制约。如何在一根可制造的玻璃导光条内复用上万路角度通道，并在米级距离维持低串扰、低能耗与可标定公差，是本文的核心问题。</p><h4>核心方法</h4><p>方案用矩形截面抛光熔石英导光条替代圆芯多模光纤，利用上下平面与侧壁全反射保持 |uy|、|uz| 两个方向余弦，把二维角度编码成约10^4量级通道。发射端Fourier透镜把VCSEL阵列位置映射为导光条内角度，接收端透镜再把角度映射到过采样PD阵列；V1为850 nm、20 Gb/s、0.7×1 mm导光条、三片非球面模压透镜和每单元6×6像素，采用射线蒙特卡洛、三维FDTD与HSPICE联合评估，并用标定H矩阵分配像素、8邻域最小二乘抽头扣除邻道串扰。</p>
+<h4>实验结果</h4><ul><li>在1 m、20 Gb/s且计入制造公差时，最差使用通道需约108 µW的VCSEL输出功率才达到BER 10^-15。</li><li>热限下，一个导光条端可点亮约2,390个（共3,525个）读VCSEL。</li><li>在2,600 Tb/s/die示例下，37根导光条即可承载，链路能耗约0.21 pJ/bit。</li><li>将耦合器按更小角度单元缩放后，同一导光条在1 m可承载约29,000路、2 m约9,000路，说明V1受耦合器与散热而非导光条容量限制。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>把固定解复用器替换为逐通道标定的过采样接收机，并用邻道相减回收衍射溢光，可把静态波导楔角/翘曲和装配偏差转化为可学习矩阵，同时把通道容量提高约3–4倍；适用条件是误差在标定后基本静止、主光斑不越出捕获单元，温漂或封装滑动后需重标定。</li><li>在矩形导光条中，方度误差会在特定共振线上让少数通道的代价从中位0.2–0.4 dB恶化到4.3 dB；工程上应在标定时把高损耗通道选为暗通道，而不是只依赖固定保护带。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>全文为模型评估：使用射线蒙特卡洛、全波和HSPICE，V1参数来自厂商数据、文献与作者估算；没有给出LiA导光条/耦合器或完整链路的实测样机，因此BER、0.21 pJ/bit和热预算均属设计预测（[E8][E12]）。</li><li>导光条制造尚有四步待开发，侧壁作为切片窄条抛光；方度要求100 µrad，1 m链路棱边需保持约0.4 µm锐利，相关公差与工艺窗口仍需实测验证（[E10][E13][E15]）。</li></ul></article><article class="paper" id="paper-2612.28567" data-search="Coupled Tunneling and Optical Modeling of Multi-Junction Laser Diodes: The Role of Spatial Hole Burning and Tunneling Parameters 多结激光二极管的隧穿与光学耦合建模：空间烧孔与隧穿参数的作用 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>多结激光二极管的隧穿与光学耦合建模：空间烧孔与隧穿参数的作用</h3><a class="original" href="https://arxiv.org/abs/2612.28567" target="_blank" rel="noopener noreferrer">Coupled Tunneling and Optical Modeling of Multi-Junction Laser Diodes: The Role of Spatial Hole Burning and Tunneling Parameters ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-17（UTC）</p><p class="reason">可了解多结激光器仿真中同时纳入非局域隧穿与纵向烧孔的量化必要性，以及C_BTBT和有效质量等参数对效率的敏感度，便于判断是否复现其模型或用于器件优化。</p>
+<h4>研究问题</h4><p>多结隧穿二极管激光器通过反向偏置重掺杂隧穿结串联多个有源区来提升功率，但隧穿结压降与自由载流子吸收、纵向空间烧孔及双光子吸收相互耦合；商用仿真常只含部分物理模型，难以定量评估工作电压和转换效率对隧穿参数、掺杂与腔长的敏感性。</p><h4>核心方法</h4><p>框架将漂移-扩散/泊松方程与非局域带间隧穿、横向Helmholtz光模和纵向功率分布自洽耦合：隧穿用Landauer导电公式结合WKB透射率，区分电子与空穴产生位置；光模复介电常数含增益、载流子致折射率、自由载流子与双光子吸收；纵向用“功率作参数”(TPP)查表求前/后向功率方程并复现空间烧孔。对885 nm三结InGaAs/GaAs激光器（三量子阱、两隧穿结、不同腔长）比较均匀功率近似与自洽SHB，并扫描C_BTBT、有效质量、p型掺杂和β2。</p>
+<h4>实验结果</h4><ul><li>在三结器件中，采用自洽TPP后，空间烧孔使三种腔长器件的峰值转换效率分别降低0.97、1.24、1.51个百分点。</li><li>隧穿前因子的两种理论取值会使峰值转换效率由59.4%降至55.4%，相差近4个百分点。</li><li>将电子与价带有效质量同时缩放0.5–2.0倍时，峰值转换效率由62.1%降至51.0%，跨度11个百分点。</li><li>双光子吸收系数取标称值的10倍和20倍时，高电流下P-I曲线弯曲和效率滚降逐渐加剧。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>若波导设计使光模与重掺杂隧穿结的重叠足够小，提高p型掺杂可主要降低串联电阻而几乎不改变P-I；因此多结激光器可把隧穿结降阻与光吸收损耗分开优化，关键是竖向模场设计。</li><li>C_BTBT与有效质量均通过隧穿电阻显著影响效率，且作用于同一隧穿产生率；在器件仿真与设计标定中不宜把它们当作自由拟合参数，应先由可靠能带理论固定，再用完整器件数据校核。</li><li>长腔高功率二极管激光器若采用均匀功率近似，会忽略纵向载流子耗尽并高估效率；腔长与腔面反射率优化应启用TPP自洽纵向功率计算，且腔越长越需关注输出端载流子耗尽。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>所有计算在300 K等温、忽略自热，结果对应低占空比脉冲工况，不能直接与高电流连续波测量比较（E18）。</li><li>背景吸收α0设为0使绝对效率为上界、SHB惩罚为下界（E19）；模型只取单个垂直模、不解析横向模（E21），且忽略纵向切片间载流子输运（E20），对宽条或强纵向梯度需谨慎。</li></ul></article><article class="paper" id="paper-2612.25766" data-search="Dynamic Optical Stability in Two-Photon Ophthalmoscopy for Human In vivo Retinal Imaging using Common Alignment Factor Framework 基于共对准因子框架的活体人眼双光子眼底成像动态光学稳定性 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>基于共对准因子框架的活体人眼双光子眼底成像动态光学稳定性</h3><a class="original" href="https://arxiv.org/abs/2612.25766" target="_blank" rel="noopener noreferrer">Dynamic Optical Stability in Two-Photon Ophthalmoscopy for Human In vivo Retinal Imaging using Common Alignment Factor Framework ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-16（UTC）</p><p class="reason">可快速了解如何用同步线性反射通道把非线性激发波动归一化为束-眼对准指标，以及帧级评分与块级电机反馈的实现细节和验证边界。</p>
+<h4>研究问题</h4><p>活体人眼双光子眼底成像依赖紧聚焦非线性激发；不自主眼动、瞳孔偏心和残余像差会改变束-眼配准与焦点约束，造成荧光波动和结构退化。自适应光学可校正波前，却不直接维持光束-瞳孔配准和轴向焦点。论文要建立逐帧光学稳定性指标，并据此在线调节透镜位置。</p><h4>核心方法</h4><p>在定制双光子扫描检眼镜上，以770 nm、75 fs、5.6 MHz、角膜功率300 µW的锁模飞秒激光同步采集SLO反射（APD）和2PEF（PMT），角膜光束由2.5 mm扩至3.0–3.5 mm。利用线性反射与二次方荧光同照同一区域，以I2PEF/ISLO²构造A(M)消去局部激发强度；结合两通道FWHM与积分面积得到的激发约束因子、经验运动项f(M)和反射局部起伏g(M)，定义CAF=A(M)/[ρex²f(M)−g(M)]，并以均值/标准差构成稳定指数，映射为有界AOS。CAF逐帧计算，按10帧块中值驱动步进电机平移L2。</p>
+<h4>实验结果</h4><ul><li>在实测人眼成像条件下，CAF预测的可支持稳定非线性激发的可用扫描面积（AOS）约为70%–87%。</li><li>CAF控制帧中，屈光透镜位置收敛到平均0.521 cm、最优0.543 cm，对应约±5.90%的变动。</li><li>四名配对受试者的2PEF重建中，配准阈值T由0.5升至0.7时，有CAF的平均相对RMS对比度下降21%（6.52→5.14），无CAF下降57%（7.24→3.11）。</li><li>按静止光束热限值评估，30帧采集时300 µW角膜功率约低于计算限值22%。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>同步线性反射通道可作为非线性成像的内参考：用I2PEF/ISLO²消去共模激发强度变化，再扣除运动导致的约束变化。迁移前提是两通道共享扫描时序并采样同一区域，否则需重新推导归一化项。</li><li>将CAF的均值/标准差稳定指数与预测AOS作为在线质量分数或帧筛选依据，比单看荧光强度更能区分束-眼配准不良；在配准阈值放宽时，事先稳定耦合可减小重建对比度损失。</li><li>用10帧块中值驱动慢速步进电机，可把帧级光学评估与机械执行解耦，避免透镜随微扫视频繁抖动；适合帧周期约1.3 s的系统，但会限制对快速眼动的闭环带宽。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文明确：研究为描述性，未按临床组间比较设计统计效能；尚未在视网膜疾病眼验证，也尚未与更高带宽自适应光学集成。</li><li>分析判断：经验运动项来自7名健康受试者的108次配准测量，受试者为20–45岁健康成人（1女9男）；机械反馈按10帧块执行且帧周期约1.312 s，跨系统/跨人群迁移需重新标定，对微扫视等快速运动的补偿带宽可能不足。</li></ul></article><article class="paper" id="paper-2612.28306" data-search="Surface Position Estimation and Three-Dimensional Shape Reconstruction from Interference Fringe Images Using Deep Learning 基于深度学习的干涉条纹图像表面位置估计与三维形貌重建 机构待核验 vision">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>基于深度学习的干涉条纹图像表面位置估计与三维形貌重建</h3><a class="original" href="https://arxiv.org/abs/2612.28306" target="_blank" rel="noopener noreferrer">Surface Position Estimation and Three-Dimensional Shape Reconstruction from Interference Fringe Images Using Deep Learning ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-17（UTC）</p><p class="reason">读完可判断在单次层析或工业干涉测量中是否值得用规则法伪标签训练分割模型，以及为何应保留规则法覆盖作为兜底。</p>
+<h4>研究问题</h4><p>面向产线全检的2D单次低相干层析无需机械深度扫描，但实测条纹受噪声、低对比度和表面反射不均影响而断裂或消失，导致条纹检测不稳定、三维重建出现缺失；论文要在硬币测量图像上比较规则法与U-Net++的分割效果、覆盖连续性和高度误差。</p><h4>核心方法</h4><p>系统以空间相位调制器按图像水平位置离散改变参考臂光程，把深度扫描换成横向位置编码，单次曝光获得截面条纹；移动样品并堆叠截面反算三维点云。规则法依次做背景扣除、水平差分、γ校正、高斯窗/三维高斯平滑、逐行峰值检测和参考列掩膜。U-Net++以ResNet50为编码器，把规则法输出作为伪标签做二值语义分割，BCE与Dice加权训练。评价以KEYENCE WI-5000垂直扫描白光干涉为参考，最终测试200幅未参与训练/验证的1日元数字面图像。</p>
+<h4>实验结果</h4><ul><li>全区域高度误差RMSE为18.3 µm（U-Net++）对23.9 µm（规则法），U-Net++在含离群点的总体误差上更优。</li><li>规则法有效检测率为45.6%，高于U-Net++的39.2%；最大连续缺失宽度（截面内/采集方向）U-Net++为1750/8059 µm，规则法为4078/16428 µm。</li><li>在±10/±20/±30 µm容差内，规则法重建达标比例分别为41.9%/56.6%/60.5%，高于U-Net++的28.3%/46.9%/52.2%；两者上限分别为64.7%与55.8%。</li><li>U-Net++中绝对误差超过49 µm的像素有99.3%位于测量区两端约1 mm内，误差集中在硬币边缘。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>规则法覆盖更宽、在±10–30 µm容差内达标比例更高，U-Net++在含离群点的RMSE上更优；工程上可保留规则法作覆盖兜底，用学习模型剔除离群点，并为低置信区域设失效标志而不是外推。</li><li>单次层析用横向空间编码替代深度扫描，适合振动产线的非接触测量；但图像边缘及陡峭形貌处条纹对比下降是共同失效源，光学设计应把有效视场放在光窗中央、控制边缘渐晕和照明均匀性，并留出算法覆盖裕量。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>仅在硬币表面做实验室验证，最终只评估200幅未参与训练/验证的1元硬币数字面图像；未给出光源波长、功率、NA/F数、条纹对比度或产线振动等测试条件，不能据此判断量产速度与跨材质鲁棒性。</li><li>U-Net++的有效检测率较低且图像边缘无重建点，高斜率硬币边缘两种方法均有系统偏差；缺失区插补、跨对象训练和软件加速均列为未来工作，未见产线节拍或吞吐验证。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>专题：把误差预算前移到标定与在线质量指标——四条路线比较</h3><p>本专题沿“误差预算前移”比较四条路线。LiA以矩形玻璃导光条做二维角度复用，用逐通道H矩阵标定、邻道相减和暗通道选择吸收静态楔角/翘曲与装配偏差；其工艺窗口受方度100 µrad和棱边约0.4 µm约束，适合封装后误差基本静止、可重标定的米级链路。多结激光器路线则把误差放在器件模型内：以非局域隧穿、Helmholtz光模和TPP纵向功率自洽处理空间烧孔，要求隧穿前因子与有效质量由可靠能带数据固定；当前为300 K等温、无自热，适合低占空比脉冲设计评估。人眼CAF路线用同步SLO反射与双光子荧光构造逐帧配准指标，按10帧块中值驱动慢速透镜，适合帧周期约1.3 s的配准漂移，但对快速眼动闭环带宽有限。干涉条纹路线以规则法伪标签训练U-Net++，提高含离群点RMSE却降低覆盖，边缘约1 mm误差集中；推断工程上应保留规则法兜底并设置低置信失效标志。总体建议（推断）：先识别误差是静态、慢漂还是图像局部缺失，再选择标定矩阵、自洽器件模型、慢反馈或学习分割；跨系统迁移前需重新标定并实测工艺窗口。</p><div class="sources"><a href="#paper-2612.28855">Lanes-in-Angle：面向芯片间链路的二维角度分复用</a> · <a href="#paper-2612.28567">多结激光二极管的隧穿与光学耦合建模：空间烧孔与隧穿参数的作用</a> · <a href="#paper-2612.25766">基于共对准因子框架的活体人眼双光子眼底成像动态光学稳定性</a> · <a href="#paper-2612.28306">基于深度学习的干涉条纹图像表面位置估计与三维形貌重建</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>

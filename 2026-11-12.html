@@ -1,0 +1,142 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-11-12</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-11-12</h1><p class="lede">本期 4 篇，按阅读价值排序。</p><div class="metrics"><div><strong>4</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>光学前端编码与读出反演协同设计</h3><p>仅基于当天4篇样本的观察，不作全行业外推：性能瓶颈普遍从产生光信号转向在物理非理想性下编码并解调弱信号。16717用反射点与时间分辨SPAD阵列获取时空回波，16296用独立参考光与平衡探测压制背景，16094用相位掩模或扩散片把复场编码为可线性反演强度，16522则把调制器、光源组织、量化与接口时序纳入统一仿真。</p><div class="sources"><a href="#paper-2611.16717">基于皮秒时空单光子反射测量的光纤形状传感</a> · <a href="#paper-2611.16296">高灵敏电光采样的干涉式背景抑制理论</a> · <a href="#paper-2611.16094">光学对称性破缺实现单幅图像光场重建</a> · <a href="#paper-2611.16522">PISim：面向硬件感知跨层设计空间探索的统一光子推理模拟器</a></div></article><article class="trend"><h3>标定与可逆正向模型决定单端或单帧重建可行性</h3><p>当天样本显示，16717与16094都力求以标定换取简单后端：16717对具体光纤和形状类型建立PCA/PLS或SVM映射，从时空光子回波重建弯曲与三维形状；16094依赖全息标签标定相机面模态场，再以线性伪逆和秩一投影恢复42模复场，避免迭代。两者代价是依赖代表性标定；前者温漂/轴应变未评估，后者仅恢复相对振幅与相位。</p><div class="sources"><a href="#paper-2611.16717">基于皮秒时空单光子反射测量的光纤形状传感</a> · <a href="#paper-2611.16094">光学对称性破缺实现单幅图像光场重建</a></div></article><article class="trend"><h3>背景与动态范围预算先于灵敏度提升</h3><p>基于当天样本的观察：高灵敏读出受背景、饱和、量化与时序共同限制。16296指出不随被测场变化的背景会先使光电二极管饱和，需在探测前相消并权衡振幅/相位失衡；16522显示量化位数、有限消光比、散粒噪声、RIN与漂移共同影响推理准确率；16717把每脉冲探测概率控制在约10%以下并受IRF与光子统计限制。</p><div class="sources"><a href="#paper-2611.16296">高灵敏电光采样的干涉式背景抑制理论</a> · <a href="#paper-2611.16522">PISim：面向硬件感知跨层设计空间探索的统一光子推理模拟器</a> · <a href="#paper-2611.16717">基于皮秒时空单光子反射测量的光纤形状传感</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2611.16717">基于皮秒时空单光子反射测量的光纤形状传感</a><span>少模光纤写入反射点结合时间分辨SPAD阵列，仅从近端时空光子回波重建弯曲与三维形状。 </span></li><li><a href="#paper-2611.16296">高灵敏电光采样的干涉式背景抑制理论</a><span>理论比较五种电光采样读出构型，提出用参考光相消抑制背景，并在5 W/5 mW饱和下获得约12倍信号增强。 </span></li><li><a href="#paper-2611.16522">PISim：面向硬件感知跨层设计空间探索的统一光子推理模拟器</a><span>跨层光子推理模拟器，统一六类架构、调制器、光源与阶段化损伤及接口时序，用 MNIST MLP 展示精度-吞吐权衡。 </span></li><li><a href="#paper-2611.16094">光学对称性破缺实现单幅图像光场重建</a><span>优化相位掩模打破模式乘积简并，用单幅强度图线性重建42模光纤复场；扩散片/SLM误差4.6%/9.1%，单帧2.1 ms。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2611.16717" data-search="Optical fiber shape sensing using picosecond spatiotemporal single-photon reflectometry 基于皮秒时空单光子反射测量的光纤形状传感 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>基于皮秒时空单光子反射测量的光纤形状传感</h3><a class="original" href="https://arxiv.org/abs/2611.16717" target="_blank" rel="noopener noreferrer">Optical fiber shape sensing using picosecond spatiotemporal single-photon reflectometry ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-12（UTC）</p><p class="reason">可快速判断该单端、无相干检测的时空单光子形状传感方案是否适合迁移到光纤形状/微创导航或激光测量系统。</p>
+<h4>研究问题</h4><p>单端获取柔性光纤三维构型通常依赖多芯光纤、相干干涉或分布式光谱编码，系统复杂且对扩展性、鲁棒性和简洁性有制约；核心问题是能否只利用近端测得的多模后向光子时空动力学，连续估计弯曲角并重建未见二维/三维形状。</p><h4>核心方法</h4><p>用640 nm、20 MHz、约100 ps脉冲激光注入1 m长SM1550P少模光纤（640 nm下V≈5.3），约18 cm传感区含5个飞秒激光写入高折射率反射点（1030 nm、185 fs、220 nJ、1 kHz）。后向光由SPAD阵列以TCSPC记录时空光子回波分布，每像素TDC时间bin 55 ps，IRF FWHM均值470 ps，每脉冲探测概率控制在约10%以下；经PCA降维后用PLS及二维分类型SVM-PLS回归映射到相机标定坐标，并用全矢量耦合模仿真解释变形诱导的时空重分布。</p>
+<h4>实验结果</h4><ul><li>一维弯曲实验中，模型在独立测试和未参与标定的中间角度上均给出与施加弯曲角接近的预测，说明可连续预测未标定弯曲状态。</li><li>二维六类形状的标志点平均重建误差整体低于约3 mm；类型5误差最低，类型6误差及离散度最大。</li><li>三维两类形状各5个连续构型中，模型从SPAD光子计数分布恢复了包含变化扭转的三维轮廓。</li><li>在形状传感代表性条件下，十次重复采集的像素级SNR约7.5–36 dB、中位值约26 dB。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>把多模光纤的模场演化当作信息载体而非噪声，可绕开多芯扇出、相干检测和密集光谱询问；适合可对具体光纤和形状类型做标定的单端形状传感，但温度/轴向应变串扰尚未评估。</li><li>局部变形主要改变加载点下游的时空回波分布，提示反射点布置应关注敏感区下游，并联合优化时间门与反射点间距以避免有限IRF造成的相邻时间门相关。</li><li>480帧约0.34 s仍保持中位17.38 dB SNR，且阵列级RSD约0.78%/0.86%，说明可用帧数换取亚秒读出并保持重复性；迁移到目标装调时仍需复核光子预算、漂移和光纤间差异。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>纵向分辨受仪器响应、时间采样和光子计数统计限制；可用反射点数量与间距受光学损耗、回波强度及时间重叠约束；重建需代表性标定，相邻时间门可能因有限IRF相关。</li><li>温度和轴向应变响应尚未建立；环境扰动、光纤间差异和长期漂移的系统鲁棒性仍待验证。</li></ul></article><article class="paper" id="paper-2611.16296" data-search="Theory of interferometric background suppression for highly sensitive electro-optic sampling 高灵敏电光采样的干涉式背景抑制理论 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>高灵敏电光采样的干涉式背景抑制理论</h3><a class="original" href="https://arxiv.org/abs/2611.16296" target="_blank" rel="noopener noreferrer">Theory of interferometric background suppression for highly sensitive electro-optic sampling ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-12（UTC）</p><p class="reason">读完可判断是否值得在现有电光采样光路中增加参考臂与QWP–PBS平衡探测，并理解高功率探测下的饱和、线性度与相位稳定性取舍。</p>
+<h4>研究问题</h4><p>电光采样中，提高探测光功率可增大电场引起的调制信号，但远大于信号且不随被测电场变化的光学背景会先使光电探测器饱和，限制可用功率。已有偏振消光或滤波方案受有限消光比、残余双折射和散射限制，需要在探测前进一步抑制背景并保持弱场线性响应。</p><h4>核心方法</h4><p>提出马赫–曾德尔干涉方案，让经电光晶体调制的探测光与未调制参考光在暗端口相消干涉，以在光电探测前抑制不随电场变化的背景；用Jones矩阵比较五种读出构型：无偏振分析（α=0°/45°）、正交尼科耳、QWP–PBS平衡探测和相位偏置探测，并计入OD=3偏振器与消光比cot²χ=10³的PBS。数值算例取800 nm Ti:sapphire探测光与(110) ZnTe，Δφ≈−2.2×10⁻³ rad，在每光电二极管5 mW饱和约束下优化振幅失衡δ和相位失衡ε。</p>
+<h4>实验结果</h4><ul><li>平衡探测中，两路同时探测的正交偏振分量相减可抵消所有偶次项，从而避免单通道近消光点工作时二次项造成的波形失真，无需光学偏置反转或非线性后处理。</li><li>相位偏置构型在ε=0附近的一阶响应随相位误差线性变化，而平衡探测的一阶系数仅随相位误差二阶变化，因此对相位抖动更不敏感。</li><li>在总输入功率5 W、每光电二极管饱和5 mW时，零相位失衡下优化所得差分信号约为常规平衡探测的12倍。</li><li>在5 W/5 mW优化点δopt≈4.4×10⁻²时，计算得到的三次项与线性项之比约7.2×10⁻⁶。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>若高功率探测光路中光电二极管先饱和，可有意保留小幅正振幅失衡（δ&gt;0）而非追求完全相消：残余背景与本征正交场经QWP–PBS混频产生一阶响应，并把每管功率推到饱和附近；代价是残余背景占用动态范围，且需稳定ε≈0。</li><li>对现有正交尼科耳电光采样，增加参考臂可与有限消光比偏振滤波相乘，进一步压低暗背景；但单通道正交尼科耳输出对Δφ为偶函数、不分辨场极性，需双路平衡读出才能同时获得线性弱场响应和极性信息。</li><li>独立参考臂能把不改变探测偏振态的相位延迟转为强度变化，可迁移到Pockels、磁光等弱相位测量；前提是两臂空间模式、偏振、频率匹配并具备相位稳定，实际共模抑制取决于装调。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>全篇为Jones矩阵理论分析，未给出实验或样机验证；模型假设探测光与参考光在空间模式、偏振和频率上完全匹配，并忽略晶体表面菲涅耳损耗及THz频率相关传输/传播响应。</li><li>相位失衡会留下不可消除的残余背景；输入功率更高时，残余背景单独超过饱和限制，所选支路上无可行δ，增强因子下降。</li><li>论文未量化有限消光比、模式失配和相位反馈误差下的实验噪声与长期稳定性，实际装调敏感度仍需验证。</li></ul></article><article class="paper" id="paper-2611.16522" data-search="PISim: A Unified Photonic Inference Simulator for Hardware-Aware Cross-Layer Design-Space Exploration PISim：面向硬件感知跨层设计空间探索的统一光子推理模拟器 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>PISim：面向硬件感知跨层设计空间探索的统一光子推理模拟器</h3><a class="original" href="https://arxiv.org/abs/2611.16522" target="_blank" rel="noopener noreferrer">PISim: A Unified Photonic Inference Simulator for Hardware-Aware Cross-Layer Design-Space Exploration ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-12（UTC）</p><p class="reason">可快速了解如何把器件非理想性按物理阶段建模并联合评估光源组织、精度和接口吞吐；若只关注激光器或镜头硬件设计，关联较弱。</p>
+<h4>研究问题</h4><p>光子神经加速器有超低延迟线性计算潜力，但可用数值精度、持续吞吐和应用精度受电光接口与物理非理想性共同限制。已有工具多分别覆盖相干网格映射、光损耗/串扰或系统级瓶颈，缺少在固定预训练负载下统一比较不同光架构、调制器、光源组织、读出方式与电子接口时序的预制版跨层 EDA 环境。</p><h4>核心方法</h4><p>PISim 将预训练 DNN 执行与物理模型耦合，支持六类光子加速器架构、六种电光调制器传递模型、四类光源组织以及非相干直接探测/相干零差探测。仿真在信号链各物理阶段注入 DAC/控制/ADC 量化、有限消光比、散粒噪声、空间相关 RIN、热漂移、传播损耗和通道串扰，并用解析周期级时序模型拆分权重加载、输入转换、光传播/积分、输出量化和数字后处理；通过配对随机流做理想-光子混淆矩阵对比和 Pareto 设计空间探索。实验用 3 层 MNIST MLP（784→64→10，50,816 权重字节）和 1,000 个测试样本、随机种子 33，理想浮点参考 97.1%。</p>
+<h4>实验结果</h4><ul><li>E1 在关闭随机噪声、漂移、损耗和串扰、采用单激光并行扇出的清洁条件下，薄膜 LiNbO3 MZM、硅微环和表面法向 QCSE 微焊盘三种调制器均达到 97.1% 光子推理准确率，与 97.1% 理想浮点参考一致、无退化。</li><li>E2/E3 在 MNIST 1,000 样本、单激光并行扇出和非相干直接探测下扫描 4/6/8 bit 控制精度：清洁条件三者均为 95.9%/97.0%/97.1%；叠加归一化 σ_shot=σ_RIN=σ_drift=0.01、ER=30 dB、插入损耗 3 dB 后，MZM 与微环在 6 bit 达峰值 46.4%，8 bit 降至 44.5%，QCSE 为 24.6%/15.9%/19.0%。</li><li>E4 固定 8-bit MZM、非相干探测和同一应力配置，仅更换光源组织：VCSEL 阵列为 97.0%，单激光时分串行为 77.0%，单激光并行扇出为 44.5%；VCSEL 阵列相对并行扇出的准确率优势为 52.5 个百分点。</li><li>E5 解析接口时序模型给出阵列宽度 32/64/128 的吞吐：VCSEL/MZM 与并行激光/MZM 均为 5.563/10.710/19.584 M inferences/s，最小摊销延迟 51.06 ns；串行激光在 12.399/12.496/12.545 M inferences/s 附近饱和，延迟 79.71 ns。Nw=128 时并行阵列吞吐为串行方案的 1.56×。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>在强度编码、非相干直接探测架构中，若采用单激光并行扇出，应把 1/N 分光损耗与全通道相关 RIN 作为共同预算项；否则需提高发射功率或采用平衡/差分读出抑制共模噪声。该取舍在仿真的归一化应力下显著，迁移到实测前需用器件 RIN 与链路功率标定。</li><li>控制位数不宜盲目加大，应围绕模拟噪声底选取；当最低量化步长已低于噪声 σ 时，更高位数只会把随机扰动编码进来，可能不升反降。对给定调制器和噪声预算，可先在 4–8 bit 范围扫出非单调最优点。</li><li>Emitter 阵列宽度带来的吞吐收益受 DAC/ADC、串行折叠和探测积分等接口环节约束；做架构选型时应把准确率约束与接口时序联合评估，而不是只看光学传播峰值速度。本结果基于解析时序模型，尚需实测接口时钟与功耗验证。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>实验仅使用 1,000 个 MNIST 测试样本和 3 层 MLP；σ_shot、σ_RIN、σ_drift 为归一化无量纲仿真灵敏度参数，并非具体激光器或光子器件的标定物理测量，且 E3/E4 中串扰、非线性光学效应、散斑和相位噪声保持关闭。</li><li>尚未用制备的光子测试芯片做实测硅片相关性验证，作者将其列为后续路线；因此当前准确率和吞吐结论仍属预制版仿真筛选，不能直接外推到实测硬件。</li></ul></article><article class="paper" id="paper-2611.16094" data-search="Optical symmetry breaking for single-image field reconstruction 光学对称性破缺实现单幅图像光场重建 机构待核验 display">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>光学对称性破缺实现单幅图像光场重建</h3><a class="original" href="https://arxiv.org/abs/2611.16094" target="_blank" rel="noopener noreferrer">Optical symmetry breaking for single-image field reconstruction ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-11（UTC）</p><p class="reason">可了解如何把相位掩模/散射片设计转化为PMP条件数与光捕获约束的优化问题，并给出可标定的线性重建链路，便于评估迁移到单帧波前或模态测量。</p>
+<h4>研究问题</h4><p>在已知空间模式基（如多模光纤LP模）中，强度只观测模式两两乘积；圆柱对称等会使不同复场产生几乎相同的强度图，现有迭代相位恢复或多测量方法难以单帧、低延迟且唯一地恢复振幅与相对相位。</p><h4>核心方法</h4><p>在光纤与相机间插入可微优化的相位掩模并自由传播，以成对模式乘积（PMP）矩阵条件数最小化为目标，同时约束平均与任意相干叠加的光捕获；实验用全息标签标定相机面模态场，随后一次线性伪逆求乘积并经秩一投影提取42个复模态系数，无需迭代。</p>
+<h4>实验结果</h4><ul><li>42模仿真中，12个优化掩模全部同时满足平均/最坏捕获限制且条件数&lt;25（中位19.3），而216个随机掩模无一满足该联合指标。</li><li>实验重建42模光纤场，采用SLM或被动扩散片时，以全息图为参考的中位复场误差分别为9.1%和4.6%。</li><li>单帧计算耗时2.1 ms，批量吞吐超过4,000帧/s。</li><li>近场强度对照在相同线性逆与秩一投影下失败，仅保留286/1764个模式乘积方向。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>PMP条件数可作为相位掩模/散射片的设计指标：先优化全谱条件数，再用ROI光捕获约束避免随机掩模把光打出探测器；适用于已知模式基的单帧波前或光束诊断。</li><li>用全息参考标定相机面模态场，可吸收实际装配间距与系统像差相对设计模型的差异，并让静态扩散片成为单帧重建元件；但这是一次性离线标定，不等同于免标定测量。</li><li>为某模式族优化的掩模可对其他模式族破坏大部分简并，说明掩模设计具有基族通用性；若目标模式基固定，仍应针对该基重优化。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>当前为实验室离线标定与验证：实验在632.8 nm、42个LP模及单一线偏振分量下进行，需要已知模式基和全息参考来标定相机面模态场，且只恢复相对相位/振幅，绝对光功率与全局相位未定。</li><li>论文指出扩散片与SLM两种采集的发射条件、模态内容和参考质量不同，不能据此隔离“相位掩模优化/低条件数”的因果收益；仿真还基于与反演共享的正向模型和独立像素噪声，相关噪声与光学失配仍需另测。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>光学前端编码与标定解调：三条弱信号读出路线的取舍</h3><p>本日三篇样本沿“光学前端编码、标定后解调弱信号”展开，适用条件不同。16094针对已知LP模式基，用优化相位掩模或被动扩散片打破模式乘积简并，联合约束条件数&lt;25与ROI光捕获；在632.8 nm、42模、单线偏下经全息标签标定后单帧线性反演，扩散片/SLM中位复场误差4.6%/9.1%，适合模式基固定、可离线标定的波前或模态诊断，但仅得相对振幅与相位。16717在1 m少模光纤写入5个反射点，用640 nm、100 ps、20 MHz脉冲及55 ps TDC/SPAD阵列记录时空回波，再经PCA+PLS/SVM恢复形状；窗口受470 ps IRF、时间门相关与光子统计限制，需按光纤和形状标定，且温漂与轴应变未评估，适合单端、允许标定的形状传感。16296为Jones矩阵理论，主张用未调制参考光在暗端口相消背景，并用QWP–PBS平衡探测抵消偶次项；在800 nm/ZnTe、5 W总功率、每管5 mW饱和约束下需保持δ≈4.4×10⁻²、ε≈0，理论差分信号约12倍，但无实验且依赖相位稳定。推断：模式基已知且需单帧时优先评估优化扩散片路线；单端形状传感需先核查反射点间距、时间门与温度串扰；高功率电光弱相位测量应先做相位锁定和消光比预算。</p><div class="sources"><a href="#paper-2611.16094">光学对称性破缺实现单幅图像光场重建</a> · <a href="#paper-2611.16717">基于皮秒时空单光子反射测量的光纤形状传感</a> · <a href="#paper-2611.16296">高灵敏电光采样的干涉式背景抑制理论</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>

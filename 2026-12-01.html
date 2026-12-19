@@ -1,0 +1,134 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-12-01</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-12-01</h1><p class="lede">本期 3 篇，按阅读价值排序。</p><div class="metrics"><div><strong>3</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>二值/离散调制器件的“系统级联合设计”路线</h3><p>本次三篇样本均以二值或单执行器调制逼近连续光场目标，并把器件与后级系统特性联合设计：DMD用误差扩散核算计成像面强度，VO2器件用两类纳米柱高宽比编码图案，激光则用ECDL与SOA两条AM/FM通道相消。这提示当天样本的共同观察是“编码策略需匹配系统传递函数”；这只是三篇的归纳，不足以外推全行业。</p><div class="sources"><a href="#paper-2612.03763">面向数字微镜器件的光学系统误差扩散优化</a> · <a href="#paper-2612.03190">具有残余幅度调制抑制的片上调频激光器</a> · <a href="#paper-2612.02740">可见光谱中电可切换的透射式 VO2 显示器</a></div></article><article class="trend"><h3>驱动代价与调制保真度之间的显式折中</h3><p>样本中三类方案分别暴露驱动代价：VO2相变易失，亮态需持续焦耳加热，单加热器只能整幅切换；DMD仅二值振幅，残余噪声随局部强度增大且锐边难复现；激光片上FM则需FPGA锁相解调、标定静态相位并进行ASE滤波。可见在电注入、光寻址或热驱动中，调制保真度往往以环路、滤波或功耗为代价；此为样本观察，不代表行业整体趋势。</p><div class="sources"><a href="#paper-2612.02740">可见光谱中电可切换的透射式 VO2 显示器</a> · <a href="#paper-2612.03763">面向数字微镜器件的光学系统误差扩散优化</a> · <a href="#paper-2612.03190">具有残余幅度调制抑制的片上调频激光器</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2612.03763">面向数字微镜器件的光学系统误差扩散优化</a><span>针对有限NA成像系统优化DMD误差扩散核，典型残差较Floyd–Steinberg降低约50%，通用核平均改善31%。 </span></li><li><a href="#paper-2612.03190">具有残余幅度调制抑制的片上调频激光器</a><span>GaAs-on-SiN MOPA用ECDL与SOA电流协同调制，在10 MHz把RAM抑制39 dB到10 ppm。 </span></li><li><a href="#paper-2612.02740">可见光谱中电可切换的透射式 VO2 显示器</a><span>720 nm 可见光透射式 Si–VO2 超表面显示器，7.4 V 直流焦耳热驱动，实测开关对比度 11 dB。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2612.03763" data-search="Optimization of error diffusion for digital micromirror devices 面向数字微镜器件的光学系统误差扩散优化 NIST NIST optical_design">
+<div class="paper-meta"><span class="pill">NIST</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>面向数字微镜器件的光学系统误差扩散优化</h3><a class="original" href="https://arxiv.org/abs/2612.03763" target="_blank" rel="noopener noreferrer">Optimization of error diffusion for digital micromirror devices ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-12-02（UTC）</p><p class="reason">读完可判断如何按NA、放大率和目标图案族定制DMD误差扩散核，以及该数值方法能否迁移到自身投影/光束整形系统。</p>
+<h4>研究问题</h4><p>DMD只能显示二值振幅图案，需通过空间半色调（抖动/误差扩散）逼近连续灰阶；但半色调伪影及成像系统有限NA导致的平滑会使输出偏离目标。论文要解决的是：针对给定光学系统与一类目标强度分布，如何设计可复用的误差扩散核，使成像面残余最小。</p><h4>核心方法</h4><p>将DMD建成1920×1080、微镜边长10.8 µm的二值振幅掩模，经放大率0.065、物方NA=0.01的相干中继和傅里叶面NA低通成像（λ=790 nm）；以场振幅目标g=√f作误差扩散，用CMA-ES在多个目标族上优化S_K=3的扩散核，使归一化强度MSE最小。优化时对每目标做10次边缘扰动集成，并施加线性稳定性约束、允许系数和小于1；测试用100次独立扰动。</p>
+<h4>实验结果</h4><ul><li>目标专用优化在典型情形使RMS残差较标准Floyd–Steinberg半色调降低约50%，论文报道改善范围为9%–86%。</li><li>在具体目标族中，“half”目标相对Floyd–Steinberg的残差降低最大（86%），“box”族最小（仅9%）。</li><li>通用优化核“global_3”在全部七个目标族上均优于Floyd–Steinberg。</li><li>面向多图像族优化的通用核平均改善31%。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>NA并非越大越好：半色调依赖有限NA对微镜尺度二值结构做空间平均；在M=0.065、NA=0.01时，论文中每个衍射极限斑约含60个微镜。设计DMD投影/整形光机时，应把NA、放大率、微镜节距与所需灰阶尺度联合权衡。</li><li>专用核会跨目标族牺牲性能（如half_3在sin_1D、sin_2D、flat上比Floyd–Steinberg更差），实际多图案应用更适合采用global_3这类多族折中核，或按目标统计重新优化。</li><li>残余误差表现为恒定区空间噪声、噪声随局部强度增大、锐边难复现；由于DMD调制的是场振幅，一阶强度起伏随√I增长，且半色调所需空间低通会同时抹平高频边缘。对边缘/噪声敏感的应用需在灰阶平滑与边缘保真间显式折中。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>仅做数值仿真，采用理想相干、NA受限中继，明确未建模光学像差和损耗；没有实验样机或实测结果。</li><li>仅验证均匀照明和有限目标族；标准误差扩散为单遍线扫描、存在人为方向性，高斯/非均匀输入、局部强度依赖核与原位实时反馈优化均未验证。</li></ul></article><article class="paper" id="paper-2612.03190" data-search="On-chip frequency-modulated laser with suppressed residual amplitude modulation 具有残余幅度调制抑制的片上调频激光器 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>具有残余幅度调制抑制的片上调频激光器</h3><a class="original" href="https://arxiv.org/abs/2612.03190" target="_blank" rel="noopener noreferrer">On-chip frequency-modulated laser with suppressed residual amplitude modulation ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-02（UTC）</p><p class="reason">读完可掌握用MOPA振荡器/SOA传递函数差异在片上替代外部电光调制器抑制RAM的做法，以及ASE滤波对环路成败的关键性。</p>
+<h4>研究问题</h4><p>芯片级窄线宽激光器用于PDH/FMS锁频时，直接调制半导体增益电流会因线宽增强因子同时产生伴生RAM，给误差信号带来偏置和漂移；外部电光调制器与主动伺服又牺牲PIC尺寸、功耗与成本优势，亟需片上边带合成与RAM抑制。</p><h4>核心方法</h4><p>在GaAs-on-SiN异质集成MOPA中，ECDL增益区电流调制产生10 MHz主FM边带，SOA电流作幅度补偿；FPGA对环内探测信号锁相解调出RAM的I/Q分量，经比例增益并校准静态相位后合成反相RF信号驱动SOA，使两路AM相消而保留FM。器件工作于ECDL/SOA 47/48 mA、778.08 nm，环内光路用1 nm ASE滤光片；相对外部EOM方案无需额外调制材料。</p>
+<h4>实验结果</h4><ul><li>在10 MHz调制、ASE滤除（ASE-F位置2）和80 dB比例增益下，环外测得RAM被抑制39 dB，残余RAM指数10 ppm。</li><li>同一ASE滤波条件下，分数RAM不稳定度在积分时间τ=1000 s达到最低2.4×10^-7。</li><li>复合调制使频率调制指数达到β=1.12（20 dB）和β=1.15（80 dB）。</li><li>环内ASE未滤除（ASE-F位置1）时，环外测得的RAM指数升至2100–2300 ppm，高于未抑制基线。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>复用MOPA中ECDL与SOA不同的AM/FM传递函数，可在不额外集成EOM材料的情况下把RAM抵消执行器放进已有增益区；适用前提是目标Ω下两区幅相不对称足够，且SOA到探测器的静态相位需标定。</li><li>环内探测必须只收集载波：SOA会同时调制载波与ASE，未滤除ASE时环路会把ASE起伏当作载波RAM而过补偿。走向全集成需在SOA后或IL探测前加入片上窄带滤波，带宽需容纳边带并抑制ASE。</li><li>10 MHz下SOA补偿会耦合出额外FM，使β由约0.89增至1.15；设计环路不能只追RAM零点，还需同时监控边带对称性/调频深度，以免改变锁定鉴频斜率。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>尚未做到全集成：环内使用外部1 nm双介质线滤光片过滤ASE，作者将片上窄带滤波列为后续工作。</li><li>仅在论文选定的47/48 mA、778.08 nm工作点和10 MHz调制频率下验证，且静态调谐中可见模式跳变；多器件一致性、长期环境漂移、更高调制频率/闭环带宽及片上滤波后的性能未给出（分析者判断）。</li></ul></article><article class="paper" id="paper-2612.02740" data-search="Electrically Switchable Transmissive VO2 Display in the Visible Spectrum 可见光谱中电可切换的透射式 VO2 显示器 机构待核验 display">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>可见光谱中电可切换的透射式 VO2 显示器</h3><a class="original" href="https://arxiv.org/abs/2612.02740" target="_blank" rel="noopener noreferrer">Electrically Switchable Transmissive VO2 Display in the Visible Spectrum ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-01（UTC）</p><p class="reason">读完可掌握可见光 VO2 超表面反向对比设计、单加热器常暗显示方案及其固定图案/单色/热驱动边界，判断是否适合迁移到可编程 SLM 或指示显示。</p>
+<h4>研究问题</h4><p>可见光透射式动态超表面显示器受限于可调材料在短波长的光学对比度不足、金属相吸收大以及电驱动困难；非易失相变材料还需精确热脉冲且晶态吸收强。论文要验证能否用 VO2 的绝缘体-金属相变在 720 nm 实现低电压、常暗、单加热器电切换的透射显示。</p><h4>核心方法</h4><p>器件为制作在 90 nm ITO 微加热器/SiO2 衬底上的 Huygens 型 Si–VO2 圆柱纳米柱阵列，周期 375 nm；每个元胞为直径 D 的 Si 柱（高 175 nm）上覆 100 nm VO2 帽。设计用两类高宽比 h_Si/r 编码固定图案：图像元 h_Si/r≈1.1，使半导体相 Mie 共振落在 720 nm 而反射，金属相共振移开并阻尼而透射；背景元 h_Si/r≈1.3，两相透射差近零。整片 ITO 通 7.4 V 直流焦耳加热至约 68°C 以上，实现常暗、单加热器、几何编码的图案显示。</p>
+<h4>实验结果</h4><ul><li>在 720 nm、7.4 V 直流偏置下，制备的透射式显示从半导体相暗态切换到金属相图案，实测 on/off 透射功率对比度为 11 dB。</li><li>仿真中图像元在 720 nm 的透射率为金属相 −6.9 dB（约 20%）、半导体相 −20.1 dB（约 1%），对应开关比 13.2 dB。</li><li>7.4 V 偏置下热成像显示有源区达到约 69°C，而周围衬底保持近室温，说明单 ITO 加热器可将 VO2 推过约 68°C 相变温度。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>反向对比设计把可见光下 VO2 金属相吸收大、折射率对比小的劣势转为开关机制：用未加热半导体相的 Mie 共振形成零功率暗态，相变后共振失谐并阻尼而进入透射态。迁移到可见光有源超表面或 SLM 时，应把相变层放在共振近场能量集中区，并用几何高宽比同时编码图像与对相变不敏感的背景。</li><li>图案由两类高宽比几何编码、整片单 ITO 加热器统一切换，省去逐像素加热器和写入脉冲，适合固定图标、指示器或标记等只需整幅开关的场景；若要做可编程显示，需把加热器像素化并解决像素间热隔离，否则分辨率受热扩散和加热器布局限制。</li><li>器件开关由加热器和薄膜热响应限制在毫秒级，而非 VO2 本征亚皮秒相变；对显示刷新足够，但若用于更高速空间光调制，需要降低热质量或主动冷却。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>图案由光刻几何固定，当前单块 ITO 加热器只能整片切换，不能电寻址像素图像；像素化加热器与像素间热隔离仍是作者提出的未来工作。</li><li>仅演示 720 nm 单色、固定图案；VO2 相变易失，亮态需持续加热，持续亮图时节能优势下降；作者预计蓝光通道因折射率对比降低和两相吸收增加而最难。实测 11 dB 也低于仿真 13.2 dB，作者归因于柱尺寸制备偏差和有限测量动态范围。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>二值调制如何被有限带宽“低通”塑形：编码策略、残余误差与工艺窗口</h3><p>三篇共享一条线索：调制器件只有有限状态（DMD是二值振幅，VO2以两种高宽比形成固定二值图案，激光的电流通道仅有有限FM/AM响应），最终光场取决于后级低通或相消机制。空间上，DMD把1920×1080、10.8 µm微镜经M=0.065、NA=0.01中继，每个衍射极限斑约含60个微镜，因此用S_K=3误差扩散核并约束线性稳定、允许系数和小于1，可借有限NA空间平均生成灰阶；代价是恒定区空间噪声、强度越高噪声越大、锐边难复现。VO2走另一条路：周期375 nm、720 nm亚波长阵列只留零阶，直接在频域设计两类柱径高宽比（约1.1与1.3），把半导体相Mie共振与金属相阻尼转为常暗透射开关；但固定几何只提供单色固定图案，实测11 dB低于仿真13.2 dB，指向柱尺寸制备偏差与热串扰窗口。对照可见，DMD以统计核换取可编程多灰阶，VO2以几何离散化换取低电压常暗低功耗；两者都需把后级空间传递纳入设计，测试上DMD用大量独立扰动核验统计稳健性，VO2依赖热成像与光谱对比度。工程推断：若需多图案或多灰阶，优先按目标族与NA/放大率预算优化通用核并预留边缘折中；若仅需固定图标且容许毫秒级刷新，集成热隔离的几何编码更省驱动资源；任何方案的残余误差都应在系统级空间带宽下评估，而非仅看单器件对比度。</p><div class="sources"><a href="#paper-2612.03763">面向数字微镜器件的光学系统误差扩散优化</a> · <a href="#paper-2612.02740">可见光谱中电可切换的透射式 VO2 显示器</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>

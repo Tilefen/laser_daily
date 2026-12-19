@@ -1,0 +1,158 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-12-10</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-12-10</h1><p class="lede">本期 6 篇，按阅读价值排序。</p><div class="metrics"><div><strong>6</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>光激励电子相位响应：计量与调控两条路线</h3><p>基于当天两篇样本的观察：405 nm连续光照射Pt/Ti-p-Si肖特基薄膜后，均以电子相位变化作为响应读出；一篇用开/关差分全息反演光致电荷，另一篇用离焦Fresnel条纹评估相位板。共同点是静态背景与大面积表面光电压必须扣除，真空杂散场和光斑/功率未标定会主导信号；这只是样本观察，不代表全行业趋势。</p><div class="sources"><a href="#paper-2612.18680">差分电子全息定量成图光致电荷再分布</a> · <a href="#paper-2612.18625">光寻址光伏薄膜的电子束相位整形</a></div></article><article class="trend"><h3>物理模型约束下的轻量数据驱动适配与逆向设计</h3><p>基于当天样本的推断：数据驱动方法正被嵌入明确的物理/噪声模型，而非替代之。VISTA用Poisson-Gaussian与方差稳定化约束冻结去噪器，仅适配两个参数；MSWNets把多尺度坐标网络与瑞利-索末菲传播耦合，直接输出衍射面高度。两者都以模型约束换取较少标定或更稳定的逆向设计，但验证仍限于仿真或公开数据，不能外推为全行业趋势。</p><div class="sources"><a href="#paper-2612.16073">VISTA：面向真实世界RAW图像去噪的方差稳定化测试时自适应</a> · <a href="#paper-2611.28937">用于宽带衍射光学逆向设计的多尺度波耦合神经网络</a></div></article><article class="trend"><h3>性能评估显式计入寄生、矢量修正与工艺公差</h3><p>基于当天三篇样本的观察：性能评估不再只看名义指标，而是显式计入寄生与工艺误差。GRIN光纤理论把矢量自旋轨道修正及模式杂化纳入设计；衍射透镜量化套刻、台阶与相移深度对效率的取舍；NEMS测辐射热计用金引线热导在0.34 ms响应与1.3 pW/√Hz灵敏度间折中。这是样本层面的共同倾向，不外推全行业。</p><div class="sources"><a href="#paper-2612.16366">从麦克斯韦方程到振子代数：抛物型渐变折射率光纤的矢量模</a> · <a href="#paper-2611.28937">用于宽带衍射光学逆向设计的多尺度波耦合神经网络</a> · <a href="#paper-2612.17880">金引线实现皮瓦级灵敏纳米机械太赫兹测辐射热计的亚毫秒热响应</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2612.18680">差分电子全息定量成图光致电荷再分布</a><span>用405 nm连续激光开/关差分电子全息剥离静态相位，定量测得超薄MOS结的光致电荷再分布与单角缺陷。 </span></li><li><a href="#paper-2612.16073">VISTA：面向真实世界RAW图像去噪的方差稳定化测试时自适应</a><span>免标定的RAW去噪测试时自适应：单图估计并融合Poisson-Gaussian噪声参数，冻结去噪网络，仅优化两个缩放参数。 </span></li><li><a href="#paper-2612.16366">从麦克斯韦方程到振子代数：抛物型渐变折射率光纤的矢量模</a><span>用玻色算符将弱导抛物 GRIN 光纤的矢量 Maxwell 方程化为宇称分块的低阶模型，解析给出偏振分裂及基模与 ℓ=-2 涡旋的杂化。 </span></li><li><a href="#paper-2612.18625">光寻址光伏薄膜的电子束相位整形</a><span>用 405 nm 光照射 Pt/Ti-pSi 肖特基膜，以数 µW 修改 200 keV 电子束相位，并建模 20 mrad 球差校正器。 </span></li><li><a href="#paper-2611.28937">用于宽带衍射光学逆向设计的多尺度波耦合神经网络</a><span>提出多尺度波耦合神经网络，仿真逆向设计3–5 µm、f=500 µm消色差单层/双层衍射透镜，双层平均聚焦效率30%。 </span></li><li><a href="#paper-2612.17880">金引线实现皮瓦级灵敏纳米机械太赫兹测辐射热计的亚毫秒热响应</a><span>通过金引线热导设计，50 nm SiN NEMS梁在无制冷下兼顾0.34 ms热响应与1.3 pW/√Hz电学NEP，并实现1–260 THz宽带探测。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2612.18680" data-search="Quantitative mapping of light-induced charge redistribution by differential electron holography 差分电子全息定量成图光致电荷再分布 Stanford University Stanford University laser">
+<div class="paper-meta"><span class="pill">Stanford University</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>差分电子全息定量成图光致电荷再分布</h3><a class="original" href="https://arxiv.org/abs/2612.18680" target="_blank" rel="noopener noreferrer">Quantitative mapping of light-induced charge redistribution by differential electron holography ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-12-11（UTC）</p><p class="reason">可了解如何用可控光扰动做差分相位测量以剔除静态背景，以及超薄结电位外溢到真空导致信号被放大二十倍的实测与仿真证据。</p>
+<h4>研究问题</h4><p>半导体器件工作时的电荷再分布决定其功能，却难以定量成像；离轴电子全息虽能测投影静电势，但相位图被厚度与平均内势等静态贡献主导，光致结电势等微弱功能变化被掩盖，缺少把器件功能响应与静态结构分离的定量相位测量手段。</p><h4>核心方法</h4><p>提出差分离轴电子全息：以侧端口注入的405 nm连续波激光作为可撤除扰动（标称2.2–7.3 mW；光斑与对准未独立标定，样品处绝对光强未知），对同一超薄MOS结（65±5 nm p-Si / ~1.5 nm自然SiO₂ / 5 nm Ti / 5 nm Pt，方形接触边长16.5 µm）分别采激光开、关离轴全息图（300 kV Lorentz模式TEM，FOV约30×30 µm²，条纹间距约91 nm，单张曝光4 s），相减得Δφ并抵消静态结构贡献；再经高斯平滑与横向拉普拉斯反演得投影电荷密度变化Δσ，并用接触方形八重对称平均取残差以区分噪声与真实局域特征。配三维漂移-扩散仿真（60 nm、N_A=2.3×10¹⁷ cm⁻³、显式含真空区）解释机理。</p>
+<h4>实验结果</h4><ul><li>差分相位响应覆盖整个结区并随功率单调增大：接触中心|Δφ|从标称2.2 mW的约1.9 rad增至7.3 mW的约2.6 rad（300 kV，单张全息图覆盖约30 µm视场）</li><li>对Δσ负、正区域分别积分：7.3 mW下实测|Q−|=(225±9)e、Q+=(147±6)e（部分正电荷落在视场外故不平衡）；三维漂移-扩散仿真给|Q−|=235 e、Q+=196 e，|Q−|吻合到5%内而Q+高估约三分之一，功率依赖呈亚线性饱和</li><li>与方形接触八重对称平均相减后，仅右上角附近出现跨全部激光功率持续存在的双极电荷残差，另三个接触角在任何功率下均无对应特征，说明差分成图可分辨单张相位图看不到的局域功能差异</li><li>仿真在约9%（8.3–9.1%）标称激光功率真正产生载流子时复现中心到边缘相位差幅度；作者将标称值与有效值的差距归因于硅表面反射、光路镜面反射、光束截断与光斑-接触重叠不良</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>把“可控激励开/关差分”作为对比度维度，可迁移到光学定量相位与波前计量（干涉/全息）：只要几何与成分在两次采集中不变，静态厚度与平均内势项即在差分中抵消，从而提取激励诱导的微小相位变化。</li><li>超薄膜器件若耗尽宽度接近膜厚，结电势会溢出到真空，导致相位信号实际来自长程杂散场而非器件内部；解读相位图时必须考虑这一外溢，反之也可把膜厚/掺杂设计成与耗尽宽度可比，主动利用外溢场作为相位信号放大器（此处放大约二十倍）。</li><li>论文指出实测差分相位超过Zernike相衬所需的π/2，可作为“光寻址半导体相位板”的可行性依据：相位轮廓由器件几何决定，脉冲同步可开关、结构光可整形，但需先解决电子透过率、调制均匀可逆与充电/非弹性散射问题，目前仅为动议而未见器件。</li><li>激光经侧端口导入电镜时，光斑尺寸与对准未标定会导致“标称功率→样品实际光强”的传递关系不确定；对任何侧向光注入测量装置，应做光斑与耦合损耗的独立标定，否则功率依赖曲线只能相对比较。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>单器件演示（1个MOS结、7个有效功率点，8次采集中6.5 mW一张因相位质量被剔除）；视场内无可靠真空参考，只能分析相位差；正电荷部分在视场外使|Q−|与Q+不平衡；平滑宽度存在噪声抑制与过平滑的权衡；激光光斑与对准未独立标定，样品处绝对光强未知；仿真忽略SiO₂与Pt层（因此Q+高估约1/3）；右上角双极特征的真实起源未定（可能为接触局部分层，也不能排除膜厚、局域功函数或复合/陷阱缺陷）；连续波准静态测量，无时间分辨。</li><li>分析者判断：本文属材料/器件表征的电子显微相位计量，不含激光器、成像镜头或量产指标；对光学设计工程师的可读价值主要是差分相位测量思想与半导体相位板概念，不能直接用于光学系统设计定型。</li><li>分析者判断：结论基于单一供应商制备的特定膜厚/掺杂器件，耗尽宽度与膜厚是否匹配决定信号来源（硅内还是真空外溢），外推到其他膜厚或器件结构时需重新校核。</li></ul></article><article class="paper" id="paper-2612.16073" data-search="VISTA: Variance-Stabilized Test-Time Adaptation for Real-World Raw Image Denoising VISTA：面向真实世界RAW图像去噪的方差稳定化测试时自适应 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>VISTA：面向真实世界RAW图像去噪的方差稳定化测试时自适应</h3><a class="original" href="https://arxiv.org/abs/2612.16073" target="_blank" rel="noopener noreferrer">VISTA: Variance-Stabilized Test-Time Adaptation for Real-World Raw Image Denoising ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-10（UTC）</p><p class="reason">读完可判断免标定RAW噪声参数估计与测试时适配是否值得迁移到相机ISP或工业视觉前处理，对纯光学设计帮助有限。</p>
+<h4>研究问题</h4><p>真实相机RAW噪声随传感器、曝光和空间位置变化，现有自监督去噪依赖固定Poisson-Gaussian参数或离线标定，泛化到未见成像条件受限；如何在无配对干净图、无额外标定数据且不更新去噪网络条件下，为每幅测试RAW图像自适应估计并融合全局/局部噪声参数，是本文要解决的问题。</p><h4>核心方法</h4><p>VISTA将真实RAW去噪分为三步：DGPE利用Bayer中Gr/Gb两绿通道的场景冗余，在局部均匀瓦片内由(Gr−Gb)方差估计PG噪声参数，并以低纹理筛选、Huber/Theil–Sen回归和Winsor化方差抑制纹理干扰；VTA在冻结的预训练高斯去噪器（DRUNet或轻量FFDNet）前，用广义Anscombe变换将RAW转入近似高斯域，仅优化两个图像级缩放参数θα、θσ，以盲点掩码、VST域重建及RAW域像素/行噪声损失自监督适配；AGPF用BIC比较全局与局部PG模型，并按贝叶斯模型平均自动融合空间变化噪声参数。</p>
+<h4>实验结果</h4><ul><li>SIDD raw域五台相机上，VISTA的PSNR为GP 50.15、S6 49.04、IP 56.44、G4 50.53、N6 47.93 dB；对应SSIM 0.984–0.996、LPIPS 0.003–0.015（表1）。</li><li>表2的TTA效率对比中，VISTA平均13.5 s/image，VISTA-Lite 2.6 s/image；Noise2VST为28.0 s/image、Neighbor2Neighbor为6.2 s/image，VISTA相对Noise2VST加速2.1×，Lite加速10.8×。</li><li>三台相机上，VISTA估计噪声参数的PSNR 53.13 dB、SSIM 0.994、LPIPS 0.008，优于SIDD参数（49.90/0.979/0.031）和PAP+HB（50.16/0.970/0.027）。</li><li>DND表7中VISTA的raw PSNR 48.33 dB、SSIM 0.979，sRGB PSNR 39.52 dB、SSIM 0.948。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>对Bayer相机，双绿通道差分可在单幅RAW内提取PG噪声参数，适合ISP前噪声画像或相机模组一致性抽检；但仅在局部均匀区域成立，纹理场景需低纹理瓦片筛选与鲁棒回归，且不适用于无Bayer冗余的传感器。</li><li>测试时仅优化两个噪声缩放参数且冻结去噪网络，把适配成本压到13.5 s/image（Lite 2.6 s/image）；这更适合离线调机或低吞吐成像链路的前处理，对高速在线检测仍不够实时。</li><li>按BIC自动融合全局与局部噪声参数，在S6上优于纯全局、纯局部和固定λ（自适应49.04 vs 48.47/48.96/48.20 PSNR），可作为读出电路或热梯度导致空间非均匀噪声时的建模手段；但依赖PG假设，非PG伪影需另建模型。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文明确：VISTA仍依赖Poisson-Gaussian噪声假设，在严重非高斯退化或复杂传感器伪影下性能可能下降；S6上PG模型拟合偏差也解释了其相对较低表现。</li><li>分析判断：未给出光学/ISP硬件集成、实时帧率或跨传感器产线标定迁移验证；2.6–13.5 s/image（原文在单块RTX 3090上实验）不等于产线在线可用性。</li></ul></article><article class="paper" id="paper-2612.16366" data-search="From Maxwell Equations to Oscillator Algebra: Vector Modes of Parabolic Graded-Index Fibers 从麦克斯韦方程到振子代数：抛物型渐变折射率光纤的矢量模 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>从麦克斯韦方程到振子代数：抛物型渐变折射率光纤的矢量模</h3><a class="original" href="https://arxiv.org/abs/2612.16366" target="_blank" rel="noopener noreferrer">From Maxwell Equations to Oscillator Algebra: Vector Modes of Parabolic Graded-Index Fibers ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-10（UTC）</p><p class="reason">若需判断弱导抛物 GRIN 光纤中矢量自旋–轨道耦合导致的偏振分裂与 OAM 杂化量级，可重点看其宇称分块和 Δ/V 标度；否则扫结论即可。</p>
+<h4>研究问题</h4><p>标量 LP 模近似能描述弱导抛物 GRIN 光纤的主要模式，但忽略偏振与轨道自由度的自旋–轨道耦合，无法给出偏振相关传播常数修正、标量简并的部分解除以及矢量诱导的模场杂化。论文试图在不直接求解完整矢量本征方程的情况下，建立可解析分析这些矢量效应的代数框架。</p><h4>核心方法</h4><p>从弱导 Maxwell 方程出发，将抛物型折射率光纤的横向矢量方程写成二维谐振子项加矢量修正项；引入复坐标、圆偏振 e± 和玻色升降算符，把横向算符表示为含数算符、L_z 与 σ± 的旋量形式。随后在约 3≲V&lt;4、保留总激发数 N≤2 的六个标量振子态上投影，得到 12 维矢量空间，并利用激发宇称守恒作分块，结合 Schrieffer–Wolff 变换和二阶微扰求解本征值与本征模。</p>
+<h4>实验结果</h4><ul><li>在弱导近似下，横向矢量方程分解为二维各向同性谐振子项与由偏振结构产生的矢量修正项；后者引起自旋–轨道耦合和传播常数的偏振相关修正。</li><li>在保留 N≤2 的截断下，标量振子基为 6 维；加入两个圆偏振分量后，矢量空间为 12 维。</li><li>奇宇称 N=1 扇区在 Fock–偏振基中保持对角，不产生模式混合，仅出现 ΔE=4Δ 的矢量诱导分裂。</li><li>基模不是矢量 Maxwell 算符的精确本征态，会以 Δ/V 量级混入 N=2 激发态；相应本征值修正仅在二阶 O(Δ²/V) 出现。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>对需要保持纯高斯或 OAM 模式的 GRIN 光纤/光纤激光链路，若 Δ/V 不是小量，应把基模与反向圆偏振 ℓ=-2 涡旋分量的 O(Δ/V) 杂化及 O(Δ²/V) 传播常数修正纳入设计检查；适用于弱导、低阶模受限的情形。</li><li>宇称守恒与激发数只改变 ±2 的选择定则可直接用于搭建低阶模耦合矩阵、判断哪些模式会发生杂化，从而避免全矩阵对角化；但适用前提是弱导、3≲V&lt;4 且截断在 N≤2。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文为纯解析理论工作，未给出数值求解、实验测量或实际光纤参数（n0、Δ、ρ、波长），无法直接得到传播常数绝对值、插损或模式串扰指标。</li><li>采用无限抛物型折射率理想化与弱导近似，仅在 3≲V&lt;4、N≤2 的截断空间内分析；高激发态受有限芯区修正，仅作为虚跃迁贡献，外推到任意 GRIN 光纤需另行验证。</li></ul></article><article class="paper" id="paper-2612.18625" data-search="Electron Beam Shaping with Optically Addressed Photovoltaic Membranes 光寻址光伏薄膜的电子束相位整形 Stanford University Stanford University laser">
+<div class="paper-meta"><span class="pill">Stanford University</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>光寻址光伏薄膜的电子束相位整形</h3><a class="original" href="https://arxiv.org/abs/2612.18625" target="_blank" rel="noopener noreferrer">Electron Beam Shaping with Optically Addressed Photovoltaic Membranes ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-12-11（UTC）</p><p class="reason">读完可判断光寻址光伏相位板能否用于自适应像差校正，并了解 µW 级光控相位调制的功率、迁移率与漏电窗口。</p>
+<h4>研究问题</h4><p>200 keV 透射电镜需要可编程电子相位板来实现像差校正和低剂量相位衬度，但现有 Zernike/Boersch/Volta 相位板分别受充电与相位漂移、透过率低、光功率需求大等限制；尚无可扩展、可编程的 TEM 相位整形器。</p><h4>核心方法</h4><p>在 65 nm 硼掺杂 p 型 Si(100) 自支撑窗口上制作 16.5 µm 方形 5 nm Pt/5 nm Ti 肖特基结，405 nm 光纤激光经抛物面镜原位照射以改变表面电势；在低倍、大离焦下记录结边缘 Fresnel 条纹，用一维 Fresnel 传播模型分离均匀偏转与结区光电压。随后对连续金属/完全耗尽 p 型 a-Si:H 的光寻址相位板建模，由目标相位反演表面电势、光电流和所需 405 nm 光强。</p>
+<h4>实验结果</h4><ul><li>在 200 kV、405 nm 激光输入功率 0.05–9 mW 下，Fresnel 条纹位移在 0.1/2/9 mW 分别为 16.5/43.7/58 nm，呈强次线性；10 mW、−40 至 60 mm（名义）离焦系列中条纹位移过零反号，确认是电子偏转而非漂移或机械运动。</li><li>patch 自身光电压只有数十 mV，对约 10 µW 的入射光在中心产生数 rad 相移；视场中大部分条纹位移来自比 patch 大得多的区域的均匀电子偏转，最可能是被照亮的裸 Si 表面光电压，但框架/样品架充电等来源不能排除。</li><li>对 200 kV 物镜、20 mrad 孔径的模型校正器，使用 −275 nm 离焦平衡球差并把相位平滑滚降到孔径外，所需表面电势峰值 128 mV（&lt;0.13 V），重聚焦后残差 0.02 rad rms；近理想结时模型约需 0.55 µW 光（原文记作 0.55 µ），结漏增大 10^3 倍时需 0.55 mW。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>相位特征尺度 d 与所需表面电势 ~φ/(σd) 的标度可迁移到光寻址相位板/自适应光学：像差校正这类毫米级平滑相位只需亚 0.13 V 光电压和 µW 级光；高空间频率图形则会受横向导电与投影光斑分辨率限制。</li><li>要避免大尺度表面光电压淹没局部相位图形，应同步优化照明光斑、遮光/框架屏蔽并做绝对相位标定；本实验中数 µm 视场内的均匀偏转就是裸 Si 等大尺度光电压的直接警示。</li><li>光寻址膜层应选全耗尽、低迁移率 a-Si:H 并降低结漏电流；模型显示迁移率或漏电流升高会把所需光功率从 µW 级推到 mW 级，并引入不可忽略的加热。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>实验未做绝对相位测量，结区光电压与裸 Si/框架充电造成的均匀偏转无法完全分离；激光功率是光源设定值且未独立标定，光斑位置未知，因此不能提取单结理想因子或背景电流。</li><li>校正器仅基于模型且假设理想均匀结和单位内量子效率，未包含电子束激发载流子、辐射损伤和散射；mW 级加热会降低光电压并造成热膨胀位移，电子束生载流子在中心 &gt;0.05 nA 时已超过设计光电流。</li></ul></article><article class="paper" id="paper-2611.28937" data-search="Multiscale wave-coupled neural networks for the inverse-design of broadband diffractive optics 用于宽带衍射光学逆向设计的多尺度波耦合神经网络 机构待核验 display">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>用于宽带衍射光学逆向设计的多尺度波耦合神经网络</h3><a class="original" href="https://arxiv.org/abs/2611.28937" target="_blank" rel="noopener noreferrer">Multiscale wave-coupled neural networks for the inverse-design of broadband diffractive optics ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-10（UTC）</p><p class="reason">可了解坐标型多尺度PINN如何替代像素网格优化多层宽带DOE，并量化最大相移、高度离散台阶与层间对准公差的效率取舍。</p>
+<h4>研究问题</h4><p>超薄衍射透镜在3–5 µm宽波段内存在严重色差和低聚焦效率；现有像素网格逆向设计难以同时优化多层结构和完整空间频谱，并需在有限高度、离散台阶和制造公差下保持宽带均匀聚焦。论文要回答：坐标型物理信息神经网络能否直接输出多层衍射面高度函数，并在中波红外实现单层/双层消色差设计。</p><h4>核心方法</h4><p>提出MSWNets：每个衍射层由多个多尺度子网络构建，输入坐标经尺度化正弦特征、SiLU隐藏层和末端sigmoid输出高度函数，并限制在[0,hmax]；与瑞利-索末菲标量衍射传播耦合，按目标场或强度损失用Adam更新。强度训练对3–5 µm的21个波长优化，用线性插值满足奈奎斯特采样；硅色散n≈3.42–3.45，设计f=500 µm、口径512 µm、NA=0.45的单层及层间距500 µm双层，并先以解析axilens复场验证。</p>
+<h4>实验结果</h4><ul><li>Table 1的仿真结果显示：MSWN双层消色差设计在2π/4π/6π最大相移下的平均聚焦效率分别为20.8%/30.0%/41.2%；4π双层的最小/最大效率为27.0%/31.9%。</li><li>4π双层在3–5 µm目标波段内，按1.5×衍射极限FWHM围捕强度估计的焦面位置保持在±15 µm内。</li><li>训练后高度离散化至24级时，消色差双层仍取得约29%的平均聚焦效率，显示台阶数不需要无限增加。</li><li>双层背面对准公差仿真中，±25 µm的衬底厚度/层间距误差在3 µm和5 µm分别引起&lt;3%和&lt;2%的效率下降。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>坐标型隐式高度函数把可训练网格与物理传播网格解耦，适合多层DOE/超表面联合优化；迁移时应保留奈奎斯特限制与线性插值，或在损失中显式加入最小特征尺寸和灰度台阶约束。</li><li>将效率积分半径收紧到衍射极限FWHM，并用方差惩罚压低最差波长，可把优化重心从峰值效率转向宽带平坦性；双层在2π相移下平均20.8%、单层仅12.3%，而4π/6π双层平均可达30.0%/41.2%，说明增加相移深度可用制造难度换效率。</li><li>24级灰度仍可保持约29%平均效率，灰度台阶数可能不是主要瓶颈；但双层双面图案化对横向套刻更敏感，原文图中20 µm横向位移时效率降至约10%，工艺上应优先控制层间套刻和基片厚度。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>全部为标量瑞利-索末菲数值仿真，论文未展示制备样品或实验测量；实际刻蚀深度、侧壁角、表面粗糙度等未纳入公差分析。</li><li>设计限定在500 µm焦距、0.45 NA、512 µm口径和硅的3–5 µm色散；标量/薄元近似要求局部区宽不小于波长，6π等更深结构还会带来高深宽比、共振或阴影风险。</li></ul></article><article class="paper" id="paper-2612.17880" data-search="Gold leads enable a sub-millisecond thermal response in picowatt-sensitive nanomechanical terahertz bolometers 金引线实现皮瓦级灵敏纳米机械太赫兹测辐射热计的亚毫秒热响应 机构待核验 display">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>金引线实现皮瓦级灵敏纳米机械太赫兹测辐射热计的亚毫秒热响应</h3><a class="original" href="https://arxiv.org/abs/2612.17880" target="_blank" rel="noopener noreferrer">Gold leads enable a sub-millisecond thermal response in picowatt-sensitive nanomechanical terahertz bolometers ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-11（UTC）</p><p class="reason">可快速掌握金属热导布局如何在固定NEMS梁尺寸下权衡THz探测速度与灵敏度，以及电学/光学NEP的测试口径。</p>
+<h4>研究问题</h4><p>太赫兹与红外光谱/成像需要无制冷、皮瓦级灵敏度且高速的探测器；但敏感NEMS测辐射热计热时间常数常达数毫秒。降低热导虽提高温升和灵敏度，却会延长热时间常数，因此需在保持皮瓦级NEP的同时把响应推进到亚毫秒。</p><h4>核心方法</h4><p>在120×20 µm、50 nm厚双端固支SiN梁上集成20 nm NiCr吸收/加热层与30 nm Au电极，比较两种金属布局：A的金引线延伸到悬空梁并留约32 µm间隙，B金电极仅位于锚区且梁中心有金反射片。固定梁尺寸，通过金引线提供额外散热路径，并用二维电热模型、LDV/PLL频率跟踪及FTIR验证。</p>
+<h4>实验结果</h4><ul><li>Device A（悬空Au引线）代表性电学NEP约1.3 pW/√Hz，热时间常数0.34 ms。</li><li>Device B（Au电极限于支撑锚区）代表性电学NEP约0.71 pW/√Hz，热时间常数2.8 ms。</li><li>电热模型中将Device A的Au层移除后，热时间常数增至6.2 ms，表明悬空金引线是亚毫秒热响应的主要来源。</li><li>用Device A作FTIR探测器，光谱响应覆盖1–260 THz。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>金属布局可在不改SiN梁尺寸的情况下调节速度-灵敏度：A的悬空Au引线使热时间常数比B快约8.2倍，但电学NEP约为B的1.8倍；且最优布局随调制频率变化，500 Hz PLL下B在120 Hz附近NEP更低、A在800 Hz附近更低，应按应用频段选布局。</li><li>Au垫间隙可作为热设计参数：间隙大于约40 µm时，热时间常数接近无Au段的一维扩散极限L²/(π²D)；间隙较小时则受窄Au引线热导限制而趋于0.2–0.3 ms平台。器件A的32 µm间隙位于两种机制的交叉区，适合作为速度/灵敏度折中设计点。</li><li>做系统链路预算时，应把电学NEP按吸收率和光路耦合换算为入射功率光学NEP；本文以20 nm NiCr/SiN/Si参考结构吸收率约0.20估算出A/B约6.5/3.6 pW/√Hz。实际光机系统需用器件级光功率标定，不能直接套用电学NEP。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>所有器件测试在室温、约10⁻⁴ Torr真空下进行，读出依赖LDV与PLL锁相跟踪，未展示阵列、成像或常压封装验证。</li><li>光学NEP由电学NEP按20 nm NiCr/SiN/Si参考结构吸收率约0.20及等效热响应换算，属估计值；FTIR光谱还叠加光源、分束器、窗口、Si透镜/衬底和大气传输影响，18 THz附近存在Si双声子吸收。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>光寻址硅基电子相位器件：计量路线与调控路线的结构—工艺—测试差异</h3><p>两篇样本共享约65 nm p-Si/Pt/Ti肖特基膜与405 nm光照，但目标不同。2612.18680走计量路线：300 kV、大视场离轴全息，以激光开/关差分消除静态相位，测Δφ与电荷；其关键是耗尽宽度约55 nm接近膜厚，结场外溢到真空，约96%模拟相位来自真空，信号被放大约20倍，单器件且光斑未标定。2612.18625走调控路线：200 kV离焦Fresnel条纹，条纹位移过焦反号确认电子偏转，并据此建模20 mrad球差校正器；理想结仅需约0.55 µW，但漏电增一千倍需约0.55 mW，且裸Si表面光电压可淹没局域响应。工程上（推断）：计量应先做样品处光斑/功率标定，并用差分或绝对全息分离真空场；作相位板应选全耗尽、低迁移率、低漏电层，并抑制电子束生载流子与温升。当前两路线均属单器件或模型验证，尚不足以闭环校正。</p><div class="sources"><a href="#paper-2612.18680">差分电子全息定量成图光致电荷再分布</a> · <a href="#paper-2612.18625">光寻址光伏薄膜的电子束相位整形</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>

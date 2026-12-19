@@ -1,0 +1,158 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-12-08</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-12-08</h1><p class="lede">本期 6 篇，按阅读价值排序。</p><div class="metrics"><div><strong>6</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>平面光学：多自由度与角度/空间色散协同设计</h3><p>基于当天样本中的三篇平面光学工作可见，单一局域相位面已不够：高NA自成像用非近轴环抽样与圆锥波叠加扩展轴向多平面，MWIR超透镜以子孔径角域分工换取大视场，非周期超光栅则把逐行极化率变成空间色散自由度。共同点是把有限孔径、角度和损耗转化为可设计参数；但样本仅覆盖特定波段与正/斜入射条件，不能外推为全行业趋势。</p><div class="sources"><a href="#paper-2612.13938">利用非近轴 Montgomery 效应合成亚微米光斑阵列</a> · <a href="#paper-2612.11439">中波红外超透镜阵列的大视场成像</a> · <a href="#paper-2612.13216">在非周期超光栅中工程化空间色散以实现极宽角吸收</a></div></article><article class="trend"><h3>激光系统：锁定与紧凑集成受环路非理想项制约</h3><p>基于当天样本中的三篇激光/偏振系统工作推断，频率或相位稳定正从自由运行转向电注入、自注入或腔锁定，并以拍频线宽和Allan偏差评估；紧凑化同时把EOM温漂、偏振漂移、环路相位与延迟、磁屏蔽开孔等系统项推到前台。样本表明锁定增益与这些非理想项存在取舍，但各研究波长、器件和测试时长不同，只能视为当天样本观察。</p><div class="sources"><a href="#paper-2612.13202">半导体频率梳电注入锁定研究：提升频率稳定性性能</a> · <a href="#paper-2612.13199">用于1.55 µm频率稳定度传递的全光纤环形腔</a> · <a href="#paper-2612.12751">紧凑型原子自旋陀螺仪的研制与性能评估</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2612.13938">利用非近轴 Montgomery 效应合成亚微米光斑阵列</a><span>将 Montgomery 自成像推广到高 NA，修正近轴抽样误差，并用超表面与多级衍射光学实现多平面亚微米光斑阵列。 </span></li><li><a href="#paper-2612.13202">半导体频率梳电注入锁定研究：提升频率稳定性性能</a><span>把单段锁模激光二极管与高速光电二极管视为等效射频振荡器，用Adler模型和电自注入锁定重复频率并压窄拍频线宽。 </span></li><li><a href="#paper-2612.11439">中波红外超透镜阵列的大视场成像</a><span>5×5单层硅-蓝宝石超透镜阵列在3.9 µm用子孔径角域分工与拼接实现100°视场成像。 </span></li><li><a href="#paper-2612.13199">用于1.55 µm频率稳定度传递的全光纤环形腔</a><span>全光纤环形腔锁定1.55 µm参考，借ECDL实现100 nm调谐与58 nm传递，稳定度约1e-12，瓶颈在偏振与EOM温漂。 </span></li><li><a href="#paper-2612.12751">紧凑型原子自旋陀螺仪的研制与性能评估</a><span>双DBR激光泵浦的紧凑原子自旋陀螺仪：物理头93 cc，Allan偏差0.023°/h@16000 s，标度因数0.9516±0.0026（±300°/s）。 </span></li><li><a href="#paper-2612.13216">在非周期超光栅中工程化空间色散以实现极宽角吸收</a><span>用逐行可调的极化率（加载电阻）在 0.1λ0 厚的非周期超光栅中刻意构造非局域响应，10 GHz 下 TE/TM 双偏振 10°–70° 实测吸收率近 90%。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2612.13938" data-search="Synthesis of sub-micron spot arrays via the non-paraxial Montgomery effect 利用非近轴 Montgomery 效应合成亚微米光斑阵列 CREOL / University of Utah CREOL University of Utah laser">
+<div class="paper-meta"><span class="pill">CREOL</span><span class="pill">University of Utah</span><span>阅读优先级 ★★★★★</span></div>
+<h3>利用非近轴 Montgomery 效应合成亚微米光斑阵列</h3><a class="original" href="https://arxiv.org/abs/2612.13938" target="_blank" rel="noopener noreferrer">Synthesis of sub-micron spot arrays via the non-paraxial Montgomery effect ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-12-08（UTC）</p><p class="reason">读完可掌握高 NA 自成像何时必须放弃近轴近似，以及用平坦相位光学元件实现长程多平面光斑的设计与测试方法。</p>
+<h4>研究问题</h4><p>现有 Montgomery 自成像实验多限于低数值孔径，并使用近轴平方根规律设计。当 NA 升至产生亚微米光斑所需水平时，场传播中会出现自成像周期收缩和等效球差的残余相位，限制可用轴向范围。核心问题是：能否建立非近轴精确设计，并在高 NA 下用平坦光学元件产生长程、多平面、亚微米轴向光斑阵列。</p><h4>核心方法</h4><p>作者由精确自成像条件 kz(n)=ko−ksn 导出非近轴环半径抽样，替代近轴平方根规律；每个 Montgomery 环用一束向轴偏折的圆锥波（1D 为双棱镜）实现，并把 N 束圆锥波复振幅之和只取相位，形成单层相位型平坦元件。器件在 TiO2 超表面和 2 英寸灰度多级衍射光学 MLD 两个平台制作；用 532 nm 连续相干光正入射，在实空间沿 z 扫描相机并在傅里叶面成像表征。</p>
+<h4>实验结果</h4><ul><li>近轴设计的有效传播距离满足 z_par≈7.7λ/NA^4；该距离仅由 NA 决定，与自成像间距 z_s 无关，超过后需采用精确非近轴抽样。</li><li>二维超表面实测重现光斑的横向 FWHM 为 0.88±0.05 μm，轴向 DOF 为 14.3±2.0 μm，且在各重现平面基本保持恒定。</li><li>另一超表面设计可观测至元件后约 3 mm（z_max≈4.1 mm），即超过 50 个轴向重现平面；末端受有限孔径限制。</li><li>2 英寸 MLD 将 2.3 μm 光斑的自成像扩展到超过 100 个平面，轴向跨度超过 100 mm。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>高 NA 多平面阵列设计应先用 z_par≈7.7λ/NA^4 判断：若目标轴向范围超过 z_par，必须采用精确非近轴环半径抽样；单纯缩小 z_s 只增加平面数，不延长有效距离。</li><li>平坦光学元件的可分辨轴向单元数受空间带宽积即孔径×NA 限制，中继缩束不能新增轴向单元；高 NA、长程阵列应优先增大孔径和缩小像素，而不是只靠后级成像缩放。</li><li>单层相位型圆锥波叠加会使各重现峰值强度沿 z 先增后减；若用于光镊或需要均匀曝光，应增加振幅/相位联合调制或双层相位面。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>有限孔径下最外层 Montgomery 环在 z_max 附近离开重叠区，导致末端重现展宽；单层相位面各重现的峰值强度沿传播也不均匀。</li><li>论文未报告绝对衍射效率/透过率、损伤阈值和装调公差；演示为 532 nm 连续光，迁移到高功率激光加工或其他波长需另行评估（分析者判断）。</li></ul></article><article class="paper" id="paper-2612.13202" data-search="Investigation of Electrical Injection Locking in Semiconductor Frequency Combs to Improve Frequency Stability Performance 半导体频率梳电注入锁定研究：提升频率稳定性性能 CNRS CNRS laser">
+<div class="paper-meta"><span class="pill">CNRS</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>半导体频率梳电注入锁定研究：提升频率稳定性性能</h3><a class="original" href="https://arxiv.org/abs/2612.13202" target="_blank" rel="noopener noreferrer">Investigation of Electrical Injection Locking in Semiconductor Frequency Combs to Improve Frequency Stability Performance ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-12-08（UTC）</p><p class="reason">可了解如何把MLLD等效为射频振荡器，并用环路相位和延迟设计电自注入，以压窄重复频率拍频、合并不稳定双梳。</p>
+<h4>研究问题</h4><p>单段被动锁模半导体激光二极管（MLLD）结构紧凑，可作为微波—光频链接的频率梳；但其重复频率受电流、温度和载流子噪声影响，自由运行时会出现线宽展宽甚至两个梳竞争。论文要解决的是：在不依赖外部RF源的情况下，用简单的电注入或自注入反馈稳定重复频率，并建立可预测频率、相位与噪声的模型。</p><h4>核心方法</h4><p>对象为4.5 mm长、1.55 µm单段Fabry–Perot InAs量子短线MLLD；输出多模拍频由高速光电二极管探测，经放大滤波后得到约10 GHz信号，与MLLD调制端口共同视为等效射频振荡器（ERFO）。用Adler方程及噪声传递分析外部RF注入，并把探测到的拍频经可调衰减和延迟反馈回激光器RF调制端，形成电自注入；实验比较270 ns与加4.2 km光纤盘得到的21 µs延迟下的频率牵引、稳定分支和线宽。</p>
+<h4>实验结果</h4><ul><li>自由运行MLLD的拍频线宽最小值在200 mA为6 kHz、305 mA为318 Hz，分别对应梳模间相关性最大与不同工作区。</li><li>外部电注入下，ERFO拍频谱拟合线宽由自由运行的318.25 Hz降至0.47 Hz；注入谱中可见#INJ边带。</li><li>自注入可把不稳定双梳拍频变为单一分量，其线宽从600 kHz降至20 kHz。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>把MLLD加高速光电二极管视为ERFO后，可用Adler/锁相噪声传递先评估低注入下的重复频率锁定范围和线宽；强注入时锁定范围不再与注入幅度成正比且上下限不对称，需改用广义注入模型。</li><li>自注入设计的关键是环路相位与延迟：同相（2π整数倍）反馈压窄线宽，反相（π奇数倍）会增大噪声；长光纤延迟有利于谱纯度，但4.2 km光纤盘体积大且对环境敏感，270 ns短延迟方案更适合嵌入式评估。</li><li>对自由运行已出现双梳竞争的非稳定偏置点，电自注入可先用于合并拍频并压窄线宽；但该方案只控制重复频率这一自由度，完整频率梳稳定仍需另行控制另一自由度。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>Adler方程只适用于弱注入线性区；论文显示强注入下锁定范围偏离线性且上下限不对称，强注入完整解析未给出。</li><li>自注入实验仅在低注入区稳定；达到数十µs延迟需光纤盘，体积和环境敏感性限制嵌入式实现，且反相反馈附近的线宽展宽被模型低估。</li></ul></article><article class="paper" id="paper-2612.11439" data-search="Large Field of View Imaging with a Mid-Wave Infrared Metalens Array 中波红外超透镜阵列的大视场成像 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>中波红外超透镜阵列的大视场成像</h3><a class="original" href="https://arxiv.org/abs/2612.11439" target="_blank" rel="noopener noreferrer">Large Field of View Imaging with a Mid-Wave Infrared Metalens Array ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-07（UTC）</p><p class="reason">读后可判断孔径阵列超表面在MWIR宽视场中的“像差换分辨率”代价、相位采样边界及单片快照所需挡光/分区条件。</p>
+<h4>研究问题</h4><p>中波红外宽视场成像受Ge/ZnSe等折射材料多片校正镜组限制，传统单孔径超透镜在斜入射下易出现彗差与场曲；已有MWIR广角超表面多为单孔径、小孔径或变焦演示，如何在数百微米厚单层器件中实现100°级视场并保持可测对比度，是本文要解决的问题。</p><h4>核心方法</h4><p>提出3.9 µm工作的5×5单层硅-蓝宝石超透镜孔径阵列：中心子透镜（2 mm孔径、f=1 cm、约24°子视场）用Zemax Binary 2径向多项式在0–12°以2°采样优化，其余子透镜将同一聚焦相位叠加解析光栅相位，按24°角度步进并镜像生成；超原子高1.5 µm、周期1.4 µm、宽150–1250 nm，由FDTD建库。实验用3.9 µm QCL，经中继透镜每次只对准一个子孔径并旋转入射角采集，中心行五片拼接100°。</p>
+<h4>实验结果</h4><ul><li>阵列设计覆盖±60°（总120° FoV），其中100° FoV在实验中得到演示。</li><li>中心子透镜仿真MTF接近衍射极限，理论上可分辨至约50 lp/mm。</li><li>仿真聚焦效率随所需光栅相位变陡而下降：轴上72%，角部(48°,48°)设计降至52%。</li><li>USAF 1951实验在(48°,0°)和(48°,24°)入射角下仍测得约0.3对比度调制（0.1 cycles/mrad）。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>孔径阵列是用角域分工换像差控制：单层结构无需单孔径广角方案那样留出约焦距级standoff，但单片快照时离轴光会落到相邻子孔径像区，必须把焦面分区或物理挡光与扇区重叠一起设计，否则只有“逐子孔径对准”条件下的成像结果。</li><li>MWIR类似设计应先校核 sin²ψ+sin²χ&lt;1 与光栅局部周期/元原子pitch比；本文角部已到1.05且周期逼近1.4 µm，导致非传播级占比由轴上0.3%升至角部30.6%、聚焦效率降至52%，说明当前24°/5×5方案已接近该超原子库与pitch的工程边界；更细pitch可放宽但提高刻蚀深宽比。</li><li>固定角度几何拼接可省去特征配准和逐帧畸变校正，适合角度标定稳定的子孔径阵列；但扇区无重叠会留接缝、逐帧归一化未标定，若用于定量辐射或无缝宽视场测量，应增加扇区重叠、均匀性和辐射标定。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>实验为逐子孔径、逐角度串行采集：阵列需重新定位使单孔径对准中继光学，光源臂以2°步进，仅中心行五片用于100°演示（中心/内侧各24°、外侧各14°）；因此未验证单片快照时的孔径间串扰、挡光与整机MTF。</li><li>角部(±48°,±48°)设计给出 sin²ψ+sin²χ≈1.05，已超传播条件，PSF退化且非传播衍射级增加；当前4 mm pitch下子图跨度4.25 mm，单片快照需物理挡光并会在每个扇区边界裁掉约0.7°；拼接图扇区无重叠、逐帧归一化未标定，接缝可见。</li></ul></article><article class="paper" id="paper-2612.13199" data-search="All-fiber ring-cavity for frequency stability transfer at 1.55 $μ$m 用于1.55 µm频率稳定度传递的全光纤环形腔 CNRS CNRS laser">
+<div class="paper-meta"><span class="pill">CNRS</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>用于1.55 µm频率稳定度传递的全光纤环形腔</h3><a class="original" href="https://arxiv.org/abs/2612.13199" target="_blank" rel="noopener noreferrer">All-fiber ring-cavity for frequency stability transfer at 1.55 $μ$m ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-12-08（UTC）</p><p class="reason">读完可判断全光纤传递腔在100 nm调谐和58 nm传递下的稳定度边界，并拿到EOM温致偏振/RAM与光纤偏振漂移的量级和工程改进方向。</p>
+<h4>研究问题</h4><p>问题是在1.55 µm波段把超稳光频参考的稳定度传递到可调谐激光器，同时保持紧凑、可嵌入；以往锁定到HCN分子吸收的DFB方案仅覆盖7 nm、相对稳定度约1e-10，受约500 MHz多普勒展宽限制。本文要验证全光纤传递腔能否在数十至百纳米范围保持10^-12级稳定度，并识别限制因素。</p><h4>核心方法</h4><p>方案用12.5 m标准单模光纤构成环形腔，PZT调腔长，并由两个偏振控制器只激励一个偏振模族；1542.13 nm超稳参考与可调100 nm的ECDL分别经相位调制、反向注入腔，再用锁相解调和PI反馈锁定腔模与ECDL。为验证传递，另设一台锁定到同一参考的商用共焦腔和第二台ECDL，两ECDL调谐重叠1524–1600 nm，以两ECDL拍频测量波长差带来的稳定性退化；ECDL由低噪声电流源驱动，线宽小于100 kHz。</p>
+<h4>实验结果</h4><ul><li>环形腔由SMF标准电信器件构成，腔长12.5 m，FSR为16 MHz。</li><li>腔模线宽800 kHz、精细度20，文中指出主要受10/90光纤耦合器限制。</li><li>腔锁定后，ECDL在1–4000 s积分时间内相对频率稳定度接近10^-12，10 s积分时间最小达6×10^-13。</li><li>在1600 nm测量时对应相对参考58 nm的传递；2–200 s积分时间内两ECDL拍频稳定度低于3×10^-12。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>长稳瓶颈可按链路拆成EOM温漂→偏振调制→后级PDL产生RAM/零点偏移，以及腔内偏振失配和缓慢旋转；紧凑稳频光机应把EOM温控、器件DPER/PDL和输入偏振监测列为与腔体声热隔离同级的指标。</li><li>双腔互拍可避免依赖第二个频率参考，但只给两腔退化之和；做传递验证时宜采用噪声行为不同的腔体并检查相关扰动是否抵消，同时均衡各波长光功率以改善短时重复性。</li><li>不能只按精细度评价传递腔：12.5 m光纤腔精细度20，但绝对模式线宽为800 kHz，同文称其频率转换比共焦腔高5倍、对探测噪声更不敏感；在紧凑约束下可用长腔换取窄绝对线宽，从而降低对锁定电子学噪声的要求。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>长稳受EOM温度引起的偏振/RAM和光纤偏振漂移限制，作者提出需对调制器温控并加强腔体声热隔离；白天重复性还出现约50–200 s周期的起伏。</li><li>短时不同波长的稳定度曲线分散较大，作者归因于锁相放大器噪声及ECDL输出功率随波长变化超过3 dB；双腔法也无法拆分两腔各自贡献。</li><li>本文为实验室桌面验证；作者仅指出电信器件方案可兼容嵌入式应用并可能发展为全可搬运原型，未展示整机或现场测试。</li></ul></article><article class="paper" id="paper-2612.12751" data-search="Development and performance evaluation of a compact atom spin gyroscope 紧凑型原子自旋陀螺仪的研制与性能评估 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>紧凑型原子自旋陀螺仪的研制与性能评估</h3><a class="original" href="https://arxiv.org/abs/2612.12751" target="_blank" rel="noopener noreferrer">Development and performance evaluation of a compact atom spin gyroscope ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-08（UTC）</p><p class="reason">可扫读其双DBR激光偏振读出光路、低磁光机装配和10 MHz→2 kHz→500 Hz数字解调链，判断是否可迁移到紧凑激光偏振传感系统。</p>
+<h4>研究问题</h4><p>原子自旋陀螺仪（ASG）利用87Rb-129Xe-131Xe气室中核自旋拉莫尔频率测量转动，但需将双激光器、偏振光学、气室、磁场线圈、加热器、探测器和磁屏蔽高度集成，并在低磁/低噪声条件下验证零偏稳定性与标度因数。本文面向紧凑化ASG的物理头与电子学实现，评估其闭环转动输出性能。</p><h4>核心方法</h4><p>采用两支芯片DBR激光二极管（794.978DBRH-L-CS，Photodigm）分别作泵浦和探测；泵浦为795 nm圆偏振光，探测为远失谐线偏振光，穿过7.5 mm立方87Rb-129Xe-131Xe气室后用平衡偏振计测Faraday旋转。光学件以UV胶固定在PEEK基板，气室配合双层μ金属磁屏蔽，FPCB线圈产生偏置与横向场；探测信号经TIA和400 kHz低通滤波、10 MHz ADC采样，FPGA/DSP抽取至2 kHz，PLL以500 Hz输出转动，100 Hz PID稳定偏置场。重点在紧凑物理头集成与闭环性能评估。</p>
+<h4>实验结果</h4><ul><li>整机物理头组装后体积为93 cc。</li><li>双层μ金属磁屏蔽的仿真磁场衰减约100 dB（原文标为simulated）。</li><li>闭环ASG输出的Allan偏差在积分时间16000 s达到最小0.023°/h。</li><li>在−300至+300 deg/s施加转速下，实测标度因数为0.9516±0.0026。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>PEEK基板加UV胶固定对准棱镜和偏振件，适合低磁、空间受限的光机集成；但胶层固化收缩与PEEK热膨胀可能引入波片/偏振轴角度漂移，迁移到高稳定偏振系统前应补测温度循环和长期角度漂移。</li><li>TIA/低噪声缓冲与400 kHz Butterworth滤波后接10 MHz ADC，再抽取到2 kHz供500 Hz PLL，这种模拟带宽—抽取率—输出率分层可用于弱Faraday旋转信号的数字锁相读出；需保证目标信号落在抽取后带宽内并抑制残余87Rb拉莫尔分量。</li><li>约100 dB屏蔽效能是带孔径和馈通结构的仿真结果，光学束流孔和电气孔会破坏理想屏蔽；紧凑光学头复用该方案时，应把开孔漏磁、FPCB线圈补偿和实测屏蔽效能作为联合公差项。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文指出Allan曲线近似1/τ，白相位噪声主导，尚难清晰区分角度随机游走与零偏不稳定性，需要更长积分时间测量。</li><li>分析者判断：93 cc仅为物理头体积，控制/信号处理板另置于17.8×11.0×4.5 cm³黑盒，原型线圈引线还从磁屏蔽顶部开孔引出以便调节；磁屏蔽约100 dB为仿真值，实际屏蔽效能及UV胶/温控的长期稳定性未报道。</li></ul></article><article class="paper" id="paper-2612.13216" data-search="Engineering spatial dispersion in aperiodic metagratings for extremely wide-angle absorption 在非周期超光栅中工程化空间色散以实现极宽角吸收 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>在非周期超光栅中工程化空间色散以实现极宽角吸收</h3><a class="original" href="https://arxiv.org/abs/2612.13216" target="_blank" rel="noopener noreferrer">Engineering spatial dispersion in aperiodic metagratings for extremely wide-angle absorption ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-08（UTC）</p><p class="reason">可快速获取“以非周期性工程化空间色散而非抑制它”的设计范式，以及非周期超表面吸收测试必须积分非镜面散射这一易被忽略的计量细节。</p>
+<h4>研究问题</h4><p>薄层超表面吸收体的吸收率与全向性存在固有折中：入射角变化时入射波阻抗与吸收体输入阻抗同时改变，而 TE 与 TM 波阻抗随角度的变化趋势相反，因此仅靠局域响应的亚波长吸收体很难在两种偏振下同时保持高吸收与宽角覆盖。</p><h4>核心方法</h4><p>将 N 行电小散射粒子置于 PEC 地平面上方，每行沿 x 周期、沿 y 的非周期性仅体现在极化率分布上；用等效线源耦合电偶极模型建立 [(α^τ)^−1 − G^τ]p^τ = E_ext^τ，以 K^τ 为非局域响应矩阵，用遗传算法在镜像对称与无源约束下优化 TE/TM 极化率分布，目标为 0°–80° 多角度双偏振平均吸收最大。实用化时每行采用同一几何的 Jerusalem 十字加载四个集总电阻，非周期性仅由 Rx、Ry 空间分布引入；先在 CST 周期单胞仿真中由反射系数反演极化率，建立 (Rx,Ry)→(αTE,αTM) 数据库，G^τ 与 E_ext^τ 因接地介质基板无解析式而用 COMSOL 数值求得，再用 CST 全波验证并加工 50×50 样件，用 VNA 双喇叭在微波拱架上测量全部可达观测角的散射功率并与同尺寸金属板比较。</p>
+<h4>实验结果</h4><ul><li>理想化空气间隔设计（N=50 行，Λy=0.15λ0，h=0.355λ0，10 GHz）在 −80° 至 80° 宽角范围内双偏振的口径归一化吸收率可超过 1（superabsorption）；而同等厚度、法向匹配的广义 Salisbury 屏（Zs≈(235.21+j182.45) Ω/□）吸收率随角度明显下降，70° 时 TE 约 44%、TM 约 39%。</li><li>可实现设计（接地介质基板 εr=2.55、tanδ=0.0013、厚 3 mm≈0.1λ0；Λx=6 mm、Λy=4.5 mm）在 10 GHz 半解析与 CST 全波仿真中，TE/TM 双偏振在 0°–70° 整段吸收率均高于 0.9，仅略低于极化率连续可调的理想设计。</li><li>样件为 50×50 个加载电阻 Jerusalem 十字粒子、尺寸 300 mm×236.25 mm，主要使用 0201 表贴电阻（标称容差 0.1%）；实测在 10 GHz、10°≤|θi|≤70°（10° 步进）内双偏振吸收率均接近 90%，与仿真整体角度趋势一致。</li><li>测试中接收喇叭在 −78° 至 −6°（对应正入射角）与 6° 至 78°（对应负入射角）以 2° 步扫描，吸收率由 1 减去样品与同尺寸金属参考板的全角度积分散射功率之比给出；仿真吸收率按标称口径归一化，实测则相对同尺寸金属板估计。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>把空间色散当作设计自由度而非需要压制的误差：通过逐行/逐单元改变极化率，让不同入射角、不同偏振激发不同感应电流分布，从而同时匹配 TE/TM 相反的阻抗角依赖。该思路可迁移到宽角超表面吸收体、大角度入射的波前/反射控制器件；迁移到光波需把集总电阻换成光学损耗谐振单元，且要求制造能逐行调节极化率（相当于多层或灰度工艺）。</li><li>非周期超表面失去 Floquet-Bloch 约束后会把能量散射到非镜面方向，因此“镜面反射下降”不能等同于高吸收；表征必须像本文那样对可达观测角范围内的散射功率求和并与参考板比较。做杂散光/非周期超表面或衍射器件测试时，应按此设计角度扫描与参考件流程；同时也意味着角度扫描覆盖不全时吸收率会被高估。</li><li>工程化落地流程可复用：先用连续复极化率优化确定性能上限，再用真实单元的单胞仿真建立“可调参数→极化率”数据库、在该离散集合内重优化，并对比二者差距以评估实现自由度代价；本文差距体现为工作带宽与角度范围的轻微收窄（理想 80° 对可实现 70° 以上仍 &gt;0.9）。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>结构仅沿一个方向（y）非周期，论文明确指出扩展到二维非周期阵列才能覆盖不同入射方位角；实测也仅针对入射面内的 θi，未测方位角扫描。</li><li>工作点为 10 GHz 单频设计，微波拱架机械限制使观测角仅覆盖 6°–78°（或 −78° 至 −6°），近法向与近掠射角的散射可能未被计入实测吸收率；论文提到小/中等角度呈现较宽带吸收但结果未给出。</li><li>实测与仿真偏差被归因于样件在面内两个方向均有限（CST 模型沿 x 无限周期）、边缘散射与耦合、电阻微波寄生及焊接一致性；数值模型中基板按无损、金属按 PEC 处理（实际 tanδ=0.0013），吸收只计及加载电阻损耗。</li><li>论文注明推导、极化率反演与优化细节及补充数值结果未包含在该预印本版本中，因此无法从本文核对反演精度与优化收敛性。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>平面/非周期光学器件的自由度换取代价：从轴向多焦、宽视场到宽角吸收</h3><p>围绕“有限结构自由度换功能”，三类平面/非周期方案取舍不同。2612.13938在532 nm正入射以非近轴Montgomery环和圆锥波叠加做单层相位面，TiO2超表面（700 nm高、300 nm晶格）与2英寸MLD（1 µm像素）实现亚微米多平面阵列；但有限孔径致末端展宽，单层相位使各平面强度不均，适合轴向多焦点而非均匀曝光。2612.11439针对中波红外斜入射大视场，用5×5硅-蓝宝石超透镜阵列做子扇区分工；1.5 µm厚、1.4 µm周期令角部接近/越过传播条件，聚焦效率由72%降至52%，且100°视场为单孔径串行采集，快照需挡光、扇区重叠与辐射标定。2612.13216在微波以逐行电阻构造非局部空间色散，3 mm基板上50×50 Jerusalem十字使双偏振10°–70°吸收近90%，但须做全角度散射积分并与金属参考比较，仅一维非周期。工程选型（推断）：正入射相干多焦宜优先高NA相位面并控制孔径/像素；宽视场成像须把挡光、重叠与拼接标定计入预算；宽角吸收/散射测试应覆盖非镜面方向，不能只测镜面反射。</p><div class="sources"><a href="#paper-2612.13938">利用非近轴 Montgomery 效应合成亚微米光斑阵列</a> · <a href="#paper-2612.11439">中波红外超透镜阵列的大视场成像</a> · <a href="#paper-2612.13216">在非周期超光栅中工程化空间色散以实现极宽角吸收</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>

@@ -1,0 +1,134 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-11-29</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-11-29</h1><p class="lede">本期 3 篇，按阅读价值排序。</p><div class="metrics"><div><strong>3</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>样本观察：群延迟与群速度色散成为主动设计自由度</h3><p>基于当天三篇样本的观察，不能外推全行业：三篇都把群延迟或群速度色散由像差校正量转为系统功能资源。2611.40833用柱面菲涅耳透镜的近似二次群延迟把太赫兹波形编码到空间；2611.40198以TiO2元原子群延迟库扩大消色差超透镜口径；2611.40398要求光子群速度匹配电子，并用负群速度色散压缩能散。实现分别依赖折射面形、亚波长结构库与理论模式设计。</p><div class="sources"><a href="#paper-2611.40833">基于菲涅耳透镜时间-空间编码的单发超宽带太赫兹光谱</a> · <a href="#paper-2611.40198">大语言模型智能体用于可见光消色差超透镜的色散工程</a> · <a href="#paper-2611.40398">无主动反馈的自由电子纳米光子冷却</a></div></article><article class="trend"><h3>样本观察：标定、公差与损耗决定方案可用边界</h3><p>本批样本在提出设计后均强调验证边界。太赫兹编码需逐像素标定和互相关掩模，光路对准变化后必须重标定；超透镜库依赖多级RCWA/FDTD认证，薄鳍端延迟偏差和边缘偏移已超±0.04 fs窗口，且尚无流片实测；电子冷却受传播损耗、作用长度阈值和有限发射概率制约，并需与现有单色器比较。可见共同瓶颈是标定、公差与损耗，而非概念生成；这是三篇归纳，不代表全领域。</p><div class="sources"><a href="#paper-2611.40833">基于菲涅耳透镜时间-空间编码的单发超宽带太赫兹光谱</a> · <a href="#paper-2611.40198">大语言模型智能体用于可见光消色差超透镜的色散工程</a> · <a href="#paper-2611.40398">无主动反馈的自由电子纳米光子冷却</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2611.40833">基于菲涅耳透镜时间-空间编码的单发超宽带太赫兹光谱</a><span>用低成本的柱面菲涅耳透镜产生近似二次时间-空间编码，实现单发超宽带太赫兹波形与光谱测量。 </span></li><li><a href="#paper-2611.40198">大语言模型智能体用于可见光消色差超透镜的色散工程</a><span>用物理反馈驱动的LLM agent扩展TiO2元原子库群延迟跨度，NA0.2名义口径由16.7增至20.5 µm，并给出全波效率、MTF与公差代价。 </span></li><li><a href="#paper-2611.40398">无主动反馈的自由电子纳米光子冷却</a><span>提出无主动反馈的纳米光子自由电子冷却：用色散工程导模让电子自发辐射带走能散，理论上单程压缩能散并可超越单色仪。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2611.40833" data-search="Fresnel lens time-to-space encoding for single-shot ultrabroadband terahertz spectroscopy 基于菲涅耳透镜时间-空间编码的单发超宽带太赫兹光谱 MIT MIT optical_design">
+<div class="paper-meta"><span class="pill">MIT</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>基于菲涅耳透镜时间-空间编码的单发超宽带太赫兹光谱</h3><a class="original" href="https://arxiv.org/abs/2611.40833" target="_blank" rel="noopener noreferrer">Fresnel lens time-to-space encoding for single-shot ultrabroadband terahertz spectroscopy ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-11-30（UTC）</p><p class="reason">读完可了解如何用单个菲涅耳透镜在时域分辨率和观察窗之间做可调折中，并掌握单发太赫兹波形的标定、掩模和与扫描结果的一致性。</p>
+<h4>研究问题</h4><p>单发太赫兹波形检测需要在一次事件中并行记录完整时域波形，但现有线性时间-空间编码在固定空间点数下难以同时兼顾局部时间采样步长与总观察窗口；谱编码、阶梯镜、曲面波前和非共线方案又受探针带宽、观察窗、带宽或能量条件限制。</p><h4>核心方法</h4><p>采用折射式柱面亚克力菲涅耳透镜（标称焦距约50 mm，槽密度200 grooves/in.，g=127 µm）同时聚焦探针并引入近似二次群延迟 t(x)≈x²/(2fc)，将透镜相对探针横向平移并只用光轴单侧照明以获得单调映射；槽距使局部步长随x近似线性增加。探针与自由传播太赫兹在ITO合束后的共同焦点产生TFISH，经45 µm石英板产生光学本振；双线相机与1 kHz激光同步，逐发采集。通过扫描标定建立非均匀时间轴。</p>
+<h4>实验结果</h4><ul><li>标定后的非均匀映射覆盖2.42 ps观察窗，局部槽定义时间步长为12–72 fs。</li><li>重建的单发波形与延迟扫描波形在共同时间区间相关系数为r=0.97。</li><li>在0.8–8.9 THz反演区间内，硅的折射率n保持约3.42、消光系数κ接近0，与文献参考值一致。</li><li>在连续单发监测中，无撞击时主峰太赫兹场强的标准差为均值的4.3%，水滴撞击时场强降至近零。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>柱面菲涅耳透镜同时完成聚焦与时间编码，横向平移可选取不同孔径区间，从而调节局部时间步长与观察窗；在需要单发太赫兹或超快测量的系统中，可优先采用低成本折射元件构造可调非均匀时间轴。</li><li>标定采用逐像素互相关并与几何时标拟合（R²=0.994），再用互相关&gt;0.90、残差&lt;16 fs的固定掩模剔除畸变像素；这一流程可迁移到其他非均匀时间-空间编码器，但必须考虑对准变化后的重标定。</li><li>重构光谱含&gt;10 THz内容，而探针经菲涅耳槽的估计色散展宽为18–113 µm；这说明该编码器在100 fs探针条件下可用，但若换用更短探针扩展带宽，需要重新评估空间混合与局部步长。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>校准仅在光路对准不变时有效；固定掩模仅保留229/1151像素，槽衍射和成像不完善造成的空间混合会限制可用通道，论文未给出其他对准或更短探针条件下的稳健性。</li><li>非均匀映射后段步长增至约72 fs，对长寿命高频相干振荡可能欠采样；水滴实验未隔离场抑制的物理来源，单发参数反演的不确定度在低频边界最大。</li></ul></article><article class="paper" id="paper-2611.40198" data-search="Large language model agents for dispersion engineering of visible1 achromatic metalenses 大语言模型智能体用于可见光消色差超透镜的色散工程 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>大语言模型智能体用于可见光消色差超透镜的色散工程</h3><a class="original" href="https://arxiv.org/abs/2611.40198" target="_blank" rel="noopener noreferrer">Large language model agents for dispersion engineering of visible1 achromatic metalenses ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-30（UTC）</p><p class="reason">读完可掌握超透镜库群延迟跨度与口径的定量关系、三级RCWA认证门限、同提案数下LLM与黑箱优化的对比，以及全波Strehl/MTF和薄鳍端公差风险。</p>
+<h4>研究问题</h4><p>可见光消色差超透镜的口径受元原子库群延迟跨度限制：短延迟端需很少TiO2又要保持足够双折射以转换圆偏振，现有参数族两端单元偏暗或色散不平滑；逆向设计多优化单器件，且缺少同提案数/同求解时间与简单基线的重复比较。本文检验物理反馈驱动的LLM agent能否系统扩展可认证库，并量化扩大口径的成像收益与代价。</p><h4>核心方法</h4><p>以600 nm高、400 nm周期TiO2柱为元原子，PB旋转设570 nm相位，截面决定群延迟。候选经三级RCWA认证：3波长转换≥0.10且谐波收敛；45°旋转延迟变化≤0.25 fs、几何相位误差≤0.35 rad；21波长转换≥0.10、相位步长≤π/2、拟合残差≤0.10 rad；库跨度要求相邻延迟差≤0.25 fs。LLM agent每轮20提案，依据先前模拟响应提议新几何；两个设计空间、5 seeds、8轮，与随机变异、代理预测、贝叶斯优化、CMA-ES比较，并设加/不加文字物理指导两条LLM lane。尺寸梯透镜用3D FDTD评估，并用六项Binary 2相位拟合到Zemax分析视场像差。</p>
+<h4>实验结果</h4><ul><li>在预指定基准的两个设计空间中，带物理指导的LLM lane在全部5个seed中扩大认证跨度超过最佳非LLM方法；平均领先0.069 fs和0.100 fs，对应NA=0.2名义口径0.41和0.59 µm，并在等求解时间下于10个seed中9个领先。</li><li>探索性搜索得到的库跨度3.463 fs，接近600 nm TiO2柱的波导估计3.6 fs，使NA=0.2名义消色差口径达到20.55 µm。</li><li>尺寸梯口径从16.7增至20.5 µm时，直径增加22.7%、口径面积增加50.6%，而带均聚焦效率从56.5%降至54.1%。</li><li>全波FDTD在470–670 nm波段给出四只透镜54.1–56.5%的入射功率带均聚焦效率，焦斑质心移动低于焦深的五分之一。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>短延迟薄鳍端的RCWA–FDTD延迟偏差在10 nm网格下为0.074–0.082 fs，15 nm网格为0.083–0.091 fs，已超过±0.04 fs的单元放置窗口；再叠加边缘偏移0.07–0.08 fs/nm，建议对薄结构端用FDTD复校合并并放宽容差预算。</li><li>若目标是稳定可制造库，先做常规鳍对参数扫描和代理预测更可控：248个鳍对结构可达2.989 fs，与LLM的3.042 fs接近且成本类似；LLM的已证优势更像固定提案数下重复到达设计边界，而非替代参数扫描。</li><li>系统集成必须把未转换圆偏振光计入MTF：不加理想圆偏振分析器时，18–23%的未转换光把多色MTF50从275–282 cycles mm^-1降到41–47 cycles mm^-1；成像或显示光路应加分析器或提高单元转换效率。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>纯计算研究，尚未制备和实测；全波只算法向入射单一圆偏振，离轴性能由拟合相位面估计且忽略元原子角度响应，公差仅对代表性单元做±2.5/±5 nm边缘偏移、无工艺模型（E17/E18）。</li><li>基准限一个发明模型、一个TiO2平台、160提案和每种非LLM一种设置；写下的物理指导对跨度无检测差异；FDTD与RCWA端单元延迟偏移可达0.074–0.091 fs（E19/E16/E9）。</li></ul></article><article class="paper" id="paper-2611.40398" data-search="Nanophotonic Cooling of Free Electrons Without Active Feedback 无主动反馈的自由电子纳米光子冷却 MIT / Stanford University MIT Stanford University laser">
+<div class="paper-meta"><span class="pill">MIT</span><span class="pill">Stanford University</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>无主动反馈的自由电子纳米光子冷却</h3><a class="original" href="https://arxiv.org/abs/2611.40398" target="_blank" rel="noopener noreferrer">Nanophotonic Cooling of Free Electrons Without Active Feedback ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-11-30（UTC）</p><p class="reason">读完可判断被动色散工程冷却的物理条件、传播损耗下限以及与单色器的流量/信噪比取舍，避免把它误当成已验证的电子光学件。</p>
+<h4>研究问题</h4><p>自由电子束的固有能散约0.2–1 eV，限制电子能量损失谱分辨率并造成显微成像色差；传统静电/磁单色器虽可压到sub-0.01 eV，但通常只透过1–10%束流且对电磁或机械扰动敏感。论文要问：能否不靠狭缝过滤和主动反馈，直接通过光子结构让电子“冷却”压缩能散？</p><h4>核心方法</h4><p>让自由电子沿色散工程光子结构旁通过，向真空导模自发辐射单光子；除相位匹配外，要求光子群速度匹配电子速度vp,g=ve，并用负群速度色散抵消电子反冲，使不同初始能量的发射电子都落到E0−ℏωp。用一阶微扰密度矩阵与宏观QED处理有限作用长度和传播损耗；无主动反馈，冷却后子群需后选择。相对已有单色器，以发射/后选择替代狭缝过滤，不直接截掉绝大多数电子。</p>
+<h4>实验结果</h4><ul><li>数值算例（ΔEi=0.584 eV、E0=2.57 keV、ve=0.1c、λp=500 nm、Lint=0.01 m=2×10^4 λp）中，完全群速度/色散匹配给出最终ΔEf=0.023 eV，ΔEf/ΔEi=0.04；仅相位匹配不压缩，vp,g=1.0005ve时能散约减半。</li><li>冷却存在阈值作用长度Lint&gt;L0；在ve=vp,g=0.1c、λp=500 nm下，对ΔEi=(0.584,0.292,0.146) eV，L0分别为(786,1573,3145)λp，超过阈值后无损模型给出ΔEf∝1/Lint。</li><li>传播损耗使能散饱和：在Fig.3a参数（ΔEi=0.146 eV、ve=vp,g=0.1c、λp=500 nm）下，5、15、50 dB/cm传播损耗对应约4.75、14.2、47.5 meV的最终能散下限。</li><li>与单色器的散粒噪声极限比较，冷却占优条件为ΔEf/ΔEi&lt;1.06 Pem；例如Pem≈10^-2、ΔEi≈1 eV时，最终宽度约低于10 meV才有优势。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>对光子结构设计者，目标不是单一相位匹配，而是宽带内同时满足vp,g=ve、负群速度色散∂²q/∂ω²=ℏ²∂²k/∂E²和低损耗；高能电子所需负GVD显著更小（0.1c约4.2 ps²/km，80 keV约0.022 ps²/km，1 GeV约6×10^-13 ps²/km），低能/SEM则需宽带慢光，难点在材料色散与长距离模式重叠。</li><li>近端验证可先测峰位斜率而非线宽：步进加速电压时零损峰按单位斜率移动，冷却峰按δEf/δEi移动，峰位比线宽更容易精确测量，适合冷却尚弱时；但需保证发射光子留在设计带宽内，多帧谱也不应按零损峰强行对齐。</li><li>损耗是工程瓶颈而非纯理论极限；SiN/SiO2已有低损耗波导和电子-光耦合演示，可作为色散工程测试平台，短波长/UV还能降低有限长度与损耗下限（如350 nm、3 dB/cm下1/5 keV约0.48/5.4 meV），但这些均非现有器件预测。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文为解析与数值理论研究，无实验样机；采用弱耦合单光子发射近似，冷却效率有限且由单光子发射概率决定，强耦合与多光子过程未展开分析。</li><li>实用参数下TEM能区最优性能不超过现有单色器；宽带慢光、长作用长度、低损耗及MeV/γ射线结构缺失构成工程约束，SiN/SiO2尚未同时证明所需色散与带宽。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>群延迟与群速度色散工程的三条路线及适用条件</h3><p>三篇样本都把色散由像差校正转为功能资源，但路线不同。2611.40833采用低成本折射路线：50 mm柱面菲涅耳透镜、200 grooves/in.，形成2.42 ps非均匀时间轴，局部步长12–72 fs；可单发并行并靠横向平移调节，代价是后段欠采样、空间混合和对准后重标定，适合约百飞秒探针的单发太赫兹事件监测。2611.40198采用亚波长结构库计算设计：600 nm TiO2柱经多级RCWA认证，群延迟跨度3.46 fs对应NA=0.2口径20.55 µm、全波效率54–56%，但薄鳍端计算偏差0.074–0.091 fs、边缘偏移约0.07–0.08 fs/nm，已超±0.04 fs窗口且未流片，适合先建可制造库并预留公差。2611.40398为理论路线，需满足光子群速度等于电子速度与负群速度色散，损耗5–50 dB/cm时能散下限4.75–47.5 meV，且须超过阈值长度。推断：快速单发测量优先折射可调编码并逐像素标定；可见光消色差成像先做元原子扫描并加偏振分析；电子冷却应先以低损耗和作用长度筛选。</p><div class="sources"><a href="#paper-2611.40833">基于菲涅耳透镜时间-空间编码的单发超宽带太赫兹光谱</a> · <a href="#paper-2611.40198">大语言模型智能体用于可见光消色差超透镜的色散工程</a> · <a href="#paper-2611.40398">无主动反馈的自由电子纳米光子冷却</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>

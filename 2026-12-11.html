@@ -1,0 +1,150 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-12-11</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-12-11</h1><p class="lede">本期 5 篇，按阅读价值排序。</p><div class="metrics"><div><strong>5</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>逆向设计从规则曲线走向自由边界与神经参数化</h3><p>基于当天样本的观察：GRIN光束整形器用神经网络修正三维射线与光程，从而免去优化中的光线追迹；可见光SiN弯波导则以伴随拓扑优化释放二维芯层边界。两者都把设计变量从圆弯、双自由曲面等规则族扩展到高维自由参数，但前者侧重几何光学映射，后者依赖伴随模型与实测截断法校验。此判断仅限本批样本。</p><div class="sources"><a href="#paper-2612.19413">基于神经法向射线汇合的三维梯度折射率光束整形器逆向设计</a> · <a href="#paper-2612.17919">氘化氮化硅/氧化物平台上用于高密度可见光光子学的超紧凑弯波导</a></div></article><article class="trend"><h3>短波与可见光集成把约束重心推向材料色散和几何容差</h3><p>当天样本中，远紫外MgF₂超构透镜受强色散与孔间间隙限制，需用双层椭圆孔群延迟并按R²筛选线性单元；可见光氘化SiN平台受低温柔性低折射率影响，路由密度更多由弯曲几何决定。两者显示在短波长，材料、色散、工艺窗口与几何设计需联合评估；仅属本批样本推断。</p><div class="sources"><a href="#paper-2612.19304">面向远紫外应用的MgF₂超构光学器件</a> · <a href="#paper-2612.17919">氘化氮化硅/氧化物平台上用于高密度可见光光子学的超紧凑弯波导</a></div></article><article class="trend"><h3>SLM系统的可编程能力受校准和对准容差制约</h3><p>当天样本中，简并腔用双相位SLM把偏振图案映射为局部损耗，实现并行空间门控；双相机高光谱则用振幅SLM编码孔径和棱镜色散恢复动态光谱。两者都先以实测光功率或激光标定建立命令—响应映射，且显示像素错位、视场相关模糊和装调误差会限制扩展；该观察只基于本批样本。</p><div class="sources"><a href="#paper-2612.18330">增益竞争实现偏振可编程简并激光器中的并行全光门阵列</a> · <a href="#paper-2612.19470">用于动态压缩高光谱成像的神经光谱-空间-时间模型</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2612.19413">基于神经法向射线汇合的三维梯度折射率光束整形器逆向设计</a><span>用最优输运映射与神经网络校正三维GRIN射线和光程，无需追迹即可设计平板/自由曲面光束整形器；10 mm平板4–19 s。 </span></li><li><a href="#paper-2612.19304">面向远紫外应用的MgF₂超构光学器件</a><span>数值设计120–150 nm MgF₂超构透镜，以椭圆孔和双层悬膜群延迟工程实现f/15宽带消色差。 </span></li><li><a href="#paper-2612.17919">氘化氮化硅/氧化物平台上用于高密度可见光光子学的超紧凑弯波导</a><span>低温柔性SiNx:D–SiOy:D可见光平台以R=1.5 µm拓扑优化90°弯实现0.0034 dB/90°实测损耗，并有约45倍面积缩减。 </span></li><li><a href="#paper-2612.18330">增益竞争实现偏振可编程简并激光器中的并行全光门阵列</a><span>在1064 nm自成像简并Nd:YAG腔内，用双SLM对正交偏振信号/控制图案编程，通过增益竞争实现并行S∧¬G门与多级强度调控。 </span></li><li><a href="#paper-2612.19470">用于动态压缩高光谱成像的神经光谱-空间-时间模型</a><span>双相机稀疏光谱采样加RGB引导，用自监督坐标网络恢复动态高光谱场景，无需配对训练数据。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2612.19413" data-search="Inverse design of three-dimensional gradient-index beam shapers with neural ray congruences 基于神经法向射线汇合的三维梯度折射率光束整形器逆向设计 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>基于神经法向射线汇合的三维梯度折射率光束整形器逆向设计</h3><a class="original" href="https://arxiv.org/abs/2612.19413" target="_blank" rel="noopener noreferrer">Inverse design of three-dimensional gradient-index beam shapers with neural ray congruences ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-11（UTC）</p><p class="reason">读完能判断三维GRIN逆向设计在单/双屏、扩展源和自由曲面减薄中的精度—速度—可制造性取舍，并提取可复用的无追迹参数化。</p>
+<h4>研究问题</h4><p>现有GRIN光束整形设计多限于二维、近轴或仅横向变折射率；正向优化需反复追迹，辐照度估计带噪声。三维情形还要求射线族满足法向汇合条件，而预设曲线一般不满足。作者希望直接从给定辐照度的光学映射构造三维折射率场，并兼顾双屏、有限角展扩展源及自由曲面减薄。</p><h4>核心方法</h4><p>先由二次代价最优输运解Monge–Ampère方程得到入射到靶点的映射，在两面间画射线曲线；用五次Hermite插值满足两面Snell条件和光程边界，并加闭式V_lead作为近似法向起点。两个小网络输出曲线与光程修正，乘以两面为零的窗函数以保持面条件；再用8个Legendre系数调节深度弯曲位置。损失最小化曲线切向与∇V的斜率差、非交叉行列式和折射率对比，优化全程不追迹射线，事后独立RK追迹评估。双屏另解兼容出射波前V_t；扩展源以零étendue设计为初值，用可微追迹细化B样条折射率并加出射斜率惩罚；自由曲面同时优化两面六次多项式。单GPU上10 mm平板设计约4–19 s。</p>
+<h4>实验结果</h4><ul><li>单屏10 mm平板的两个算例重复5次随机初始化，追迹像误差分别为0.032–0.036%和0.090–0.108%，全部低于0.11%。</li><li>双屏10 mm平板例中，5次初始化的追迹像误差为近屏0.173–0.217%、远屏0.327–0.406%，两屏均低于0.41%。</li><li>有限角展扩展源以零étendue结果为初值，经可微追迹细化并在出射斜率惩罚权重取1时，像误差降至2.73%，输出RMS斜率38.0 mrad。</li><li>在相同假定折射率范围下，最优自由曲面GRIN设计比作者找到的最佳均匀双自由曲面设计短8.1%；若两面倾角限制为20°，则短32.1%。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>该参数化把面和Snell条件做成硬约束：网络修正乘以在两面及其一阶导数为零的窗函数，因此无论网络参数如何，面值和面斜率仍保持。设计其他GRIN/自由曲面初始化器时可用同类窗函数解耦面约束与内部法向残差。</li><li>自由曲面GRIN的减薄收益在面倾角受限时明显放大（20°限制下32.1%，无限制8.1%）。若模具或加工限制面斜率，用体积折射率分担偏折更有效；面附近采用较高折射率可用更小面倾角产生所需横向动量。</li><li>对有限étendue照明，可先用零étendue逆向设计给初值，再用可微追迹和出射斜率惩罚在像质与准直度间调参；但该例只验证小角展源，直接放大到更大étendue前需重新评估初值质量和惩罚窗口。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>直接构建赋予每个内部点单条射线，只适用于零étendue；法向条件仅近似满足，非交叉性只做抽样检查，扩展源也仅验证了RMS输入角展24.5 mrad的小角展情形。</li><li>算例只做几何光学，像素尺度下衍射不可忽略；作者未考虑制造、色散、反射损失及源/制造公差，且[1.401,1.557]只是比较用假定折射率范围，并非可制造性结论。</li></ul></article><article class="paper" id="paper-2612.19304" data-search="$\text{MgF}_2$ metaoptics for FUV applications 面向远紫外应用的MgF₂超构光学器件 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>面向远紫外应用的MgF₂超构光学器件</h3><a class="original" href="https://arxiv.org/abs/2612.19304" target="_blank" rel="noopener noreferrer">$\text{MgF}_2$ metaoptics for FUV applications ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-11（UTC）</p><p class="reason">读完可掌握FUV消色差超构透镜的f/#判据、单/双层群延迟取舍与悬膜工艺风险，判断是否值得投入仿真或流片。</p>
+<h4>研究问题</h4><p>远紫外120–150 nm缺乏透明材料，MgF₂单透镜色散强，经典消色差双胶合不可行；现有FUV超构透镜多为单色或非线性方案，宽带消色差所需群延迟工程及设计边界尚缺系统评估。</p><h4>核心方法</h4><p>对MgF₂纳米孔单元胞做频域FEM与RCWA仿真：圆孔色散型透镜在121.6 nm设计，椭圆孔单层/双层平台引入群延迟；双层由两层134 nm MgF₂、54 nm空气隙构成，覆盖120–150 nm。用MATLAB角谱法完成透镜设计，并以R²≥0.97筛选相位-频率线性单元、剔除非线性共振组合，将可用群延迟限制在约2 fs。</p>
+<h4>实验结果</h4><ul><li>色散型ML1（D=70 µm，f/15）在121.6 nm设计下的30 nm带内色焦移约259.05 µm（≈2.4 DOF），对应未补偿消色差带宽仅约12.67 nm。</li><li>大孔径ML2的强色散可反向用作窄带自滤波元件，论文给出约1.6 nm的FWHM带通。</li><li>在135 nm中心波长，宽带消色差f/15、f/30、f/60设计的Airy盘内聚焦效率分别为47.7%、51.9%和53.1%。</li><li>f/15双层消色差设计将色焦漂移抑制超过67%，残余焦面偏差约−0.009 mm与−0.074 mm。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>FUV 70 µm口径、30 nm带宽下f/#≈29是是否需要群延迟工程的物理分界：高f/#可优先用偏振无关圆孔以简化设计，低f/#才值得引入双层椭圆孔。该判据可迁移到其他波段超构透镜的规格拆解。</li><li>多层超构表面LUT不应只按相位和透过率选单元，还应显式筛查相位随频率的线性度，排除F-P和层间近场耦合导致的非线性共振；R²阈值是可复用的工程筛选手段。</li><li>若系统只需要Ly-α窄带成像且可牺牲宽带，可让大孔径色散型透镜兼作光谱滤波器；论文称对邻近发射线有&gt;96%带外功率抑制，但该用途仍依赖仿真验证。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>全文为数值仿真（FEM/RCWA与角谱法），未给出实验样机或实测效率；单元胞平均吸收约30%，零级效率约58%，透射衍射级仍占&lt;10%。</li><li>双层悬膜的可制造性依赖低应力ALD与超临界CO₂干燥；12 nm最小孔间间隙低于电子束沉积MgF₂的30–50 nm典型晶粒尺寸，且力学分析以均匀膜为基线、尚未计入孔填充因子。</li></ul></article><article class="paper" id="paper-2612.17919" data-search="Ultracompact Bends for Dense Visible Photonics on a Deuterated Silicon Nitride and Oxide (SiNx:D-SiOy:D) Platform 氘化氮化硅/氧化物平台上用于高密度可见光光子学的超紧凑弯波导 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>氘化氮化硅/氧化物平台上用于高密度可见光光子学的超紧凑弯波导</h3><a class="original" href="https://arxiv.org/abs/2612.17919" target="_blank" rel="noopener noreferrer">Ultracompact Bends for Dense Visible Photonics on a Deuterated Silicon Nitride and Oxide (SiNx:D-SiOy:D) Platform ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-11（UTC）</p><p class="reason">读完可掌握可见光BEOL兼容SiN平台的弯曲损耗—面积权衡、拓扑优化流程及实测截断法条件。</p>
+<h4>研究问题</h4><p>可见光高密度光子集成中，90°弯面积随弯曲半径平方增长；短波长又使弯曲更易受侧壁粗糙度、辐射和模式失配影响。低温BEOL兼容氘化SiN平台芯层折射率较低，路由密度更受弯曲几何限制，固定曲率圆弯/欧拉弯难以同时兼顾小尺寸与低损耗。</p><h4>核心方法</h4><p>在300°C PECVD沉积的SiNx:D/SiOy:D平台（200 nm芯层）上，同一掩模比较圆弯、部分欧拉弯和逆向设计弯。逆向设计以R=1.5 µm圆弯为初值，在沿光路的局部设计窗内做伴随拓扑优化，采用密度滤波/投影与侵蚀—膨胀惩罚，迭代100次；再以405/450/505 nm TE光对级联90°弯阵列做截断法测量，并在450 nm展示MZI、AWG、耦合器和分束器。</p>
+<h4>实验结果</h4><ul><li>高限制因子200 nm芯层直波导的TE传输损耗为1.76–3.78 dB/cm，作为弯曲损耗评估基线。</li><li>300 nm芯、500 nm宽、R=10 µm时，圆形弯损耗0.0147 dB/90°，部分欧拉弯p=0.25为0.0019 dB/90°，降低7.7倍；p继续增大时损耗非单调。</li><li>R=1.5 µm拓扑优化90°弯在200 nm芯、500 nm宽下实测损耗0.0034 dB/90°，相对同损耗传统弯实现约45倍面积缩减。</li><li>拓扑弯在200 nm芯下对三个宽度平均：405 nm为0.0074 dB/90°，450 nm为0.0036 dB/90°，505 nm为0.0043 dB/90°，全405–505 nm低于0.009 dB/90°。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>在紧半径高限制波导中，欧拉弯的曲率平滑收益会被最小局部半径变小抵消；若面积优先，二维逆向边界比单参数曲率族更有效，但需针对芯厚和波长重新优化。</li><li>拓扑优化模型给出95.2%透射（分析者换算约0.21 dB/弯），而实测仅0.0034 dB/90°，相差约两个数量级；迁移仿真优势前应核对模式监视器、目标函数与截断法定义。</li><li>低温氘化PECVD更适合BEOL后道集成，但低折射率芯层使弯曲几何而非材料决定路由密度；可作为GaN有源器件异质集成的候选路线，但需接受弯曲优化和工艺偏差管理。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>缺少450 nm可调谐/宽带源，无法做宽带表征；高级无源器件仅以450 nm激光散射/显微图展示导光，未给插损、串扰、带宽等定量指标。</li><li>拓扑几何只针对200 nm芯、450 nm设计；实测厚度趋势弱且厚芯下同一几何不再最优；仿真95.2%透射与实测0.0034 dB/90°量级不一致（分析者判断），迁移前需复核模型与测试口径。</li></ul></article><article class="paper" id="paper-2612.18330" data-search="Gain-competition enabled parallel all-optical gate array in a polarization-programmable degenerate laser 增益竞争实现偏振可编程简并激光器中的并行全光门阵列 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>增益竞争实现偏振可编程简并激光器中的并行全光门阵列</h3><a class="original" href="https://arxiv.org/abs/2612.18330" target="_blank" rel="noopener noreferrer">Gain-competition enabled parallel all-optical gate array in a polarization-programmable degenerate laser ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-11（UTC）</p><p class="reason">读完可了解如何在简并固体激光腔内用双SLM和偏振增益竞争实现并行、可重构的空间光门控及多级强度控制。</p>
+<h4>研究问题</h4><p>现有全光逻辑多在非线性材料、注入锁定激光器或微腔中实现，存在开关功率高、频率匹配苛刻且难以空间并行等问题；把逻辑直接做进激光谐振腔，需要同时解决横向多模并行寻址、正交偏振对同一反转粒子数的部分共享与竞争，以及可重构图案在有限腔损耗窗口内的稳定读出。</p><h4>核心方法</h4><p>实验采用1064 nm侧泵Nd:YAG自成像简并腔（67 mm增益晶体、单程几何腔长1.380 m、500/200 mm成像透镜、输出耦合镜透射率14.3%）。PBS把垂直偏振信号场和水平偏振控制场分到两台相位型LCOS-SLM（1272×1024像素、12.5 µm像元），每臂用棋盘相位衍射把零级反馈功率转成局部腔损耗，并以实测零级功率标定为对数损耗。用双反转库速率方程描述两正交偏振对共享增益的部分竞争，拟合弱/强耦合比η≈0.618，给出共存区边界、增益钳制及信号关断条件，并按S∧¬G实现空间逻辑输出。</p>
+<h4>实验结果</h4><ul><li>在1064 nm腔、20 A泵浦并固定信号反馈时，增大控制相位命令使H输出功率由29 mW降至0 mW、V输出由1 mW升至23 mW，总输出由30 mW降至23 mW，验证控制场可在共存区内逐步并完全抑制信号。</li><li>在同一简并腔内，双SLM空间寻址实现了7×7方形阵列的心形位点保留以及六边形蜂窝阵列的选择性抑制，表明多位点可并行联合门控。</li><li>3×3信号阵列按行设置不同控制反馈时，V通道归一化积分均值约为0.94、0.56和0.034，对应亮、部分抑制和强抑制三档，实现多级强度输出。</li><li>固定反馈下30 min内，合并、V通道和H通道平均功率分别为601.77、241.97和355.63 mW，相对RMS波动分别为0.589%、0.671%和0.986%，均低于1%。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>自成像简并腔把两路SLM图案共轭成像到同一增益介质，可在单腔内并行寻址多个横模区域；对需要可重构激光阵列或结构光输出的系统，这种“腔内损耗掩模”比腔外强度调制更直接，但依赖信号臂与控制臂的共轭配准。</li><li>棋盘相位只通过衍射改变零级反馈，不需要振幅型SLM；用实测零级功率换算Δα并做PCHIP插值，可把LCOS相位命令变成可重复的局部损耗执行器，适合迁移到其他数字激光器或腔内模式控制，但需按具体SLM和腔参数重新标定。</li><li>空间并行扩展的工程瓶颈是两臂对准和孔间耦合：±5像素时抑制区仍可辨认，±25像素时残留发射增加，而模型假设理想自成像、未估计实验串扰；放大阵列前应实测重叠容差和孔间串扰。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文只展示静态连续光图案门控，未给出开关时间、调制带宽或级联实验；作者把时间调制和逻辑级再生列为后续方向。</li><li>空间数值验证假设理想自成像且忽略孔径间耦合，不估计实验串扰；同时±25像素错位会增大受控区残留，说明实际装调容差和阵列扩展后的串扰尚未定量。</li></ul></article><article class="paper" id="paper-2612.19470" data-search="Neural spectral-space-time model for dynamic compressive hyperspectral imaging 用于动态压缩高光谱成像的神经光谱-空间-时间模型 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>用于动态压缩高光谱成像的神经光谱-空间-时间模型</h3><a class="original" href="https://arxiv.org/abs/2612.19470" target="_blank" rel="noopener noreferrer">Neural spectral-space-time model for dynamic compressive hyperspectral imaging ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-11（UTC）</p><p class="reason">可快速了解固定编码孔径双相机高光谱系统的标定、像差补偿与算法对光学硬件的简化价值，但缺少F数、工作距离、MTF等镜头级设计指标。</p>
+<h4>研究问题</h4><p>压缩高光谱成像存在空间-光谱-时间分辨率折中；双相机系统虽用RGB提供空间、稀疏光谱采样提供光谱，但现有SASSI依赖RGB块相似性与可编程自适应掩模，遇同色异谱和动态场景性能下降，且需要专门光学硬件与帧间延迟。</p><h4>核心方法</h4><p>提出NS²TM：引导RGB相机与“编码孔径+色散棱镜+单色相机”双光路；用隐式坐标MLP分别表示时不变高光谱场景和形变运动场，以可微前向模型自监督拟合RGB引导图与稀疏高光谱立方体。真实数据加入学习到的亮度图与逐像素尺度不变的谱形损失，并用450/532/630 nm激光标定单色相机-SLM映射。</p>
+<h4>实验结果</h4><ul><li>在动态合成测试中，本方法达到PSNR 45.34±2.87 dB、SSIM 0.990±0.004、SAM 1.01±0.29。</li><li>论文报告动态场景下较SASSI光谱相似度提升2倍、PSNR提升9 dB。</li><li>实验恢复400–700 nm高光谱场景，采样光谱分辨率为10 nm。</li><li>真实动态场景可查询未测时间帧，其光谱曲线形状与测得帧上的对应点接近。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>若场景运动平滑且可接受离线/近离线重建，可用固定编码孔径替代可编程SLM/DMD，降低光机复杂度与采集环路延迟；迁移到产线高光谱检测时需先确认运动模型假设成立。</li><li>棱镜色散高光谱系统的相机-掩模映射应做波长相关标定；用少量激光（450/532/630 nm）采样并插值可覆盖可见光波段，适合在装调阶段替代密集单色扫描。</li><li>实机中棱镜/镜头视场相关模糊、SLM有限对比度和照明不均可通过前景标定、亮度图与尺度不变谱形损失吸收；但会弱化绝对光谱强度约束，适合重视谱形匹配而非绝对辐射定量的场景。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>运动模型假设时不变高光谱场景经平滑形变运动场扭曲，原文明确该假设在复杂运动下失效，并给出旋转/遮挡导致边缘重建崩溃的失败例。</li><li>真实动态结果缺少密集真值与直接SASSI对比，仅用光谱仪点测和渲染RGB做定性验证；原文未给出F数、工作距离、视场角、MTF/波前误差等镜头级指标，难以评估光学设计裕量。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>面向可制造的逆向设计：连续GRIN、二维拓扑边界与超表面单元筛选</h3><p>三篇样本代表三种计算设计层级：2612.19413用神经网络修正三维GRIN射线和光程，结构为平板、双屏或自由曲面体折射率，优化不追迹，之后独立RK追迹；但折射率范围[1.401,1.557]仅为比较假定，未计入制造、色散和衍射。2612.17919在300°C氘化SiN 200 nm芯上以伴随拓扑优化二维弯边界，结构窗口含最小桥/孔惩罚，实测级联90°弯在405–505 nm为0.0036–0.0074 dB/弯，但仿真透射与实测损耗口径明显不一致，且几何只对200 nm芯优化。2612.19304对MgF₂椭圆孔双层悬膜做FEM/RCWA单元库筛选，以R²≥0.97剔除非线性共振，设计120–150 nm消色差透镜；12 nm最小间隙与MgF₂晶粒尺寸存在工艺冲突，结果均为仿真。推断：架构探索可用快速连续或神经设计，流片前必须用含最小特征、膜厚/间隙和工艺偏差的约束重优化，并以独立全波或追迹及实测截断法复核；跨芯厚、跨波长需重做拓扑，不能直接沿用。</p><div class="sources"><a href="#paper-2612.19413">基于神经法向射线汇合的三维梯度折射率光束整形器逆向设计</a> · <a href="#paper-2612.17919">氘化氮化硅/氧化物平台上用于高密度可见光光子学的超紧凑弯波导</a> · <a href="#paper-2612.19304">面向远紫外应用的MgF₂超构光学器件</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>

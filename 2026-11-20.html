@@ -1,0 +1,142 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-11-20</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-11-20</h1><p class="lede">本期 4 篇，按阅读价值排序。</p><div class="metrics"><div><strong>4</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>读出信息从强度扩展到波形、复场与条纹</h3><p>当天四篇样本均把信息提取从单一强度转向波形、复场或条纹编码：偏置光电流波形经网络恢复1–3条激光线，暗端口时域全息提取相位，单帧离轴全息获取复场梯度，非共线条纹傅里叶可见度用于相干性表征。这是基于样本的观察，显示探测器读出与后续算法、标定已成为共同设计面。</p><div class="sources"><a href="#paper-2611.26532">从功率到光谱：仅靠偏置将现成光电二极管变成光谱仪</a> · <a href="#paper-2611.27697">通过边际失配干涉仪的时间全息暗端口读出超灵敏测量相位动力学</a> · <a href="#paper-2611.27439">单帧离轴全息梯度用于穿透无序介质训练波前</a> · <a href="#paper-2611.26878">激光笔的相干长度</a></div></article><article class="trend"><h3>标定与漂移是共同的精度约束</h3><p>样本中的精度约束更多来自标定与漂移而非探测器本底：商用InGaAs跨天误差需加漂移与参考线修正；暗端口相位测量受环境限制且需独立扣除参考相位；散射波前模型在漂移下必须刷新；激光笔可见度还存在重现峰与像素平均伪影。基于当天样本推断，部署时应把参考测量、刷新策略和测试窗口纳入指标。</p><div class="sources"><a href="#paper-2611.26532">从功率到光谱：仅靠偏置将现成光电二极管变成光谱仪</a> · <a href="#paper-2611.27697">通过边际失配干涉仪的时间全息暗端口读出超灵敏测量相位动力学</a> · <a href="#paper-2611.27439">单帧离轴全息梯度用于穿透无序介质训练波前</a> · <a href="#paper-2611.26878">激光笔的相干长度</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2611.26532">从功率到光谱：仅靠偏置将现成光电二极管变成光谱仪</a><span>未改装商用InGaAs PIN在100 kHz正弦偏置下，用一个10 µs光电流波形经神经网络重建C+L波段1–3条激光线，波长误差0.27–0.40 nm，线数识别约99%，并实现皮米级线移跟踪。 </span></li><li><a href="#paper-2611.27697">通过边际失配干涉仪的时间全息暗端口读出超灵敏测量相位动力学</a><span>用微小臂失配干涉仪的暗端口复场相位正切放大，台面MZI实现&gt;10^3倍放大和5 pm光程分辨率。 </span></li><li><a href="#paper-2611.27439">单帧离轴全息梯度用于穿透无序介质训练波前</a><span>用单帧离轴全息测量复场误差，少探针物理伴随模型驱动散射介质后波前训练，并让参考臂成为光学读出层。 </span></li><li><a href="#paper-2611.26878">激光笔的相干长度</a><span>用非共线干涉仪和CMOS测量4支低成本绿光激光笔，可见度峰在厘米级光程差仍明显，相干长度最高超过30 cm。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2611.26532" data-search="From power to spectrum: an off-the-shelf photodiode turned into a spectrometer by its bias alone 从功率到光谱：仅靠偏置将现成光电二极管变成光谱仪 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>从功率到光谱：仅靠偏置将现成光电二极管变成光谱仪</h3><a class="original" href="https://arxiv.org/abs/2611.26532" target="_blank" rel="noopener noreferrer">From power to spectrum: an off-the-shelf photodiode turned into a spectrometer by its bias alone ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-19（UTC）</p><p class="reason">读完可判断能否把现有光电二极管通过偏置波形与标定升级为C+L激光线波长/线数/漂移监测，并了解其非线性标定与跨天漂移约束。</p>
+<h4>研究问题</h4><p>现有单探测器计算光谱仪依赖专门制备的二维异质结、渐变外延结、有机叠层、滤光片或光子回路来获得可调光谱响应，器件通常不能现成采购，部分还需低温工作；而大量已部署的商用光电二极管仅用于测功率。本文验证：不改动器件、不加滤光片、不调制入射光，仅靠电偏置能否把现成InGaAs PIN变成可重建多激光线的光谱仪。</p><h4>核心方法</h4><p>采用偏置调制的光电色散（OED）：不同波长在InGaAs吸收层内吸收深度不同，100 kHz正弦偏置（V0=6.5 V、V1=3.5 V，瞬时3–10 V）在一个10 µs周期内连续改变载流子收集，使光谱编码为光电流波形。器件为未改装商用JDSU InGaAs PIN（2.5 GHz），光不滤波、不调制；偏置T分离DC/AC，AC放大后每周期采8000点并暗场扣除。用29 529条波形（20次测量，1530–1610 nm、1–3条激光线、4/8 mW）训练：取10–20个主成分连同DC送入神经网络预测线数与波长，第二网络判功率，三槽模型处理未知线数，并融合五种波形表示。</p>
+<h4>实验结果</h4><ul><li>对未参与标定的单线、双线和三线组合，波长平均绝对误差分别为0.40、0.32和0.27 nm；单线结果是在5 nm标定网格下、覆盖80 nm波段的测试。</li><li>未知线数时，三槽模型对单线/双线/三线的计数准确率为98.0%/99.9%/99.9%；相距0.5–1 nm的双线有98%被识别为两条，双线分辨率约1 nm。</li><li>在1550–1551 nm的0.01/0.001 nm细扫描中，单次分辨率可达28–58 pm；局部0.01 nm网格标定后单线跟踪误差48–60 pm，第二条移动0.5–1 nm的线为67 pm，跨日转移标定后为57–63 pm。</li><li>对未参与标定的新测量日，加入日间漂移并平均五种波形表示后，单线误差由1.79 nm降至0.80 nm，七個测试日均改善；新测量日加测三条参考线可进一步降至0.61 nm。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>多线AC响应非加性，多线光谱不是单线指纹之和；若把现成光电二极管用于多波长监测，需用同类多线组合训练逆映射，单线字典线性反演不足以恢复多线光谱。</li><li>吸收层厚度、掺杂和偏置范围是器件性能的设计参数，而偏置频率、幅度和波形可在器件安装后用电子学选择；因此已部署的功率监测二极管可通过更换驱动与读出升级为低成本光谱/波长传感器，无需滤光片或入射光调制。</li><li>跨天部署需把漂移纳入标定；新测量日加测三条参考线可把单线误差降至0.61 nm，提示现场应保留参考激光及温度/偏置波形监测用于再校准。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>只在单颗未改装商用InGaAs PIN上演示，输入限于1530–1610 nm内1–3条离散激光线（4或8 mW）；更低光功率、宽带连续谱及其他材料/结构二极管尚未验证，性能会随吸收层厚度、掺杂和偏置范围变化。</li><li>跨天精度仍受漂移限制：三线误差仍大于1 nm，需要增加标定天数、加测参考线并考虑温度稳定与偏置波形监测；多线AC响应非加性也要求标定覆盖相应线数和间隔，泛化到未知组合需谨慎。</li></ul></article><article class="paper" id="paper-2611.27697" data-search="Ultrasensitive measurement of phase dynamics by time-holographic dark-port readout of a marginally imbalanced interferometer 通过边际失配干涉仪的时间全息暗端口读出超灵敏测量相位动力学 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>通过边际失配干涉仪的时间全息暗端口读出超灵敏测量相位动力学</h3><a class="original" href="https://arxiv.org/abs/2611.27697" target="_blank" rel="noopener noreferrer">Ultrasensitive measurement of phase dynamics by time-holographic dark-port readout of a marginally imbalanced interferometer ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-20（UTC）</p><p class="reason">可了解如何用暗端口相位正切估计扩展线性动态范围，并据此评估时域全息复场读出在超灵敏干涉测量中的条件、噪声与锁定需求。</p>
+<h4>研究问题</h4><p>高精度光学干涉测量通常读输出光功率，在暗条纹处功率灵敏度最低；暗端口相位虽对内部相位极敏感，但现有相位放大方案存在线性范围窄、对激光相对强度噪声敏感等问题。本文要解决：在普通两臂干涉仪中，以可控微小幅度失配获得高倍相位放大，同时保持可用线性动态范围和低噪声读出。</p><h4>核心方法</h4><p>针对两臂略有幅度失配的Mach–Zehnder/迈克尔逊干涉仪，将暗端口复场相位正切 T_out=tanφ_out 作为估计量：μ=1−A1/A2 很小时，T_out≈μ^{-1}φ_in，M=μ^{-1}；与φ_out估计相比，正切估计把线性区扩大约 |μ|^{-1/2}。实验用532 nm、300 mW倍频单模激光，EOM移频产生4 kHz参考光并与暗端口场拍频形成时域全息，120 ms记录后傅里叶解调取两正交之比；衰减片设定臂间小幅失配。</p>
+<h4>实验结果</h4><ul><li>理论给出 tanφ_out≈μ^{-1}φ_in；在5%相对误差下，线性范围为 |φ_in|≲0.3√|μ|。</li><li>台面MZI中，图4与图5分别获得约2,900和710的相位放大。</li><li>图4(a)实验点相对输入相位的RMS偏差为0.06 mrad，对应5 pm光程。</li><li>伪随机信号实验平均误差0.34 mrad，折合29 pm光程。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>对已有单通MZI/迈克尔逊干涉仪，可把工作点设在暗条纹附近并故意保留小失配 μ；用 tanφ_out 替代 φ_out 可把线性区扩大约 |μ|^{-1/2}，且无需额外观测硬件。适用于大相位摆幅中提取细小时间结构的计量。</li><li>频移参考的时域全息取复场两正交并作比值，可得到符号分辨、免幅度标定且对RIN共模抑制的读出；但用于未知相位计量时，参考相位开销需独立锁定/扣除，不能只靠受控输入拟合。</li><li>散粒噪声底由暗端口光子数和 T_out 决定；暗条纹处放大不增加底噪，但 |T_out|≳1 时噪声随 T_out 增长，故散粒噪声受限时应限制M。文中理论暗条纹底约0.12 μrad（≈10 fm），实测仍由环境限制且高于该底90–500倍，工程上应先做环境隔离/稳频。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>原理验证台面MZI未做专门环境隔离，实测受环境相位漂移限制；散粒噪声底比该环境限制低90–500倍（E12、E14）。</li><li>未知φ_in计量时参考相位φ_ref需独立确定并扣除；本文用受控φ_in拟合校准参考相位，尚未展示独立锁相后的计量性能（E15、E19）。</li></ul></article><article class="paper" id="paper-2611.27439" data-search="Single-shot holographic gradients for training wavefronts through disorder 单帧离轴全息梯度用于穿透无序介质训练波前 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>单帧离轴全息梯度用于穿透无序介质训练波前</h3><a class="original" href="https://arxiv.org/abs/2611.27439" target="_blank" rel="noopener noreferrer">Single-shot holographic gradients for training wavefronts through disorder ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-20（UTC）</p><p class="reason">读完可判断“少探针物理伴随＋单帧全息”能否替代传输矩阵标定，并了解其在漂移散射介质和 SLM 复场读出中的工程边界。</p>
+<h4>研究问题</h4><p>在散射或未知介质后训练波前时，相机只记录强度，而梯度依赖复场；测传输矩阵需每 SLM 单元一个图案（数千帧），且介质漂移后模型失效。论文要解决：能否用单帧离轴全息测量误差场，只用少量探针拟合伴随传播，实现低成本、可随训练刷新且无需反向光路的原位波前训练。</p><h4>核心方法</h4><p>方案是单 SLM 双区域离轴干涉：物臂写数据与可训练相位并经扩散器，参考臂写可训练复场并旁路扩散器，二者在相机小角度合束。单帧离轴全息经傅里叶滤波得复物场，并用 Wirtinger 导数形成损失误差场；物臂仅把误差场经薄屏（或双屏）物理模型的伴随传回 SLM，模型由约 10 个复探针拟合并在训练中刷新；参考臂伴随只需自由空间模型，可离线训练为读出层。每步消耗一个 SLM 图案，无需互易反向光路。</p>
+<h4>实验结果</h4><ul><li>薄扩散器后单点聚焦：物理伴随训练达到增强 97，传输矩阵（TM）为 100；两者在同一循环中达到同一值，说明模型不限制聚焦。</li><li>成像：10 个探针/会话的物理模型形成阴阳图与钟楼分别 17.2、16.7 dB PSNR，TM 为 18.1、17.1 dB；TM 需 3,072 个图案。</li><li>受控漂移下刷新伴随将光栅恢复到 17.6 dB，冻结模型为 9.1 dB，无漂移为 19.5 dB。</li><li>厚扩散器上用双屏伴随训练，聚焦增强 207，并形成 EMNIST 字母 17–20 dB PSNR。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>该方法把标定从训练前的一次性传输矩阵测量变成训练环内的伴随模型刷新；对存在热漂移或介质扰动的自适应光学/光束整形，关键是保留前向复场测量，而不是追求高精度数字孪生。</li><li>数字孪生显示 10 探针伴随模型在 SLM 模式数从 16^2 增到 128^2 时保持约 0.84–0.87 的留出复场相关；高模式数 SLM 波前整形可能更受益于这种成本固定的物理伴随，但需注意这是加噪数字孪生结果，不是台架高模式验证。</li><li>离轴全息的像素开销和参考功率是系统设计约束：平面参考约 12.4 像素/模式，结构化参考 κ=1 时约 29.7 像素/模式；参考与物光强度相当时信噪比约损失 2 倍。用于高帧率闭环时需在相机带宽、参考光功率和散斑噪声间折中。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文明确：伴随模型刷新只在薄扩散器、用隐藏相位斜坡诱导的漂移下验证；厚介质与多模光纤漂移留待后续，台架规模约千个输入模式，属于原理演示而非量产/整机验证。</li><li>论文明确：参考臂的线性扩散器使处理器只能形成线性分类器，尚需非线性元件才具备通用逼近能力；加密也只对无密钥读取做了测试，未做正式安全分析。</li></ul></article><article class="paper" id="paper-2611.26878" data-search="Coherence Lengths of Laser Pointers 激光笔的相干长度 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>激光笔的相干长度</h3><a class="original" href="https://arxiv.org/abs/2611.26878" target="_blank" rel="noopener noreferrer">Coherence Lengths of Laser Pointers ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-19（UTC）</p><p class="reason">可快速了解低成本绿光激光笔的相干长度实测范围、非共线CMOS干涉测量流程，以及多模“可见度孔洞”对干涉测距/光谱应用的工程约束。</p>
+<h4>研究问题</h4><p>低成本绿光激光笔的相干长度缺少规格数据，且多模发射会使条纹可见度随光程差周期性起伏，出现“可见度孔洞”，容易被误判为相干性丧失。论文要建立易于实施的表征方法，并评估这类低成本光源用于干涉测量的可行性。</p><h4>核心方法</h4><p>激光经10 cm透镜、小孔和5 cm透镜空间滤波，再过AR偏振片，由楔形分束器分成固定臂与可变臂；可变臂用角锥棱镜和150 mm电动平移台改变光程。两束以非共线方式在CMOS相机上重叠成像，可直接读取条纹相位，同时诊断对准。数据处理用Fourier陷波提取基线、归一化线剖面，以RMS幅值乘2√2得到可见度；再对可见度峰掩模、样条插值并按FWHM定义相干长度。</p>
+<h4>实验结果</h4><ul><li>对501 nm二极管激光笔（Diode laser 1），按插值可见度曲线的FWHM定义得到相干长度1.0 cm。</li><li>对518 nm与516 nm两支二极管激光笔（Diode lasers 2、3），相干长度均大于30 cm，已超出150 mm平移台对应往返光程差范围。</li><li>对531 nm、1 kHz脉冲的DPSS激光笔，按同样FWHM定义得到相干长度12.4 cm。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>非共线重叠光束+面阵CMOS可在每个延迟位置同时获得多个相位采样并检查光束对准，适合低成本相干性/光程差测试；但条纹在探测器上不能过密，否则像素平均会压低可见度，应通过相机距离、夹角和像素尺寸控制每条纹像素数。</li><li>多模低成本激光器的高对比度只出现在离散光程差窗口；用于干涉测距或光谱时，应优先筛选器件，或把工作点限制在单个可见度重现峰附近，而不是假定连续高对比度。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>四支器件在零光程差时可见度均未接近1，存在非物理伪影；作者怀疑与CMOS上条纹间距过小造成像素平均，或角锥回程引起偏振几何变化有关，并预计这些效应对不同光程差只造成比例性影响。</li><li>论文仅测量4支市售激光笔，未报告温度、重复测量和批次统计；分析者判断其数据不足以直接代表同型号或批量器件的相干长度一致性。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>复场与相位读出的标定、漂移及测试窗口比较</h3><p>共同线索是复场或相位信息的获取与维持，但路线各异。偏置调制商用InGaAs PIN（2611.26532）无干涉光路，靠大量单线/多线波形训练网络，适合离散激光线监测，但跨天需漂移补偿和参考线，且多线响应非加性。暗端口时域全息（2611.27697）以tanφ估计扩展线性区，放大倍率高但受环境限制，未知输入时须独立确定参考相位，散粒噪声受限时还应限制放大倍率。单帧离轴全息配少探针伴随（2611.27439）更适合散射介质后波前闭环，漂移时刷新伴随明显优于冻结模型，但存在像素与参考光功率开销。非共线CMOS条纹（2611.26878）适合低成本相干性与光程差筛查，应在受控光程差和可见度峰附近工作并筛选激光器。工程上（推断）：按目标选择编码方式，并把参考通道、模型刷新和测试窗口作为系统级指标。</p><div class="sources"><a href="#paper-2611.26532">从功率到光谱：仅靠偏置将现成光电二极管变成光谱仪</a> · <a href="#paper-2611.27697">通过边际失配干涉仪的时间全息暗端口读出超灵敏测量相位动力学</a> · <a href="#paper-2611.27439">单帧离轴全息梯度用于穿透无序介质训练波前</a> · <a href="#paper-2611.26878">激光笔的相干长度</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>

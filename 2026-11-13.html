@@ -1,0 +1,158 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-11-13</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-11-13</h1><p class="lede">本期 6 篇，按阅读价值排序。</p><div class="metrics"><div><strong>6</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>复场与相位信息成为计算补偿的核心入口</h3><p>基于当天样本的推断：多篇工作不再停留在强度图，而是通过谱域干涉、接收端移相干涉或联合相位恢复取得相位/复场，再用于测长、湍流补偿和断层重建。其共同代价是性能更依赖频轴、参考臂相移及扫描位置等校准项；这只是本批样本的观察，不能外推为全行业趋势。</p><div class="sources"><a href="#paper-2611.17769">超高斯加窗谱域干涉测长的不确定度评估</a> · <a href="#paper-2611.17471">通过主动卷积照明实现高结构光场的鲁棒传输</a> · <a href="#paper-2611.17982">BeST：用于相干成像测量直接重建的Beta基元溅射断层成像</a></div></article><article class="trend"><h3>系统误差预算比名义光学极限更决定可用性能</h3><p>基于当天样本的观察：谱域干涉测长的毫米量程误差主要由频轴校准决定；THz成像响应约为理论衍射极限的1.6–1.8倍，归因于小孔、激光片非均匀和原子介质；宽视场捕获对孔径和串扰敏感；X射线重建受扫描位置与冗余限制。验收应把标定、装配和介质项并入预算，而非只看名义极限。</p><div class="sources"><a href="#paper-2611.17769">超高斯加窗谱域干涉测长的不确定度评估</a> · <a href="#paper-2611.17558">1.56 THz 全视场铯里德堡原子成像：0.3 mm 量级空间响应</a> · <a href="#paper-2611.28071">面向星间激光链路的类高能物理1550 nm宽视场像素化光学接收机：地球、月球及地月场景的仿真概念验证</a> · <a href="#paper-2611.17982">BeST：用于相干成像测量直接重建的Beta基元溅射断层成像</a></div></article><article class="trend"><h3>用分段或稀疏参数化降低高维表征成本</h3><p>基于当天样本的推断：ACI把倒空间划分为N+1个谱段分别校准；BeST用紧凑Beta基元替代稠密体素并解析投影；莫尔超表面用主导傅里叶分量与旋转对称性筛选波束通道。共同思路是先以低维或分段模型预测/补偿，再以全波或实测验证；前提是对象确实满足分段、稀疏或主导分量假设。</p><div class="sources"><a href="#paper-2611.17471">通过主动卷积照明实现高结构光场的鲁棒传输</a> · <a href="#paper-2611.17982">BeST：用于相干成像测量直接重建的Beta基元溅射断层成像</a> · <a href="#paper-2611.18032">对称性工程化莫尔超表面用于多波束调控</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2611.17769">超高斯加窗谱域干涉测长的不确定度评估</a><span>用1554 nm SLD、频率校准光谱仪和超高斯加窗SDI，在4 mm内给出纳米级重复性与√((10 nm)^2+(9.7×10^-6L)^2)不确定度预算。 </span></li><li><a href="#paper-2611.17558">1.56 THz 全视场铯里德堡原子成像：0.3 mm 量级空间响应</a><span>用1.56 THz里德堡跃迁与TPX菲涅耳透镜实现50×50 mm全视场成像，0.5 mm小孔FWHM达0.314/0.354 mm、灵敏度31.7 fW·s−1/2/(6.5×6.5 μm²)、300 fps。 </span></li><li><a href="#paper-2611.17471">通过主动卷积照明实现高结构光场的鲁棒传输</a><span>综述主动卷积照明（ACI）：用互易空间分段表征与相关注入源补偿随机介质畸变，并数值评估干涉复场测量及FSO/相位测量应用。 </span></li><li><a href="#paper-2611.18032">对称性工程化莫尔超表面用于多波束调控</a><span>用傅里叶系数相位合成预测反射式莫尔超表面的波束数与指向，微波实验验证1/2/3/4/6波束连续扫描。 </span></li><li><a href="#paper-2611.28071">面向星间激光链路的类高能物理1550 nm宽视场像素化光学接收机：地球、月球及地月场景的仿真概念验证</a><span>1550 nm宽视场穹顶+1 Mpixel事件驱动InGaAs混合像素，以滑动块符合和质心测量捕获信标；全部为仿真。 </span></li><li><a href="#paper-2611.17982">BeST：用于相干成像测量直接重建的Beta基元溅射断层成像</a><span>用带闭式投影的紧凑Beta基元表示三维折射率，把相位恢复与X射线断层重建耦合，在近场全息和远场叠层数据上用更少参数提升重建一致性。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2611.17769" data-search="Uncertainty evaluation of length measurement by spectral domain interferometry with super-Gaussian windowing 超高斯加窗谱域干涉测长的不确定度评估 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>超高斯加窗谱域干涉测长的不确定度评估</h3><a class="original" href="https://arxiv.org/abs/2611.17769" target="_blank" rel="noopener noreferrer">Uncertainty evaluation of length measurement by spectral domain interferometry with super-Gaussian windowing ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-13（UTC）</p><p class="reason">读完可掌握如何为SLD谱域干涉建立可追溯不确定度预算，并判断强度噪声、光谱仪频率轴校准和量程滚降对毫米级测长精度的权重。</p>
+<h4>研究问题</h4><p>谱域干涉无需位移累积即可实现纳米级测长，但其强度噪声和光谱仪频率轴误差会经过归一化、加窗、FFT和亚像素拟合非线性传播，缺少可追溯的完整不确定度预算，限制了其用于毫米级尺寸校准。</p><h4>核心方法</h4><p>采用Michelson型SDI，以中心波长1553.89 nm、3 dB带宽90 nm的SLD为光源，1024像素光谱仪覆盖185.92–200.49 THz，单像素光谱分辨率14.2 GHz（0.11 nm）；与Renishaw RLE20激光位移干涉仪同轴同步比对。光谱仪用可调谐激光器及C2H2稳频激光溯源波长计校准，四阶多项式映射；信号经背景扣除、光源谱归一化、超高斯窗（n=10，Δfw=0.7）、FFT和二次多项式亚像素峰值拟合。按GUM将强度与频率轴扰动分别做20,000次蒙特卡洛模拟，并合成数据处理、重复性及空气折射率项。</p>
+<h4>实验结果</h4><ul><li>光谱仪频率校准后标准差为6 pm（0.7 GHz），相对频率不确定度3.8×10^-6。</li><li>固定长度约750 μm时，Allan偏差在平均时间25 μs约1 nm，1 ms改善至0.3 nm。</li><li>与Renishaw RLE20激光位移干涉仪在4 mm行程内比对，一致性优于16.5 nm（1σ），未见显著Abbe或余弦误差。</li><li>合成标准不确定度可写为uc(L)=√((10 nm)^2+(9.7×10^-6L)^2)（k=1）。</li><li>在L=4 mm处，扩展不确定度为80 nm（k=2）。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>在毫米级量程，频率轴误差项9.7×10^-6L到4 mm已约38.8 nm，远大于固定10 nm强度项和0.35 nm空气折射率项；若把SDI扩展到毫米以上，应优先用频率梳校准光谱仪，而非只降低CCD强度噪声。</li><li>超高斯窗参数n=10、Δfw=0.7是该SLD与光谱仪组合下的最优设置；迁移到不同光源/光谱仪时需重扫窗参数与可用量程，否则有限相干长度和FFT共轭面旁瓣会把实际量程限制在4 mm。</li><li>4 mm比对中同轴布置使Abbe/余弦误差未显著暴露；若换更大行程或离轴装调，应把装调误差单独纳入不确定度预算，而不能直接沿用本结果。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>实际测量范围仅4 mm：受有限相干长度与FFT共轭面旁瓣限制，按单像素14.2 GHz理论Lmax为5.27 mm；毫米以上量程未验证。</li><li>频率轴校准不确定度3.8×10^-6在4 mm处成为主要项，频率梳校准仅为改进方向、本工作未实现；测试在实验室被动稳温与封闭光路下完成，现场长期稳定性未验证。</li></ul></article><article class="paper" id="paper-2611.17558" data-search="1.56 THz Full-Field Rydberg-Atom Imaging with 0.3 mm-scale Spatial Response 1.56 THz 全视场铯里德堡原子成像：0.3 mm 量级空间响应 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>1.56 THz 全视场铯里德堡原子成像：0.3 mm 量级空间响应</h3><a class="original" href="https://arxiv.org/abs/2611.17558" target="_blank" rel="noopener noreferrer">1.56 THz Full-Field Rydberg-Atom Imaging with 0.3 mm-scale Spatial Response ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-12（UTC）</p><p class="reason">读完可掌握1.56 THz里德堡全视场成像的频率选择、TPX低损耗光路与空间分辨率/灵敏度标定方法，判断能否迁移到亚毫米波成像或检测光路。</p>
+<h4>研究问题</h4><p>如何在高于1 THz频段同时实现全视场、单次读出与亚毫米空间响应：频率升高虽缩短衍射极限，但连续波THz源功率和光束传输损耗恶化更快，已有铯里德堡全视场系统空间响应仍停留在毫米量级。</p><h4>核心方法</h4><p>作者在1–3 THz候选Cs跃迁中以包含THz源功率、Rydberg激发和荧光读出的FOM筛选，选定11P3/2→10D5/2（1.562 THz）；用852/1470/918 nm三步光把原子激发至11P3/2，THz场耦合至10D5/2后以564 nm侧向荧光读出。THz光路采用低损耗TPX菲涅耳透镜和定制成像透镜，将样品透射场投影到原子激活面；相机前加带通滤光片，单次曝光采集二维场，无需机械扫描。</p>
+<h4>实验结果</h4><ul><li>在1.56 THz、0.5 mm小孔条件下，测得空间响应FWHM为水平0.314 mm、垂直0.354 mm。</li><li>0.55 THz对照下，成像光斑FWHM为x向1.432 mm、y向1.202 mm，明显宽于1.56 THz结果。</li><li>时间归一化灵敏度约31.7 fW s−1/2/(6.5×6.5 μm²)，帧率可达300 fps。</li><li>初步组织切片THz透射图分割与组织病理图分割显示相似形态分布，作者将其定位为无标记组织表征的概念验证。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>频率提升必须与源功率和低损耗传输联合设计：1.56 THz可用约38 μW源，而2.46 THz候选仅约0.1 μW、FOM低一个量级以上；TPX菲涅耳透镜通过减小介质体积和有效光程降低损耗。该取舍适用于源功率受限的全视场THz/亚毫米波成像光路。</li><li>空间响应验收应把测试小孔卷积、激光片均匀性和原子介质展宽纳入预算：实测0.314/0.354 mm约为理论衍射极限0.20 mm的1.6–1.8倍，作者归因于0.5 mm小孔、激光片非均匀和原子介质效应；迁移到其他成像系统时应分离目标孔径与照明/介质非均匀性。</li><li>300 fps是当前源功率和探测链条件下的系统结果，而非原子本征极限；提高THz功率可缩短曝光，但帧率仍受荧光收集效率、原子运动、相机读出噪声和数据带宽制约。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>THz源功率受限，为维持信噪比需要较长相机曝光；300 fps受源功率和大视场功率密度限制，需更高功率源及收集/读出优化。</li><li>组织切片结果仅初步结构对比，不能证明诊断特异性；H&amp;E染色30 μm与THz成像200 μm切片厚度不同导致空间错位，需更大样本和定量分析。</li></ul></article><article class="paper" id="paper-2611.17471" data-search="Resilient Transmission of Highly Structured Light via Active Convolved Illumination 通过主动卷积照明实现高结构光场的鲁棒传输 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>通过主动卷积照明实现高结构光场的鲁棒传输</h3><a class="original" href="https://arxiv.org/abs/2611.17471" target="_blank" rel="noopener noreferrer">Resilient Transmission of Highly Structured Light via Active Convolved Illumination ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-12（UTC）</p><p class="reason">读完可判断ACI的分段互易空间校准与相关注入是否值得引入你的湍流FSO、结构光传输或散射成像链路，以及其复场测量与目标面访问门槛。</p>
+<h4>研究问题</h4><p>强/动态随机介质会造成散斑、光束漂移和模态串扰；现有自适应光学、波前整形和传输矩阵方法依赖全局通道表征与迭代校准，在非等晕、快速去相关场景下代价高、易失稳，需要一种无需全局畸变跟踪、能保留高结构光场空间形态的传输补偿框架。</p><h4>核心方法</h4><p>文章统一综述主动卷积照明（ACI）：将工作横向空间频率带宽B划分为N+1个互不重叠谱段，用高斯/OAM等谱局域探针顺序穿过随机介质并重构，按谱段估计补偿函数P_j(k)，逆傅里叶变换得到相关注入源CIS；再与目标各谱段分量卷积、顺序传播后按窗函数逆加权重组。为获取CIS所需复场，文中数值评估了接收端移相干涉方案：50:50分束器分光，一台相机测强度，另一台在参考臂θ=0、π/2下记录干涉图，由强度反演探针振幅与相位；该方案无需迭代相位恢复。</p>
+<h4>实验结果</h4><ul><li>在λ=1550 nm、1 km晴空湍流数值传播中，采用有噪声干涉强度反演CIS后，ACI重构OAM模的空间NCC在三档Cn2下为0.973、0.939、0.885（约40 dB测量SNR）。</li><li>ACI将36×36束阵列帧的重构NCC提高到0.955，明显高于无补偿时的低NCC结果。</li><li>对于相同名义1296 bit的6×6符号阵列，ACI将重构NCC从无补偿的0.428提高到0.938，符号几何特征更易辨识。</li><li>相同1296 bit载荷下，符号空间编码将所需空间分辨率参数ΔL_T从二值网格的6.56降至4.34（θ_T=1.12）。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>对强湍流FSO或非等晕成像链路，可把互易空间分段校准当作一次性/低频旁路校准，避免求单一全局传输矩阵；但目标频谱须落在已表征带宽B内，且目标尺度超过约两倍等晕斑时需增加探针倾角/口径等自由度重新标定。</li><li>接收端移相干涉复场测量适合做成“强度相机+相移参考臂”的硬件模块，省去迭代相位恢复；设计时应把π/2相移精度、条纹可见度、探测器饱和和两帧采集同步纳入时序预算，确保在散斑去相关前完成。</li><li>ACI可定位为与AO/波前整形或深度学习重构混合的前端补偿层，而非替代所有方法；若远端目标面不可达，需先用导星或反向探测获得探针场，否则该框架的共轭注入无法实施。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>本文为综述，所提接收端干涉式CIS估计仅给出数值评估，未报道实验样机或实测结果；作者明确呼吁严格实验验证（E17）。</li><li>适用条件受限：需直接访问并调制远端目标面，且目标场频谱应限制在已表征带宽B内；顺序采集N+1个探针及两幅干涉图必须快于散斑去相关时间，等晕性也限制可用视场（E19、E15、E12）。</li></ul></article><article class="paper" id="paper-2611.18032" data-search="Symmerty-Engineered Moire Metasurface for Multibeam Control 对称性工程化莫尔超表面用于多波束调控 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>对称性工程化莫尔超表面用于多波束调控</h3><a class="original" href="https://arxiv.org/abs/2611.18032" target="_blank" rel="noopener noreferrer">Symmerty-Engineered Moire Metasurface for Multibeam Control ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-13（UTC）</p><p class="reason">能快速判断傅里叶相位合成是否适合你的多波束超表面设计，并了解旋转中心/扭转角两个设计自由度及有限层间间隔带来的杂散波束风险；若只做光学波段，需注意微波验证的局限。</p>
+<h4>研究问题</h4><p>莫尔超表面可通过两层周期结构相对旋转实现连续波束扫描，但现有反射式器件多局限于四/六波束，且研究主要预测波束轨迹，缺乏由组成图案对称性到波束数量（multibeam multiplicity）的可预测设计规律，难以系统构造任意多波束辐射态。</p><h4>核心方法</h4><p>提出基于组成图案主导傅里叶系数相位合成的预测框架：把两层周期图案的倒空间主导分量两两相加并合成相位，以倒空间旋转对称性确定可用辐射通道，以合成相位判断哪些通道被有效激发，从而不经全波扫描预测波束数量、俯仰角和方位角。用p6m、p3m1、p4m平面群图案构造反射式零间距双层金属莫尔超表面，并引入旋转中心选择（等效面内平移）和相对扭转角（改变分量配对）两个额外自由度；CST全波仿真和微波暗室远场测量（LHCP入射、RHCP交叉极化接收、250 mm圆孔径）验证。</p>
+<h4>实验结果</h4><ul><li>微波远场实验（250 mm圆孔径样品，LHCP入射）实现一/二/三/四/六波束辐射态，并可在所研究扭转角范围内连续调谐波束俯仰角。</li><li>傅里叶系数相位合成预测的主辐射方向紧密跟随理论预测，但若干弱反射波束偏离理论轨迹。</li><li>两层选择共同旋转中心时波束数达到最大；相同平移保持主导合成莫尔分量等相位，从而支持最大多波束态。</li><li>p3m1+p3m1组合中仅三个辐射通道保持有效激发，可实现六波束到三波束的辐射态切换。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>傅里叶系数相位合成可作为多波束超表面的快速筛选工具：先由主导倒格矢的旋转对称性确定候选辐射通道，再由合成相位判断哪些通道被激发，减少全波扫描。适用前提是主导分量足以描述辐射且工作于光锥内；有限层间耦合和弱高阶分量仍可能产生论文中观察到的弱杂散波束，最终需全波或样品验证。</li><li>对可旋转双层超表面，若要在扫描中保持固定多波束数，应匹配两层的旋转中心对称性；论文指出匹配时相位关系在相对扭转中保持，不匹配会降低对称性并使通道激发对扭转角更敏感。反之，若需切换波束数，可利用旋转中心不匹配或扭转角改变分量配对。</li><li>有限层间间隔会改变双层金属图案的电磁耦合并产生非理想弱旁瓣；论文在微波下给出单波束和三波束分别在间隔超过0.03 mm和0.06 mm时方向图明显受影响。这提示光学堆叠超表面应把层间间隙/间隔层厚度列为独立装配公差项，但该毫米阈值不能直接外推到光学波段。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>实验验证限于微波波段PCB铜图案样品（直径250 mm），未给出光学频段实验；提取文本也未给出具体工作频率。</li><li>分析聚焦旋转对称，原文明确只考虑含镜面对称的平面群，未独立处理镜面/滑移对称；理想仿真假设两层直接接触（零间距），而装配样品存在有限间隔并出现弱邻束。</li></ul></article><article class="paper" id="paper-2611.28071" data-search="HEP-like 1550 nm wide-field pixelated optical receiver for inter-satellite laser links: a simulation-based proof of concept for Earth, lunar and Earth-Moon scenarios 面向星间激光链路的类高能物理1550 nm宽视场像素化光学接收机：地球、月球及地月场景的仿真概念验证 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>面向星间激光链路的类高能物理1550 nm宽视场像素化光学接收机：地球、月球及地月场景的仿真概念验证</h3><a class="original" href="https://arxiv.org/abs/2611.28071" target="_blank" rel="noopener noreferrer">HEP-like 1550 nm wide-field pixelated optical receiver for inter-satellite laser links: a simulation-based proof of concept for Earth, lunar and Earth-Moon scenarios ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-13（UTC）</p><p class="reason">读完可判断宽视场像素化接收机在星间捕获中的光学孔径、串扰、时钟同步和探测器可得性约束，以及该方案为何仍只是仿真概念。</p>
+<h4>研究问题</h4><p>星间激光链路初始捕获通常依赖扫描或高精度开环指向，耗时且受姿态不确定性影响。论文研究能否用覆盖大于半球的1550 nm宽视场像素化接收机，在无扫描条件下从脉冲信标中检测信号并直接给出到达角，再交给窄视场数据通道。</p><h4>核心方法</h4><p>提出双通道架构：穹顶承载像素组光学，LEO 550 km下可用视场约8.5 sr（超过半球）；采用约1 Mpixel、25 µm像元、2.92 mrad/像素的InGaAs混合探测器，事件驱动并带时间戳。用2×2或3×3滑动块m次符合触发，9×9 ROI聚类质心估计AoA后移交给窄视场通道。全部结果来自理想光学与尚不存在的1 Mpixel探测器仿真，并比较地球、月球和地月链路，分析暗计数、串扰、抖动、辐射与热预算；名义10 mm孔径（f/0.86）略高于单像素组可实现值，属乐观假设。</p>
+<h4>实验结果</h4><ul><li>550 km地球星座、5 mrad信标、10 mm孔径、DCR 1e4/s/像素下，近/中/远距探测时间为12 µs、0.20 ms、2.0 ms，全幅误报率低于0.01/s。</li><li>20脉冲、Tp=40 µs、0.8 ms积分、10 mm下，现实系统误差（增益3%、串扰1%、坏点0.5%、抖动0.1 mrad）对应AoA误差0.13–0.23 mrad（二值）和0.10–0.65 mrad（ToT）；二值估计满足0.3 mrad要求。</li><li>在论文称单像素组可实现的6–9 mm孔径下，中位与远距探测时间为0.36–5.1 ms和4.3–116 ms（5 mrad，DCR 1e4/s）。</li><li>10 mm孔径下，像素间串扰1%时近/中/远距时间增至18 µs、8 ms、0.78 s，3%时增至29 µs、92 ms、21 s；串扰成为关键约束。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>口径是宽视场像素接收机的首要取舍：单像素组可实现孔径约6–9 mm，10 mm名义值已偏乐观，而6–9 mm使远距捕获从2 ms级升至4.3–116 ms；若需更大集光面积，只能考虑多孔径或微透镜阵列，不能靠单透镜直接放大。</li><li>像素间光学串扰需作为探测器/光学隔离硬指标：1%已把最远场景从2 ms级推至0.78 s，3%到21 s；宽视场大阵列的像素隔离沟槽、光学隔离与符合阈值应协同设计。</li><li>逐命中姿态校正可把抖动影响压到0.3 mrad级，但把时间戳与姿态时钟同步变成系统级约束：中位场景二值估计下，1 mrad/100 Hz抖动约需38 µs同步，3 mrad/1 kHz约需0.50 µs；读出与时钟分配需预留该预算。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>全部为仿真且假设明确：1 Mpixel InGaAs混合探测器尚不存在，无实测；PDE 0.30、233 K下DCR 1e4/s等为乐观假设（E9）。</li><li>光学与杂散光仍未闭环：10 mm名义孔径略高于单像素组可实现值（E3），穹顶材料/厚度/安装/抗反射未设计（E11），杂散光仅用简化Harvey模型，鬼像、穹顶—滤光片反射、滤光片随角度/温度漂移及气辉未建模（E10）。</li></ul></article><article class="paper" id="paper-2611.17982" data-search="BeST: Beta splatted tomography for direct reconstruction from coherent imaging measurements BeST：用于相干成像测量直接重建的Beta基元溅射断层成像 Karlsruhe Institute of Technology Karlsruhe Institute of Technology display">
+<div class="paper-meta"><span class="pill">Karlsruhe Institute of Technology</span><span>阅读优先级 ★★☆☆☆</span></div>
+<h3>BeST：用于相干成像测量直接重建的Beta基元溅射断层成像</h3><a class="original" href="https://arxiv.org/abs/2611.17982" target="_blank" rel="noopener noreferrer">BeST: Beta splatted tomography for direct reconstruction from coherent imaging measurements ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-11-13（UTC）</p><p class="reason">可快速了解如何用闭式解析投影的紧凑基元把联合相位恢复-断层重建的参数量和显存降低1–2个数量级，并判断是否迁移到自己的相干成像或扫描检测重建。</p>
+<h4>研究问题</h4><p>相干X射线断层成像通常先逐投影做相位恢复，再反投影成三维体；投影中的相位误差或扫描位置误差会进入体数据。直接把相位恢复与断层耦合虽可施加共性约束，但稠密体素网格的待优化参数可达3.2×10^10量级，内存和计算代价过高。</p><h4>核心方法</h4><p>BeST以一组各向异性Beta基元表示三维复折射率：每个基元优化中心、四元数朝向、三轴尺度、形状参数b及折射/吸收权重；二维Beta核经逆Abel变换得闭式三维核，正交投影线积分有解析式，避免沿射线采样稠密体。投影生成复透射率，接入可微近场Fresnel或远场叠层前向模型；优化中按位置梯度分裂/克隆基元并剪枝。实验用17 keV近场全息（1584角度、约180°）和12.4 keV叠层断层（240角度、120°有限角）数据；近场对比ASRM+FBP与INR联合法，叠层接入CDTools并用5个探针模式联合优化探针、背景和扫描位置，与逐投影重建再断层化的两步流程比较。</p>
+<h4>实验结果</h4><ul><li>近场重建在单张NVIDIA RTX 6000 PRO上约需30分钟，而同一论文报告INR约24小时、ASRM约28小时。</li><li>在foraminifera样品的横向切片中，BeST能分开沿壳壁相邻的两条窄带，而INR对该双带的分辨不如BeST清晰。</li><li>在有限角叠层断层数据中，BeST恢复了重复互连图形，而逐投影重建再断层化的两步流程出现明显条纹和断裂。</li><li>叠层重建全4800×4800×700体在单张NVIDIA H200 GPU上耗时35小时，BeST压缩因子为15。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>解析投影的紧凑基元把大体积反演从体素网格转为参数优化：本工作近场压缩270倍（64 GiB降至242 MiB）、叠层压缩15倍（120 GiB降至7.7 GiB），但作者指出压缩率依赖样品；在OCT、叠层成像或X射线计量中，若样品可由稀疏局部基元近似，可优先考虑此类表示以降低显存和迭代成本。</li><li>把共同三维物体与扫描位置联合优化，可约束逐投影间无法用平移对齐解释的几何残差（本数据平均RMS约12.5 nm），减少两步法条纹；该策略适用于重叠扫描的相干成像/检测，但局部边缘FWHM约23 nm只代表选定边缘，不能外推全体积均匀分辨率。</li><li>近场全息每角度仅一张强度图、缺乏冗余，只能假设探针恒定并借平场归一，且不优化加性背景；若希望在线自校准，系统设计上应增加多模式/重叠扫描等冗余，像叠层实验那样联合优化探针、背景和位置。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>近场全息每投影角仅一张强度图，冗余不足，因此假设探针恒定且不优化加性背景；叠层实验为120°有限角并需重叠扫描与位置优化，单张H200重建耗时35小时。</li><li>约23 nm的FWHM来自局部边缘拟合，作者明确不能据此认定整个体积均匀分辨率；压缩因子也取决于样品。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>三条复场/相位计算路线的校准策略与工程边界</h3><p>本专题比较三条依赖复场/相位信息的路线。SDI测长（2611.17769）以稳定硬件和可追溯频轴为核心：SLD加1024像素光谱仪，超高斯窗后FFT拟合，在4 mm内与激光干涉仪比对；误差随长度主要来自频轴校准，故推断优先用频率梳校准而不仅压低强度噪声。ACI（2611.17471）面向动态随机介质，把带宽分成N+1段分别求补偿并注入CIS，需访问并调制远端目标面，且要在散斑去相关前完成多探针和相移干涉采集；其综述仅给数值评估，落地前需确认目标面可达且目标频谱在表征带宽内。BeST（2611.17982）用于X射线近场全息和叠层断层，以紧凑Beta基元解析投影并联合优化物体、探针、背景和扫描位置；近场单强度图冗余低，只能假设探针恒定；叠层虽可多模式自校准，却需重叠扫描和较大算力。推断：仪器稳定且频轴可校时采用SDI式标定；介质动态且目标面可达时考虑分段ACI；投影冗余不足或扫描位置漂移显著时采用联合反演或多模式叠层，并避免将局部边缘分辨率外推为全体积指标。</p><div class="sources"><a href="#paper-2611.17769">超高斯加窗谱域干涉测长的不确定度评估</a> · <a href="#paper-2611.17471">通过主动卷积照明实现高结构光场的鲁棒传输</a> · <a href="#paper-2611.17982">BeST：用于相干成像测量直接重建的Beta基元溅射断层成像</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>

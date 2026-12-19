@@ -1,0 +1,142 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-11-25</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-11-25</h1><p class="lede">本期 4 篇，按阅读价值排序。</p><div class="metrics"><div><strong>4</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>物理约束与学习/统计模型的分工更受重视</h3><p>本次四篇样本中可见一种方法分工：2611.34059仅用网络估计缺失振幅项而保留解析GODT，2611.33032用物理保真项与冻结去噪先验交替求解，2611.33483则以束流统计解析模型约束散斑与SBS预测。这只反映当日样本的共性，说明把物理或统计模型作为骨架、让学习或先验补信息有助于可解释性，不能据此断言全领域趋势。</p><div class="sources"><a href="#paper-2611.34059">深度学习辅助振幅估计的梯度光衍射层析成像</a> · <a href="#paper-2611.33032">SHARPnP：面向真实含噪未对准相机测量的自监督即插即用高光谱超分辨</a> · <a href="#paper-2611.33483">交叉激光束散斑场的统计分析</a></div></article><article class="trend"><h3>偏振自由度用于固定几何下的相位调控与信息解调</h3><p>2611.34059以偏振衍射光栅产生横向剪切并配合偏振解调，2611.34593旋转波片施加Pancharatnam–Berry几何相位来移动腔模；二者都把偏振态转化为相位或剪切自由度。基于样本可推断，固定光机几何、以偏振元件调参的方案在装调重复性上有利，但波片或光栅的相位响应和偏振损耗会成为关键误差源，需逐项标定，不能外推为所有系统优选。</p><div class="sources"><a href="#paper-2611.34059">深度学习辅助振幅估计的梯度光衍射层析成像</a> · <a href="#paper-2611.34593">基于光几何相位模拟二维电子气干涉仪的可调谐太赫兹带通滤波器</a></div></article><article class="trend"><h3>系统标定误差直接决定反演或滤波质量</h3><p>2611.34059要求预知剪切向量且每个剪切需训练，2611.33032显示去除残差配准或替换辐射映射会明显降PSNR，2611.34593则受波片相位偏差、快慢轴差损和腔失配影响。样本共同提示：跨传感器配准、辐射定标、偏振器件误差等系统先验与标定质量会直接传导到重建或滤波结果；这是标定优先的工程推断，而非行业普适结论。</p><div class="sources"><a href="#paper-2611.34059">深度学习辅助振幅估计的梯度光衍射层析成像</a> · <a href="#paper-2611.33032">SHARPnP：面向真实含噪未对准相机测量的自监督即插即用高光谱超分辨</a> · <a href="#paper-2611.34593">基于光几何相位模拟二维电子气干涉仪的可调谐太赫兹带通滤波器</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2611.34059">深度学习辅助振幅估计的梯度光衍射层析成像</a><span>用ResNet从横向剪切干涉条纹调制估计缺失振幅梯度，改善GODT离焦区三维折射率重建。 </span></li><li><a href="#paper-2611.34593">基于光几何相位模拟二维电子气干涉仪的可调谐太赫兹带通滤波器</a><span>0.3 THz法布里–珀罗腔内置固定/旋转四分之一波片，用Pancharatnam–Berry相位连续调谐，F≈17、Q≈1.5×10³、线宽≈200 MHz。 </span></li><li><a href="#paper-2611.33032">SHARPnP：面向真实含噪未对准相机测量的自监督即插即用高光谱超分辨</a><span>RGB引导、自监督配准与PnP去噪，从含噪未对准快照HSI重建高光谱；REAL 4×达43.37 dB，原生数据重建51个VIS-NIR波段。 </span></li><li><a href="#paper-2611.33483">交叉激光束散斑场的统计分析</a><span>建立交叉激光束散斑尺寸与数量的统计理论，并用于四束偏振平滑的SBS反射率及多束电子密度涨落谱分析。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2611.34059" data-search="Gradient Optical Diffraction Tomography Using Deep Learning-Assisted Amplitude Estimation 深度学习辅助振幅估计的梯度光衍射层析成像 XIOPM XIOPM optical_design">
+<div class="paper-meta"><span class="pill">XIOPM</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>深度学习辅助振幅估计的梯度光衍射层析成像</h3><a class="original" href="https://arxiv.org/abs/2611.34059" target="_blank" rel="noopener noreferrer">Gradient Optical Diffraction Tomography Using Deep Learning-Assisted Amplitude Estimation ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-11-25（UTC）</p><p class="reason">读后可判断是否能在自己的剪切干涉或定量相位系统中用轻量网络补齐振幅梯度，并了解其离焦收益、噪声代价与Rytov适用边界。</p>
+<h4>研究问题</h4><p>GODT可由横向剪切干涉数据直接重建三维折射率梯度，但一阶Rytov框架同时需要相位梯度和归一化振幅梯度；LSI仅直接给出相位差，原方法假设振幅均匀（振幅梯度为零），在样品离焦或厚度、散射、吸收导致振幅变化时产生模糊、对比度下降和衍射样伪影。</p><h4>核心方法</h4><p>在共路LSI中，625 nm红LED（FWHM 17 nm）经准直起偏后由旋转臂多角度照明；两块液晶偏振衍射光栅产生横向剪切，偏振分辨相机或旋转检偏器解调条纹相位与调制。ResNet以自然图像合成的“剪切振幅乘积→归一化振幅差分”训练，仅补缺失振幅项，反演仍用解析GODT。相位靶NA=0.75、M=20、72方向、剪切[-1.11,0.80] μm、离焦10 μm；神经元NA=1.45、M=100、180方向、剪切[0.86,-1.04] μm。仿真为180物波、60°锥形照明、2°步进、λ=0.5 μm、NA=1.33、剪切[6.6,-8]像素。</p>
+<h4>实验结果</h4><ul><li>仿真中，在|z|&gt;3 μm的离焦区，引入AI-GODT估计的振幅信息后，重建误差相对无振幅GODT平均降低54%。</li><li>相位靶实验重建中，正、负瓣的FWHM分别由2.93 μm降至2.07 μm、由2.65 μm降至1.99 μm，表明离焦条件下结构锐度提高。</li><li>原代海马神经元重建中，AI-GODT显著提升神经突起和细胞外基质的可见度，尤其在离焦层面并抑制衍射样伪影。</li><li>ResNet训练约15 min；对180个归一化振幅导数的推理约30 s。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>混合式流程只让网络估计不可直接测量的振幅项，而保留解析GODT反演，有利于维持物理一致性和可解释性；对其他共路剪切干涉或定量相位系统，可优先采用“只学习缺失输入”的约束式部署。</li><li>用自然图像合成振幅场可覆盖较多样貌，使固定剪切下的网络跨相位靶和生物样品泛化；工程部署时应锁定剪切向量，若光栅间距或放大倍率改变导致剪切变化，则需重训或引入剪切条件输入。</li><li>离焦越远，振幅梯度对衍射逆问题越关键；在LSI/层析系统装调中应保证焦面定位和多角度照明稳定，否则缺失振幅输入会转化为离焦模糊和伪影。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>与GODT一样依赖一阶Rytov近似，不处理多次散射，高散射厚样品的适用性受限。</li><li>相比相位-only GODT，无样品区域的噪声略增，作者认为网络估计振幅差分可能放大实验噪声。</li><li>分析判断：需预先知道剪切向量且每个剪切需单独训练；本文仅验证相位靶和原代神经元，未验证强吸收、强散射样品或量产/临床场景。</li></ul></article><article class="paper" id="paper-2611.34593" data-search="Tunable Terahertz Bandpass Filter based on the Photonic Emulation of a 2DEG Interferometer through the Geometric Phase of Light 基于光几何相位模拟二维电子气干涉仪的可调谐太赫兹带通滤波器 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>基于光几何相位模拟二维电子气干涉仪的可调谐太赫兹带通滤波器</h3><a class="original" href="https://arxiv.org/abs/2611.34593" target="_blank" rel="noopener noreferrer">Tunable Terahertz Bandpass Filter based on the Photonic Emulation of a 2DEG Interferometer through the Geometric Phase of Light ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-25（UTC）</p><p class="reason">读完可知道如何用腔内旋转波片在固定腔长下连续移动FP腔纵模，并掌握0.3 THz原理验证的精细度、线宽及器件损耗限制。</p>
+<h4>研究问题</h4><p>0.3 THz下一代无线通信需要紧凑、可连续调谐的带通滤波器进行信道选择；传统法布里–珀罗腔依赖镜间距或液晶电压调谐，受最大镜间距、驱动饱和等物理约束，且调谐时自由光谱范围会变化。作者希望用几何相位实现固定镜几何下的腔模连续控制。</p><h4>核心方法</h4><p>提出THz Spectral Drill腔：在由亚波长金属网镜构成的FP腔内插入几何相位器，即固定QWP1与可旋转QWP2，用Jones矩阵和圆偏振本征模推导出与2DEG Aharonov–Bohm干涉仪数学形式类似的透射式，旋转QWP2即施加Pancharatnam–Berry相位移动纵模。波片为3D打印TOPAS亚波长光栅，经PyMeep FDTD设计在0.3 THz附近，周期0.5 mm、高2.65 mm、占空比0.5；腔镜为C4对称圆孔金属网，设计R≈0.90@0.3 THz。实验采用约0.296 THz RTD连续波发射/接收，腔长约45 mm。</p>
+<h4>实验结果</h4><ul><li>固定镜位移并旋转QWP2时，腔的轴向模通过所施加的PB几何相位被连续移动，验证了固定腔长下的几何相位调谐。</li><li>对固定腔长下旋转QWP2测得的轴向模谱作Airy拟合，得到腔精细度F≈17、品质因子Q≈1.5×10³。</li><li>在腔长约45 mm、工作频率约0.296 THz下，对应FWHM共振线宽约200 MHz。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>用波片旋转引入几何相位调谐可保持固定镜几何与恒定FSR，适合需要恒定通道间隔的可调谐腔式滤波器，并可规避机械镜位移行程或液晶电压饱和限制。</li><li>腔内偏振态会随QWP2旋转而变化，因此腔镜需偏振无关；C4对称金属网便于定制反射率，但其周期决定高阶衍射起始频率，设计带通滤波器时应把工作带宽压在衍射频率以下。</li><li>3D打印波片的快慢轴差损和非理想相位响应会在调谐轨迹上造成强度起伏与轨迹弯曲；若迁移到实际信道选择，需要同步控制波片损耗/色散并改善腔对准以抑制高阶横模。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文明确报告实验偏差：存在由腔失配导致的高阶横模弱轨迹、沿轴向模的强度起伏（3D打印QWP快慢轴差损）以及轨迹轻微弯曲（波片相位响应偏离理想四分之一波延迟）。</li><li>属原理验证；原文未报告插入损耗、通道隔离度/误码率、调谐速度和长期稳定性等系统级指标，且约0.5 THz以上高阶衍射使仿真与实验偏离。</li></ul></article><article class="paper" id="paper-2611.33032" data-search="SHARPnP: Self-Supervised and Plug-and-Play Hyperspectral Super-Resolution from Real Noisy Unaligned Camera Measurements SHARPnP：面向真实含噪未对准相机测量的自监督即插即用高光谱超分辨 CNRS CNRS optical_design">
+<div class="paper-meta"><span class="pill">CNRS</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>SHARPnP：面向真实含噪未对准相机测量的自监督即插即用高光谱超分辨</h3><a class="original" href="https://arxiv.org/abs/2611.33032" target="_blank" rel="noopener noreferrer">SHARPnP: Self-Supervised and Plug-and-Play Hyperspectral Super-Resolution from Real Noisy Unaligned Camera Measurements ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-11-24（UTC）</p><p class="reason">可了解双相机RGB引导快照HSI在未对准、含噪、无干净参考时的自监督配准与PnP融合流程，以及辐射/几何校准对融合的定量影响。</p>
+<h4>研究问题</h4><p>低成本快照高光谱相机空间分辨率低且噪声大；引入RGB相机可补充可见光细节，但双相机存在随视场变化的配准误差和辐射响应差异，错误引导会产生伪边缘。监督融合依赖大量干净高分辨率HSI，且对噪声和新传感器泛化差，实际采集又缺少高分辨率真值。</p><h4>核心方法</h4><p>SHARPnP由融合感知配准与传感器感知PnP融合组成。配准端用可见光代理图与RGB图让预训练CrossRAFT估计稠密光流，并通过固定PnP融合模块回传跨视角重建损失微调；训练时采用相邻帧或重污染观测对做无高分辨率参考自监督。测试时拟合跨相机RGB增益/偏置并施加有界残差位移。融合端用半二次分裂交替求解含HSI保真、置信度加权RGB值/梯度引导和方向全变分的数据项，以及复用冻结RGB DRUNet的PnP去噪项；DRUNet按波长顺序每次处理三个波段。</p>
+<h4>实验结果</h4><ul><li>REAL基准4×干净输入：43.37 dB PSNR，优于最强监督基线UAFL的41.91 dB。</li><li>REAL 16×：32.36 dB与3.125° SAM，对比UAFL的31.89 dB与3.784°。</li><li>REAL 4×含LR-HSI高斯噪声σ=5/255与10/255：SHARPnP达39.33/37.25 dB，四项显示指标均优于同DRUNet的去噪后融合基线。</li><li>在原生RGB-HSI快照数据上，SHARPnP可重建全部51个VIS-NIR波段，而迁移的监督基线仅处理31波段VIS子集。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>双相机融合应先校准跨相机辐射响应并做残差几何对齐，再提高RGB引导强度；否则强引导会放大配准误差。消融中去除残差对齐在4/8/16×分别降2.09/6.59/1.50 dB，替换拟合辐射图降0.64/2.36/3.41 dB，且无残差校正时增强引导反降0.94 dB。</li><li>主收益并非只来自RGB细节：冻结DRUNet先验替换为恒等后PSNR由43.37降至41.83 dB；同一RGB去噪器按3波段分块可处理51波段，适合波段网格变化的多光谱系统复用成熟去噪模型。</li><li>缺少干净高分辨率参考时，可用相邻静止帧Noise2Noise或重污染对做自监督，但需保证场景静止与噪声独立假设；高分辨率清晰度不能替代定量真值，验证应结合低分辨率观测网格或受控靶标。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>原生双相机数据没有干净的HR HSI参考，高分辨率重建只能定性评估。</li><li>方法测试时需要迭代优化与配准/标定，尚未实现实时高光谱视频；NIR域超分辨能力有限，并需抑制可见光细节误注入NIR。</li></ul></article><article class="paper" id="paper-2611.33483" data-search="Statistical analysis of crossing beam speckle fields 交叉激光束散斑场的统计分析 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>交叉激光束散斑场的统计分析</h3><a class="original" href="https://arxiv.org/abs/2611.33483" target="_blank" rel="noopener noreferrer">Statistical analysis of crossing beam speckle fields ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-24（UTC）</p><p class="reason">读完可判断多束交叉散斑统计模型是否可用于评估偏振平滑方案的高强散斑密度及饱和SBS反射率趋势。</p>
+<h4>研究问题</h4><p>惯性约束聚变中随机相位板与偏振平滑形成的高强散斑会驱动受激布里渊散射等激光等离子体不稳定性，但已有统计理论多针对单束散斑；多束交叉时相对偏振与传播方向会改变散斑尺寸、数量和高强尾部，缺少可解析预测模型。</p><h4>核心方法</h4><p>把散斑定义为强度局部极大值的梯度上升流域，用强度曲率/Hessian定义有效尺寸，并以Kac-Rice公式求高阈值散斑数。对两束交叉光束叠加复矢量势，按偏振重叠α与交叉角γ导出强度PDF和有效二阶谱矩；再推广到四束棋盘偏振平滑及任意M束协方差/谱密度，并接入Rose饱和散斑SBS模型和电子密度响应。</p>
+<h4>实验结果</h4><ul><li>图4左把式(33)的渐近散斑丰度与蒙特卡洛比较：模拟采用200个实现、圆形平顶孔径含208个RPP相位元、f/6.7、波长351 nm。</li><li>四束棋盘偏振平滑的强度丰度尾部按u^(N/2+1)e^(−2u)缩放，而单束为u^(N/2)e^(−u)，因此相对平均强度，高强散斑数被显著压低。</li><li>在领先阶高阈值渐近近似下，四束饱和散斑的平均SBS反射率随束间交叉角γ增大单调下降。</li><li>任意多束时，交叉束对引入的干涉谱特征位置只由束传播方向决定，幅度由偏振重叠决定。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>若目标是降低饱和散斑对SBS反射率的贡献，可在四束焦斑重叠与孔径不干涉的约束内优先选择更大的束间交叉角；模型机理由是纵向散斑长度缩短并抬高局部饱和阈值。该判断依赖Rose饱和散斑模型和u_th≫1渐近。</li><li>圆平顶孔径的横向有效二阶谱矩约为k0²/(16f#²)，散斑尺度主要由F数和孔径形状决定；方案筛选时可用二阶谱矩快速估算散斑尺寸和高阈值丰度，再决定是否进行全波或蒙特卡洛模拟。</li><li>多束谱中的成对干涉峰位置由束方向决定、幅度由偏振重叠调制，改变束间角布局或偏振分配可移动/压低这些谱峰；NIF式角向间隙会在谱密度中对应出现间隙，而OMEGA束方向分布更均匀。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>模型依赖u→∞的高阈值渐近和u_th≫1；α→0过渡区需特殊处理，论文也指出上-下四束偏振构型在有限交叉角下无法直接套用两束结果，需更一般的交叉散斑计算。</li><li>分析判断：SBS部分采用Rose饱和散斑模型，作者承认其对SBS描述有限且假设增益系数g与γ无关；多束电子密度谱对NIF方孔径用圆孔径谱近似，外推到真实方孔与实验等离子体条件仍需验证。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>偏振相位调控在剪切层析与THz腔滤波中的工程窗口</h3><p>围绕偏振相位调控，两篇样本给出不同工程路线。2611.34059用两块偏振衍射光栅产生横向剪切，剪切向量约微米级；相位靶在NA=0.75、M=20、72方向、约10 μm离焦下测试，神经元用NA=1.45、M=100、180方向，且每个剪切需单独训练网络，因此优势依赖剪切向量标定和小剪切窗口。2611.34593把固定QWP1与可旋转QWP2置入约45 mm的FP腔，以0.3 THz附近3D打印亚波长光栅波片实现连续PB相位调谐，镜面为C4金属网，实验给出F≈17、Q≈1.5×10³、线宽约200 MHz；但超过约0.5 THz出现高阶衍射，且波片相位偏差与快慢轴差损会引入轨迹弯曲和强度起伏。推断：若目标是固定腔长、恒定FSR的信道调谐，应优先采用几何相位方案并把工作频带压在衍射截止以下；若用于层析，则应按实际NA和剪切锁定标定并单独验证离焦噪声。两者共同要求把偏振器件响应、腔或光路对准和先验参数纳入装调验收，而非只优化算法。</p><div class="sources"><a href="#paper-2611.34059">深度学习辅助振幅估计的梯度光衍射层析成像</a> · <a href="#paper-2611.34593">基于光几何相位模拟二维电子气干涉仪的可调谐太赫兹带通滤波器</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>

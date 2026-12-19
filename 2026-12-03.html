@@ -1,0 +1,134 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-12-03</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-12-03</h1><p class="lede">本期 3 篇，按阅读价值排序。</p><div class="metrics"><div><strong>3</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>结构光场正被用作可编程的介质响应变量</h3><p>当天三篇样本的共同观察是：光场不再只被当作功率可调的照明，而被作为相位、偏振、角动量或泵浦增益分布的可编程变量。随机激光用相位全息重排泵浦模场，手性纳米结构用CPL与涡旋切换散射通道，光镊则靠反向圆偏振高斯场功率与粒径改变平动—转动吸引子。这只是样本内推断，尚不能外推为全行业趋势，但提示设计时应把“场模式—介质响应”作为联合变量。</p><div class="sources"><a href="#paper-2612.05229">可重构光流控随机激光器的非线性光学处理</a> · <a href="#paper-2612.05694">结构光通过调控二向色散射反转光学活性</a> · <a href="#paper-2612.05549">相向传播高斯光束驱动椭球Mie粒子的平动–转动动力学</a></div></article><article class="trend"><h3>阈值、分岔与配准校准成为共同约束</h3><p>样本还共同显示响应强依赖阈值、分岔与配准/校准边界。随机激光受阈值和分钟级漂移影响，手性测量用NA=0.95并逐波长校准，约300 nm位移即可改变模式响应，光镊则在数mW窗口内从固定点转入极限环乃至混沌。由此推断，工程评估不能只看平均输出，应联合记录输入场、状态窗口和重复性；此结论仅基于当天样本。</p><div class="sources"><a href="#paper-2612.05229">可重构光流控随机激光器的非线性光学处理</a> · <a href="#paper-2612.05694">结构光通过调控二向色散射反转光学活性</a> · <a href="#paper-2612.05549">相向传播高斯光束驱动椭球Mie粒子的平动–转动动力学</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2612.05229">可重构光流控随机激光器的非线性光学处理</a><span>用相位全息把图像写入光流控随机激光器泵浦增益分布，借模式竞争作非线性层，仅训练线性读出完成图像分类。 </span></li><li><a href="#paper-2612.05694">结构光通过调控二向色散射反转光学活性</a><span>高NA紧聚焦结构光可翻转单个金纳米手性结构的消光二向色性符号，且反转来自散射通道而吸收手性不变。 </span></li><li><a href="#paper-2612.05549">相向传播高斯光束驱动椭球Mie粒子的平动–转动动力学</a><span>数值研究相向圆偏振高斯光束中椭球Mie粒子的平动–转动分岔；调功率或粒径可进入离轴极限环轨道旋转。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2612.05229" data-search="Nonlinear Optical Processing With Reconfigurable Optofluidic Random Lasers 可重构光流控随机激光器的非线性光学处理 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>可重构光流控随机激光器的非线性光学处理</h3><a class="original" href="https://arxiv.org/abs/2612.05229" target="_blank" rel="noopener noreferrer">Nonlinear Optical Processing With Reconfigurable Optofluidic Random Lasers ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-03（UTC）</p><p class="reason">可了解如何用SLM恒能量泵浦整形把随机激光模式竞争变成可测非线性特征，以及阈值、模式竞争噪声和分钟级漂移对系统设计的约束。</p>
+<h4>研究问题</h4><p>光学神经网络长于并行线性运算，却缺少易用、可编程的光学非线性；随机激光多模共享同一增益，模式竞争能否作为可预测的非线性计算层、并通过泵浦整形写入图像，是本文要回答的问题。</p><h4>核心方法</h4><p>用1030 nm、约500 ps、9 kHz被动调Q微芯片激光经SHG得到515 nm泵浦；2.5 mM罗丹明6G乙醇以1–5 μL/min流过PDMS蛇形微通道（3 mm长、约150层染料/壁结构）。SLM在固定条纹相位上叠加数据相位，经傅里叶透镜形成泵浦条纹；相位调制只重分布而不改变总泵浦能量。相机记录远场、光谱仪记录发射，仅训练线性读出。模型把泵浦-模式重叠当作固定随机权重，把脉冲模式竞争写成阈值乘softmax，稳态极限为带侧抑制的ReLU。</p>
+<h4>实验结果</h4><ul><li>在条纹泵浦下，积分光谱计数给出的阈值在基准测试前为F_th=13.2 μJ/mm²，测试后为12.6 μJ/mm²，说明该光流控随机激光器在测试期间保持可重复阈值。</li><li>在咖啡作物遥感场景的五折标准划分上，随机激光特征经同一线性读出达81.6%，原始输入为70.5%，提升11.1个百分点。</li><li>在KTH-TIPS十类材质纹理的十次随机划分上，相机记录的激光特征达88.0±2.2%，原始输入为61.0±3.8%，提升27.0个百分点。</li><li>在BreastMNIST官方划分上，激光加线性读出达82.7%，与ResNet-18的83.3%相当。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>相位全息编码把数据写入增益形状而保持总泵浦能量不变，可迁移到需要输入相关增益调制的激光泵浦或光束整形系统；适用前提是后端读出能容忍固定零级与像素损耗。</li><li>实测信号维度22/19/12和核长度3.5 μm（光谱）、9.7 μm（相机）可作为模式复用光学处理器的容量与输入相似尺度指标；设计时应测量重复间噪声，而不只看输出亮度。</li><li>单光谱带减去参考即可无训练权重分类，说明模式重分布携带类别信息；但光谱模式碰撞和积分光谱信息量限制使光谱单独特征低于原始输入，工程上宜保留空间远场/多模探测或先做模式分辨。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>响应存在分钟级漂移：同一输入两次呈现的差异可达图像间扩散的43–70%（光谱）和10–49%（相机图像）；两次平均可部分抑制漂移，但长期在线稳定性尚未解决。</li><li>全光读出绝对精度仍有限：KTH-TIPS仅35.9±3.5%（3.6倍随机），BreastMNIST为75.4±2.8%，仅略高于多数类73.1%；光谱单独特征低于原始输入，主结果仍依赖训练线性分类器。</li></ul></article><article class="paper" id="paper-2612.05694" data-search="Structured light reverses optical activity through control of dichroic scattering 结构光通过调控二向色散射反转光学活性 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>结构光通过调控二向色散射反转光学活性</h3><a class="original" href="https://arxiv.org/abs/2612.05694" target="_blank" rel="noopener noreferrer">Structured light reverses optical activity through control of dichroic scattering ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-03（UTC）</p><p class="reason">读完可了解高NA下自旋-轨道耦合场的表征、束-结构配准敏感度及结构光手性测量边界；若目标是激光光源、成像镜头或量产工艺，本文参考价值有限。</p>
+<h4>研究问题</h4><p>在分子与纳米结构圆二色性中，消光信号同时包含散射与吸收，二者可部分抵消；已有结构光手性研究多把二向色性视为单一量，未回答能否仅切换散射通道而保持吸收手性。论文考察同一固定手性纳米结构能否仅凭照明对称性改变而在宽波段反转表观光学活性。</p><h4>核心方法</h4><p>以C6对称、直径约600 nm的金纳米手里剑为对象，在NA=0.95透射式双物镜系统中用50 kHz PEM、Q-plate和可变相位延迟器切换CPL(σ,ℓ)=(±1,0)、反平行涡旋(±1,∓1)及平行涡旋(±1,±1)，压电扫描成图并在560–830 nm取谱；PEM/Q-plate/VPR逐波长校准，谱为每类3个结构平均。全波仿真按Richards–Wolf高NA聚焦计算，分离散射/吸收并做多极与电流干涉分析；轴向自旋通量在800 nm、NA=0.95空气、无样品条件下计算。</p>
+<h4>实验结果</h4><ul><li>中心配准下，CPL与反平行CPL-OV在560–830 nm的可分辨区间给出相反消光二向色性符号；平行CPL-OV中心响应近零。</li><li>全波仿真显示，对固定手性结构，CPL切换到反平行CPL-OV时中心散射二向色性反转，而吸收二向色性保持原符号，定位了表观消光反转的散射来源。</li><li>角动量分辨散射显示CPL对应m=±1、反平行涡旋m=0、平行涡旋m=±2，支持E1、A和E2模式的对称选择；平行态仍可有高阶散射但中心二向色性弱。</li><li>反平行涡旋照明在焦点中心产生反向轴向自旋通量，并被一圈反号通量包围；该中心反转与纵向场主导的对称分析一致。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>高NA结构光手性检测中，光学手性密度可能对两类照明保持同号，不能单独预测二向色性符号；应把聚焦场分解为横向/纵向分量并计算轴向自旋通量，作为散射反转的场级指标。适用于圆偏振涡旋、超手性场和偏振计量，但需保留矢量衍射模型。</li><li>模式选择依赖总角动量j=ℓ+σ和精确束-结构配准：平行涡旋在中心近零，位移约300 nm即恢复偶极响应。高NA结构光手性测量需亚百纳米级配准或逐点成图，否则符号与幅度易受对准误差污染。</li><li>宽带结构光涡旋测量应逐波长校准PEM、Q-plate和VPR，并将偏振态切换与扫描成图联合用于配准；迁移到其他几何或材料时，需要重新标定模式-波长映射并确认轴向通量符号与实测一致。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>透射测量同时包含散射和吸收，本文的散射/吸收符号分离来自全波仿真；作者明确需光热吸收与反射散射的通道分辨实验验证（E8）。</li><li>样品为C6对称金纳米手里剑（直径约600 nm），实测图取800 nm而仿真取700 nm，存在约100 nm光谱错位（E14、E16）；响应还对中心配准敏感（E7），对其他几何或材料的泛化未验证（此泛化判断为分析意见）。</li></ul></article><article class="paper" id="paper-2612.05549" data-search="Translational-rotational dynamics of spheroidal Mie particles driven by counter-propagating Gaussian beams 相向传播高斯光束驱动椭球Mie粒子的平动–转动动力学 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★☆☆☆</span></div>
+<h3>相向传播高斯光束驱动椭球Mie粒子的平动–转动动力学</h3><a class="original" href="https://arxiv.org/abs/2612.05549" target="_blank" rel="noopener noreferrer">Translational-rotational dynamics of spheroidal Mie particles driven by counter-propagating Gaussian beams ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-03（UTC）</p><p class="reason">可快速获得光镊中功率–粒径动态相图及离轴极限环窗口，但无激光器、镜头或量产光学设计内容。</p>
+<h4>研究问题</h4><p>研究在兩束相向传播、圆偏振、相干单色高斯光束中，椭球Mie粒子的平动–转动耦合动力学；特别是改变光束功率或粒子尺寸时，系统如何经由分岔进入离轴极限环吸引子，从而产生绕光轴轨道旋转。</p><h4>核心方法</h4><p>数值对象为介质椭球（ε=12、ρ=2000 kg/m³、az/ax=0.7），置于黏度4×10⁻⁷ Pa·s低真空介质中，采用λ=1.55 μm、w0=5λ/π的相向圆偏振高斯光束。光散射用扩展边界条件法求解，机械运动用Newton-Euler方程和LSODE积分；扫描光束功率与粒径，分析轨道半径、z/β稳定指标和轨道周期。</p>
+<h4>实验结果</h4><ul><li>对az=0.25 μm粒子，在P∈[1.8,2.5] mW时被捕获并稳定在x=0、y=0、z=0的固定点。</li><li>对az=0.25 μm粒子，在P∈[2.5,11] mW进入domain III，发生Hopf分岔并在x0y面绕光轴轨道旋转。</li><li>对az=0.45 μm粒子，在P=0.5 mW时出现固定点吸引子与极限环吸引子共存。</li><li>固定P=0.42 mW改变粒径时，纵向平衡位置可移到z=λ/4，即稳定在沿z传播的行波节点。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>光镊/悬浮粒子操控中，功率和粒径不是单调调参：az=0.25 μm时2.5–11 mW为绕轴轨道旋转窗口，11.5–20 mW进入混沌；若需稳定捕获或稳定绕轴运动，应按粒径分布联合设定功率窗口。</li><li>改变粒径会使纵向平衡移到z=λ/4行波节点，极限环也可在domain VI被破坏并产生黏性离轴漂移；实际样品粒径分散可能使不同粒子落在不同动态区间，测试需分选或做统计。</li><li>全波Mie散射与Newton/Euler动力学耦合流程可用于实验前扫描功率–粒径相图、评估光镊稳定性边界；但本文为理想化数值研究，迁移到实际系统前需复核光束像差、对准与黏度。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文仅为数值模拟，未给出实验验证；对象固定为ε=12、ρ=2000 kg/m³、az/ax=0.7的椭球和低真空黏度，光束为理想相向圆偏振高斯光束。</li><li>分析判断：未评估实际光束对准误差、波前像差、粒径分布、温度/热效应和闭环控制，因此不能直接作为整机光镊参数。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>结构光调控介质响应的三条路线：增益整形、手性散射与光镊分岔</h3><p>围绕结构光场调控介质响应的共同线索，三条路线的可控量、器件与测试窗口差异明显。随机激光路线以SLM相位全息在固定总泵浦能量下重排增益，配合Rh6G微流道和微芯片脉冲泵浦，靠阈值与多模竞争形成特征，需用两次平均抑制分钟级漂移并保留模式/空间读出。手性路线以NA=0.95双物镜、50 kHz PEM、Q-plate和VPR逐波长校准，在560–830 nm比较CPL与反平行涡旋，散射二向色性可反转而吸收符号由仿真判定保持，但约300 nm配准误差即改变响应，实测与仿真还存在约100 nm谱位错。光镊路线则用1.55 μm反向圆偏振高斯束和Mie—Newton/Euler数值模型扫描功率—粒径相图，0.25 μm椭球在约1.8–2.5 mW稳定捕获、2.5–11 mW绕轴旋转、更高功率进入混沌，尚无实验验证。工程上（推断）应先做场—结构联合标定和窗口扫描：随机激光保留多模探测与重复平均，手性测量需亚百纳米配准并分离吸收/散射通道，光镊需分选粒径并为稳定或旋转目标留功率裕量。</p><div class="sources"><a href="#paper-2612.05229">可重构光流控随机激光器的非线性光学处理</a> · <a href="#paper-2612.05694">结构光通过调控二向色散射反转光学活性</a> · <a href="#paper-2612.05549">相向传播高斯光束驱动椭球Mie粒子的平动–转动动力学</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>

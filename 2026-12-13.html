@@ -1,0 +1,134 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-12-13</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-12-13</h1><p class="lede">本期 3 篇，按阅读价值排序。</p><div class="metrics"><div><strong>3</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>样本中的集成光子设计以数值仿真为主，实测与工艺公差仍缺位</h3><p>这是基于当天3篇样本的观察与推断，不能外推为全行业趋势：三篇均属集成光子器件或链路设计，主要依赖三维FDTD或仿真测试链路，未提供流片实测的插入损耗、热光调谐功耗、线宽/侧壁粗糙度影响及热稳定性数据，工程化前仍需补齐公差与实验验证。</p><div class="sources"><a href="#paper-2612.20671">面向显微图像的在片抗干扰光子卷积处理器</a> · <a href="#paper-2612.20460">反绝热（Counter-Diabatic）波导弯曲</a> · <a href="#paper-2612.20508">基于高阶驻点的多模波导冻结模式设计与分析</a></div></article><article class="trend"><h3>用局部自由度替代全局重优化，降低校准与设计复杂度</h3><p>基于当天样本的推断：三篇都在尝试用少量局部可调或几何自由度处理复杂耦合问题。MRR补偿只调N个系数而非重训N²个权重，反绝热位移用闭式规则避免FDTD逆向优化，单刻蚀非对称光栅则以错位/双周期构造高阶驻点；其共同价值是降低校准或迭代成本，但均需进一步验证制造公差与鲁棒性。</p><div class="sources"><a href="#paper-2612.20671">面向显微图像的在片抗干扰光子卷积处理器</a> · <a href="#paper-2612.20460">反绝热（Counter-Diabatic）波导弯曲</a> · <a href="#paper-2612.20508">基于高阶驻点的多模波导冻结模式设计与分析</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2612.20671">面向显微图像的在片抗干扰光子卷积处理器</a><span>用可学习MRR干扰补偿器在固定光子卷积前重加权输入；仿真中BloodMNIST在sCMOS增益不均和照度不均下准确率分别从69.75%/64.95%提至91.26%/90.38%。 </span></li><li><a href="#paper-2612.20460">反绝热（Counter-Diabatic）波导弯曲</a><span>利用随曲率变化的横向位移抵消弯曲中的模式非绝热耦合，无需数值优化；SOI双模90°弯曲仿真实现低串扰与低附加损耗。 </span></li><li><a href="#paper-2612.20508">基于高阶驻点的多模波导冻结模式设计与分析</a><span>单刻蚀SOI多模波导以非对称侧壁光栅实现三阶/四阶驻点，并在有限DBE腔中用3D-FDTD验证近N^5的Q增长（纯仿真）。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2612.20671" data-search="On-chip anti-interference photonic convolution processor for microscopy images 面向显微图像的在片抗干扰光子卷积处理器 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>面向显微图像的在片抗干扰光子卷积处理器</h3><a class="original" href="https://arxiv.org/abs/2612.20671" target="_blank" rel="noopener noreferrer">On-chip anti-interference photonic convolution processor for microscopy images ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-13（UTC）</p><p class="reason">可快速了解用少量MRR可调系数替代整层卷积重训练的抗干扰思路，以及其仿真边界和关键指标。</p>
+<h4>研究问题</h4><p>现有片上光子卷积处理器多按干净图像设计，但实际显微图像受sCMOS像素增益不均和照度不均等干扰，干扰会经光学卷积层传播并降低特征图质量与分类准确率；若重训练整个光子卷积网络，需协调调谐大量光学权重，带来控制、校准和功耗负担。论文要问：能否在不动预训练卷积核与电子分类器的前提下，用少量可调光学系数恢复抗干扰分类性能？</p><h4>核心方法</h4><p>在MRR基光子卷积层前加入可学习干扰补偿器（LIC）。3×3 patch展平为9元素向量并按9个WDM波长并行编码；9个LIC MRR以通端口透射率编码非负系数c_i∈[0,1]，逐元素重加权后送入4个带符号3×3卷积核的MRR权重库，探测器求和完成y=W(c⊙x)。两阶段训练：干净输入下令LIC=1，预训练卷积核与电子分类器30 epoch；冻结二者后，仅用受干扰输入优化9个LIC系数30 epoch。仿真链路含激光器阵列、MZI调制器、AWG和示波器，假设每通道1 Gbaud；sCMOS增益因子在[1,1.3]均匀采样，照度掩模为缩放到[1,1.4]的3×3高斯。在BloodMNIST上评估。</p>
+<h4>实验结果</h4><ul><li>Task 1（sCMOS增益不均）中，加LIC后分类准确率为91.26%，较无补偿高21.51个百分点。</li><li>Task 1中，四个展示特征图相对干净参考的平均MSE由9.35×10⁻³降至2.06×10⁻³。</li><li>Task 2（照度不均）中，加LIC后分类准确率为90.38%，无补偿为64.95%，提升25.43个百分点。</li><li>Task 2全部3421张测试图像上，原始特征MSE由4.53×10⁻³降至2.19×10⁻³。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>用通端口MRR实现输入通道重加权，本质是把抗干扰校正放在固定权重卷积之前，只调N个（而非N²个）系数；对需要频繁适配传感器增益或照度漂移的片上光处理链路，可降低权重调谐与校准复杂度，前提是失真主要可表示为逐通道乘性缩放。</li><li>LIC系数限定在[0,1]且由通端口透射编码，只能衰减不能放大；对增益&gt;1的像素补偿需依赖相对归一化，可能牺牲弱信号通道SNR。工程上需同时评估归一化策略、插入损耗与探测噪声预算。</li><li>论文的准确率提升来自仿真中分别针对两种已知干扰模型训练LIC；迁移到真实显微系统时，应先用实测sCMOS PRNU/平场标定生成失真样本，并验证混合干扰与未知干扰泛化，同时实测MRR热光调谐功耗、波长漂移和通道串扰。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>全文结果为数值仿真：卷积过程用仿真测试链路验证，MRR谱由TMM计算；未给出流片或实测的插入损耗、热光调谐功耗、波长稳定性、通道串扰及误码数据。</li><li>LIC需针对每种干扰分别进行第二阶段训练，且系数为[0,1]非负透射；论文未验证同一组系数对混合干扰、未知干扰或更宽动态范围的泛化。</li></ul></article><article class="paper" id="paper-2612.20460" data-search="Counter-Diabatic Waveguide Bends 反绝热（Counter-Diabatic）波导弯曲 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>反绝热（Counter-Diabatic）波导弯曲</h3><a class="original" href="https://arxiv.org/abs/2612.20460" target="_blank" rel="noopener noreferrer">Counter-Diabatic Waveguide Bends ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-13（UTC）</p><p class="reason">可快速掌握一种闭式双模弯曲补偿规则，以及它相对FDTD逆向设计在4–5 μm有效半径下的损耗/串扰取舍；仅做自由空间或激光器的工程师可略读。</p>
+<h4>研究问题</h4><p>在模分复用片上光互连中，紧凑多模弯曲会因曲率变化激发相邻模式，造成附加损耗与模间串扰；现有自由曲线或样条逆向设计依赖三维FDTD闭环优化，半径、宽度或模式数改变时需重新优化，且物理可解释性较弱。</p><h4>核心方法</h4><p>将弯曲波导沿参考路径展开为局部模式，在耦合模方程中同时保留曲率变化项与横向平移项；利用对称截面中两模式宇称相反，使平移耦合抵消曲率耦合，得到 dc/ds=-ρ(κ)dκ/ds、c(κ)=-∫ρdκ，其中 ρ=G10^κ/G10^c 由局部模式导数直接求得，不做数值优化。标量近轴近似给出 ρ≈1/(β0-β1)^2，圆弯突变极限恢复结区横向偏移。对0.90 μm宽SOI硅线，用10 nm网格全矢量有限差分模式求解器计算局部模，并以3D FDTD在1500–1600 nm的41个波长上验证Euler与sin²参考弯曲。</p>
+<h4>实验结果</h4><ul><li>在R_eff=5 μm方案的1500–1600 nm全波段，Euler+CD弯曲的模间串扰低于-41.4 dB，较未加CD位移的Euler弯曲低15 dB。</li><li>同一5 μm半径Euler+CD方案中，TE0与TE1模式的附加损耗分别低于0.001 dB和0.012 dB（3D FDTD仿真）。</li><li>将有效半径缩至4 μm后，Euler+CD与sin²+CD在1550 nm的串扰分别为-36.8 dB和-38.4 dB。</li><li>R_eff=4 μm时，Euler+CD与sin²+CD的TE1模在1550 nm附加损耗分别为0.054 dB和0.060 dB。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>CD位移只依赖局部弯曲模的传播常数差和模式导数，可在版图阶段离线算出轮廓，避免把3D FDTD优化嵌入设计循环；适用于固定双模且位移远小于波导宽度的紧凑弯曲快速迭代。</li><li>Euler弯曲的低串扰可能来自单波长附近的干涉极小值，工程评价应在目标带宽内做多波长扫描；CD位移的价值在于提高宽带一致性，而非只优化中心波长。</li><li>当半径压缩到4 μm时，弱导TE2模式成为TE1损耗瓶颈；设计双模器件时应把邻近高阶模纳入模式求解或后验筛选，不能仅凭两模CD规则保证TE1低损。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>全部结果来自三维FDTD仿真，未见流片、实测或宽度偏差、侧壁粗糙度等工艺公差分析。</li><li>规则对双模弯曲严格成立，单个位移只抵消一个模式对的耦合；4 μm半径下TE1损耗受TE2散射限制，且TE1损耗约为PSO优化方案的两倍，TE0损耗较低。</li></ul></article><article class="paper" id="paper-2612.20508" data-search="Design and analysis of frozen regimes in multimode waveguides based on high order stationary points 基于高阶驻点的多模波导冻结模式设计与分析 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>基于高阶驻点的多模波导冻结模式设计与分析</h3><a class="original" href="https://arxiv.org/abs/2612.20508" target="_blank" rel="noopener noreferrer">Design and analysis of frozen regimes in multimode waveguides based on high order stationary points ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-13（UTC）</p><p class="reason">可快速了解如何用单刻蚀SOI多模波导和错位/双周期侧壁光栅实现DBE/SIP，以及有限腔Q scaling的数值验证，适合评估能否迁移到集成慢光或低阈值激光腔。</p>
+<h4>研究问题</h4><p>高阶驻点（DBE/SIP）可带来强场增强、极低激光阈值和增强光物质作用，但已有实现多依赖多波导耦合阵列，层间对准和加工复杂度高、对扰动敏感。论文要解决：能否在标准单刻蚀SOI的单个多模硅波导中，用非对称光栅系统设计三阶/四阶SP，并在有限长腔中验证高阶色散特征。</p><h4>核心方法</h4><p>在220 nm单刻蚀SOI上只用一条多模硅波导和侧壁光栅：DBE需四个互作用模，左右相同光栅纵向错位S以破坏镜面对称；SIP需三模，左右采用不同周期与栅尺寸破坏横向对称并促成模间耦合，超胞周期取两周期最小公倍数。先在1550 nm附近用等效直波导估算模式折射率与相位匹配，再做3D-FDTD色散优化；对带边分别拟合四阶/三阶多项式判定M=4/M=3。有限腔采用渐变输入端口，并按时域场衰减提取Q。</p>
+<h4>实验结果</h4><ul><li>3D-FDTD得到的Bloch色散在f≈195 THz处出现清晰DBE；对带边拟合后判定色散由M=4主导，形成四阶EP简并。</li><li>SIP设计在f≈197 THz处出现清晰SIP；拟合显示三次项主导，色散由M=3主导，形成三阶EP简并。</li><li>有限长DBE腔在≈194.4 THz以上进入带隙，反射稳定在约70%，透射趋于零；近DBE处出现窄透射峰和对应反射凹口。</li><li>对有限长DBE腔，m=1共振在N≥40时Q因子按N^α增长，α≈4.55，接近DBE理论N^5标度。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>在SOI集成慢光或低阈值激光腔中，可用单条多模波导的等效宽度和光栅周期/错位替代多波导间隙耦合，从而规避间隙变化引起的模式折射率漂移；但SP本身对微扰敏感，迁移前仍需做线宽、周期和错位的公差扫描。</li><li>有限长高阶EP腔的验证应把渐变端口、超胞数N和仿真网格一起做收敛检查：原文的网格差异可在DBE附近造成可观测频移，而Q scaling和带隙反射/透射谱都依赖端口与N的选取。</li><li>该方案目前只能作为集成慢光/激光腔的数值设计起点，不能直接外推为实测Q或激光阈值；工程化前需补充传播损耗、制造公差统计和热/非线性效应预算。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>全文为3D-FDTD建模与数值分析，未见流片、实测传输/Q或激光阈值结果。</li><li>未给出定量的制造公差窗口和损耗评估；作者同时指出高阶SP参数空间更大，尺寸优化计算量显著增加。</li><li>高阶EP对微扰敏感，而论文的“ fabrication-friendly”主要基于单刻蚀工艺和几何设计，尚需实验验证。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>集成光子器件的通道/模式耦合调控：MRR、反绝热弯曲与高阶驻点的工程取舍</h3><p>三条路线都在集成光子平台上调控通道或模式耦合，但工程边界不同。2612.20671用9个WDM-MRR透射系数逐通道重加权，卷积核固定，只调N个而非N²个MRR，适合增益/照度漂移的在线适配；验证为BloodMNIST仿真链路（1 Gbaud/通道、增益[1,1.3]、照度掩模[1,1.4]），未给插损、热调谐功耗及混合干扰泛化。2612.20460对0.90 μm SOI双模弯曲加曲率相关CD位移，解析抵消TE0/TE1耦合；1500–1600 nm、41波长3D FDTD中，5 μm半径串扰低于-41.4 dB，适合固定宽带紧凑弯曲，但规则仅严格适用双模，4 μm时TE2散射限制TE1损耗。2612.20508在220 nm单刻蚀SOI多模波导中用错位/双周期侧壁光栅构造三/四阶驻点，有限腔Q按N^4.55增长，适合慢光/低阈值腔探索，但高阶EP对周期、错位和网格敏感且无实测。推断性建议：可重构链路先做MRR热/损耗预算；固定互连优先CD弯曲并扫描宽/半径公差；慢光腔流片前需补线宽、周期、粗糙度公差与损耗统计。</p><div class="sources"><a href="#paper-2612.20671">面向显微图像的在片抗干扰光子卷积处理器</a> · <a href="#paper-2612.20460">反绝热（Counter-Diabatic）波导弯曲</a> · <a href="#paper-2612.20508">基于高阶驻点的多模波导冻结模式设计与分析</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>
