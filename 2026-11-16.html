@@ -1,0 +1,166 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-11-16</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-11-16</h1><p class="lede">本期 7 篇，按阅读价值排序。</p><div class="metrics"><div><strong>7</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>1</strong>待重试</div></div><aside class="notice">本期部分任务未完成，错误和待重试论文已保留；以下仅展示已完成的全文解读。</aside><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>受限资源下的计算与架构设计：分区、参数和位宽约束</h3><p>基于当天样本的观察：三类工作都显式处理资源约束——相位解缠用分区换内存但需归并规则，相干光网络用蝶形拓扑减少可调参数，三值FDTD用两比特符号替代乘法器。它们表明受限条件下不能只优化单一指标，还需同时校验一致性、可达性或噪声底，否则节省的资源会转化为误差。此结论仅来自本组样本，不外推行业趋势。</p><div class="sources"><a href="#paper-2611.33194">相位解缠中的分区与归并：方法与证据的系统综述</a> · <a href="#paper-2611.20390">相干光学神经网络中参数高效幺正变换的架构原则</a> · <a href="#paper-2611.20329">三值FDTD方法用于非线性光学：无乘法器求解器上的三次谐波产生</a></div></article><article class="trend"><h3>平面集成光子结构以层间/宇称工程规避悬空膜</h3><p>基于当天样本的观察：双Si3N4夹SiO2间隙方案与宇称恢复层方案均不依赖悬空波导或复杂声子晶体，而通过附加层调整光场重叠或辐射源宇称。代价是关键尺寸压缩到百纳米或数十纳米级，对厚度与间隙均匀性高度敏感；两者目前均为数值/FEM验证，尚缺实验损耗和工艺偏差数据。此为样本内推断，不代表全行业成熟度。</p><div class="sources"><a href="#paper-2611.21082">平面波导中亚波长光声限制以增强布里渊增益</a> · <a href="#paper-2611.20928">垂直非对称光子晶格中通过辐射源宇称恢复偶然连续域束缚态</a></div></article><article class="trend"><h3>测量与质量评估需分离条件效应和真实信号</h3><p>基于当天样本的观察：相位解缠的重包络残差只检验一致性，脉冲场MOKE受Faraday背景、光热与脉冲历史影响，HDR质量指标受观看距离和显示亮度影响。三者都提示，单一参考或总体指标可能掩盖条件依赖，工程验收应设计差分或分层测试。该判断仅针对本日样本，不能断言普遍规律。</p><div class="sources"><a href="#paper-2611.33194">相位解缠中的分区与归并：方法与证据的系统综述</a> · <a href="#paper-2611.20697">Fe2Mo3O8中脉冲场诱导变磁相变驱动的超越磁化标度的非常规磁光克尔效应</a> · <a href="#paper-2611.20226">跨观看条件的流媒体：观看距离与显示亮度对视频质量的影响</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2611.33194">相位解缠中的分区与归并：方法与证据的系统综述</a><span>149 篇分块相位解缠研究的系统综述：切分与归并是两项独立决策，整数 2π 偏移决定结果是否保持一致性。 </span></li><li><a href="#paper-2611.21082">平面波导中亚波长光声限制以增强布里渊增益</a><span>双层Si3N4夹140 nm SiO2间隙，将杂化TM光模与18 GHz声模共同限制，数值布里渊增益达5 W^-1m^-1。 </span></li><li><a href="#paper-2611.20928">垂直非对称光子晶格中通过辐射源宇称恢复偶然连续域束缚态</a><span>用耦合模宇称分解解释垂直不对称平板光子晶格中偶然BIC的消失，并以单层PRL在FEM中恢复TE0/TE1高Q。 </span></li><li><a href="#paper-2611.20390">相干光学神经网络中参数高效幺正变换的架构原则</a><span>提出PSBS-蝶形相干光神经网络架构，在受限参数下降低矩阵重构误差并提升Fashion-MNIST分类稳定性。 </span></li><li><a href="#paper-2611.20697">Fe2Mo3O8中脉冲场诱导变磁相变驱动的超越磁化标度的非常规磁光克尔效应</a><span>将1550 nm全光纤Sagnac脉冲场MOKE扩展至60 T、1.4 K，在Fe2Mo3O8变磁相变边界观察到不随体磁化标度的巨大非单调克尔瞬态。 </span></li><li><a href="#paper-2611.20329">三值FDTD方法用于非线性光学：无乘法器求解器上的三次谐波产生</a><span>用{-1,0,+1}两比特场量的FDTD在无乘法器FPGA上定量复现χ(3)三次谐波，转换效率误差≤1.4%。 </span></li><li><a href="#paper-2611.20226">跨观看条件的流媒体：观看距离与显示亮度对视频质量的影响</a><span>HDR-VDC主观数据集显示：观看距离和显示亮度显著改变压缩/上采样失真的可见度；现有质量指标需经显示LUT、PU21和PPS适配，且并非都有效。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2611.33194" data-search="Partitioning and Merging in Phase Unwrapping: A Systematic Review of Methods and Evidence 相位解缠中的分区与归并：方法与证据的系统综述 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>相位解缠中的分区与归并：方法与证据的系统综述</h3><a class="original" href="https://arxiv.org/abs/2611.33194" target="_blank" rel="noopener noreferrer">Partitioning and Merging in Phase Unwrapping: A Systematic Review of Methods and Evidence ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-16（UTC）</p><p class="reason">读完能获得分区与归并的两项独立决策清单、四类归并机制及其一致性后果，并知道为何多数已发表对比无法证明分区本身带来收益，可直接用于设计拼接流程与制定测试/报告规范。</p>
+<h4>研究问题</h4><p>大尺寸干涉图、条纹投影与子孔径拼接图常需切成单元分别解缠再拼合；当局部解保持一致时，各单元仅确定到未知的整数个 2π 周期，正确单元也可能整体错若干周期。分区方式与归并规则如何选直接影响逐像素一致性、内存与精度，但此前缺少跨模态系统梳理，且多数实验同时改动两项决策，难以判断收益来自哪一步。</p><h4>核心方法</h4><p>按 PRISMA 2020 检索 OpenAlex、IEEE Xplore、Web of Science 与 Scopus（2026-10-01），得 1800 条记录，去重、筛题名摘要并追加一代引文追踪，阅读 298 篇全文后纳入 149 项研究（1987–2026，以二维为主）。将每项研究编码为两个决策：单元构建（固定瓦片、自适应瓦片、数据驱动区域、采集强加的子孔径/切片/场景）与归并（局部解缠后拼装、无跳变区每区一整数、求解中保一致、外部参考或拒绝合并），归为 17 个分组、4 大类；同时统计真值、同解算器整体对分块对比（43 项）与归并变量取值。</p>
+<h4>实验结果</h4><ul><li>纳入 149 项研究（1987–2026）；SAR/声呐 64 项最多，其次光学与干涉 42 项、轮廓与结构光 16 项，仅 6 项为三维。</li><li>归并报告普遍缺失：分组 G17 的 12 项研究只描述分区而不描述归并或转引他处；全语料中 17 项未说明归并调整什么量、25 项未说明如何求得。</li><li>重包络残差只检验一致性而非周期数正确：作者统计称 Wang et al. (2004) 在仿真重包络后有 2.6% 的像素不同。</li><li>分区可显著降内存：引用 Yu et al. (2017) 在 3000×3000 图像上将峰值内存从整体求解的 7600.67 MB 降到 68.80 MB；其他统计包括 120000×9274 场景在 8 核上 17 min 14 s 完成（整体最小费用流估算需超过 250 GB）。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>若下游要求解缠结果与实测包裹相位逐像素一致（例如做重包络残差自检、或与未解缠数据混合），应保持局部解缠一致并用整数个 2π 偏移归并；连续最小二乘局部解加实数偏移只最小化拟合残差，不再保证一致性，必须另行论证。光学子孔径拼接的工程对应做法是每子孔径拟合 Zernike（如 36 项）、并在重叠区对参考子孔径估计并去除 piston、两方向 tilt 与 defocus，而不是简单加常数。</li><li>评估分块解缠方案时应在固定局部解算器与归并规则的前提下分别改动分区与归并做对照（现有对比仅极少数这样做），并分段报告分区构建、局部求解与归并的耗时——自适应四叉树的分区构建本身可占总时间约四分之一；同时报告去除公共常数后的精度指标，否则无法定位收益或损失来自哪一步。</li><li>按残差点做自适应细分并不必然优于规则网格：作者预印本在 198 个输入上显示自适应分区比规则网格慢 23–58%（运行时间比中位数），并在两幅剪切场测试图上把 Sπ 从规则网格的 100% 拉低到 0%。在内存允许时，规则网格配合按重叠匹配可靠度排序的生成树归并（Towers 型最小生成树）是更稳妥的默认方案；只有需要抑制误差沿路径扩散或内存受限时才值得引入自适应分区。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>综述明确声明未重跑或复现任何方法，也未合算任何精度或运行时间数值（因为数据、对照对象与评分口径不同）；所引结果只能说明原文如何表述，不等于结果正确，且 12/149 项研究完全不报告归并规则，构成本身证据缺口。</li><li>检索仅用英文题名与摘要、引文追踪只在 OpenAlex 做一代且 136 条无摘要记录仅按题名筛选，三维方法词表缺失可能低估 3D 研究；第二作者仅独立复核 1/5 抽样；作者自己的两篇预印本也在语料内。综述未注册、无资助，ground truth 与整体对分块的编码规则在阅读后细化。</li><li>对激光/光学设计工程师的直接可迁移性有限：本综述面向相位解缠算法，不提供镜头/光机参数、激光源指标或镀膜与装调数据；对光学计量的价值在于拼接与解缠流程的机制选择和评价规范，具体精度仍须按本机台的视场、采样、噪声与硬件条件复测。</li></ul></article><article class="paper" id="paper-2611.21082" data-search="Subwavelength confinement of optical and acoustic waves for enhancing Brillouin gain in a planar waveguide structure 平面波导中亚波长光声限制以增强布里渊增益 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>平面波导中亚波长光声限制以增强布里渊增益</h3><a class="original" href="https://arxiv.org/abs/2611.21082" target="_blank" rel="noopener noreferrer">Subwavelength confinement of optical and acoustic waves for enhancing Brillouin gain in a planar waveguide structure ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-16（UTC）</p><p class="reason">给出双Si3N4层/SiO2间隙的完整几何参数、模场条件与有限元计算流程，可快速判断是否值得移植到低阈值集成布里渊激光器设计。</p>
+<h4>研究问题</h4><p>如何在平面集成波导中同时将光学与高频声学模式限制在同一亚波长体积，提高二者重叠积分和布里渊增益，同时避免悬空膜或复杂声子晶体带来的制造难度？</p><h4>核心方法</h4><p>提出两层高折射率材料夹纳米间隙的平面波导：选择 n2&lt;n_eff&lt;n1 使两 TM 倏逝波在间隙叠加形成杂化光模，同时满足 vL,2&lt;vm&lt;vL,1 将纵向声模限制在同一 SiO2 间隙。以双 Si3N4 层/SiO2 体系为例，用有限元求解全矢量声学方程并采用完美匹配层、光弹弱应力形式和边界运动项，扫描间隙 d 优化光声重叠，目标是不悬空、不引入复杂声子晶体结构。</p>
+<h4>实验结果</h4><ul><li>λ=1550 nm 时得到强限制于 SiO2 间隙的杂化 TM 光模，有效折射率 n_eff=1.659。</li><li>最佳间隙 d=140 nm；对应声模频率约18.13 GHz、机械品质因子 Q_m≈400。</li><li>典型几何为 Si3N4 层厚 t=350 nm、宽 w=2100 nm，两层间隙 d=140 nm，SiO2 包层厚约7 μm。</li><li>表2列出本结构布里渊增益5 W^-1m^-1、声频18.13 GHz、增益线宽46 MHz；对比表中既有 Si3N4 波导为0.1–1.2 W^-1m^-1。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>最佳间隙源于光学场随 d 减小而增强、而声模在 d&lt;λ_m,⊥/2 时限制变弱的竞争；工艺窗口中应把间隙宽度及其均匀性列为高敏感参数，而非只控制层厚和线宽。</li><li>选材可按“先同时满足折射率与纵波声速夹持条件，再比较光弹系数”的顺序筛选；该双夹层思路可迁移到其他平面介质平台，但需重新计算模场和边界运动项贡献。</li><li>该方案无需悬空波导或复杂声子晶体，且使用350 nm级 Si3N4 层而非超薄波导；若平台已有牺牲层/键合间隙工艺，可优先评估其流片可行性，否则140 nm间隙的闭合与均匀性可能成为瓶颈。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文明确为数值工作（demonstrated numerically），未给出实验制备、传输损耗、泵浦阈值或激光线宽实测。</li><li>分析者判断：增益与 Q_m 基于表1的理想材料参数和矩形几何，未给侧壁粗糙度、间隙偏差、薄膜应力或材料各向异性对增益与损耗的敏感度。</li></ul></article><article class="paper" id="paper-2611.20928" data-search="Recovery of accidental bound states in the continuum in vertically asymmetric photonic lattices through radiation-source parity restoration 垂直非对称光子晶格中通过辐射源宇称恢复偶然连续域束缚态 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>垂直非对称光子晶格中通过辐射源宇称恢复偶然连续域束缚态</h3><a class="original" href="https://arxiv.org/abs/2611.20928" target="_blank" rel="noopener noreferrer">Recovery of accidental bound states in the continuum in vertically asymmetric photonic lattices through radiation-source parity restoration ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-16（UTC）</p><p class="reason">可快速掌握无需悬空膜的衬底支撑BIC设计规则、PRL厚度解析思路、FEM验证量级与厚度公差，适合高Q光栅/激光腔设计参考。</p>
+<h4>研究问题</h4><p>垂直非对称的衬底支撑平板光子晶格中，偶然BIC通常退化为有限Q泄漏模；几何垂直镜像对称是否必要、物理机制以及如何在不制作悬空膜时恢复BIC尚不明确。</p><h4>核心方法</h4><p>将标量波方程与Kazarinov–Henry双波耦合模结合，把漏模辐射重叠积分Σ分解为偶/奇宇称实部，指出需Σe=Σo=0；在光栅上引入厚度h、介电常数εp的均匀宇称恢复层（PRL），用四层波导边界条件推得hp解析式，并在COMSOL本征频率求解器中做2D xz、Floquet+PML全波验证（弱调制TE0/TE1、Γ点合并BIC及强调制Si/SiN BDG）。</p>
+<h4>实验结果</h4><ul><li>垂直非对称平板中偶/奇宇称辐射重叠通常同时存在且不能同时归零，因此真偶然BIC无法形成，漏模保持有限辐射Q。</li><li>在解析PRL厚度下，FEM辐射Q对TE0/TE1分别达到3×10^11与8×10^10。</li><li>强调制Si/SiN BDG中，引入SiN PRL（h/Λ=0.04515）后在kx/K=±0.02恢复一对偶然BIC。</li><li>在λ=1550 nm、Λ=669 nm时，SiN PRL最优厚度30.2 nm附近的±3.4 nm与±0.34 nm被换算为厚度公差。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>对衬底支撑的BIC光栅，PRL只增加一个厚度自由度即可把辐射源拉回确定宇称，适合替代悬空膜；但强调制时解析hp失准，应先用解析定位再用FEM扫描。</li><li>PRL使光栅层内导模上下看到相同有效介质，但层外场仍上下不同；若应用依赖表面倏逝场（如传感）或上下不对称耦合，不能仅凭层内宇称恢复推断整体性能。</li><li>30.2 nm量级PRL上的±0.34 nm窗口对镀膜/刻蚀厚度控制要求较高；可先做角分辨反射/透射厚度扫描，以线宽变窄作为实验验证信号，再评估材料吸收与散射上限。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>全部结果为耦模解析与2D FEM，无实验样品或实测Q；文中的高Q是理想无损结构的辐射Q，实际受材料吸收、结构偏差和散射限制。</li><li>解析模型针对弱调制、近Bragg的1D平板光栅；强调制Si/SiN结构需用FEM重定厚度，2D晶格扩展尚未演示。</li></ul></article><article class="paper" id="paper-2611.20390" data-search="Architectural Principles for Parameter-Efficient Unitary Transformations in Coherent Optical Neural Networks 相干光学神经网络中参数高效幺正变换的架构原则 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>相干光学神经网络中参数高效幺正变换的架构原则</h3><a class="original" href="https://arxiv.org/abs/2611.20390" target="_blank" rel="noopener noreferrer">Architectural Principles for Parameter-Efficient Unitary Transformations in Coherent Optical Neural Networks ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-16（UTC）</p><p class="reason">读完可用图论指标判断MZI网格/蝶形网络在参数受限下的可达性与均匀性，并了解波导交叉开销这一落地瓶颈。</p>
+<h4>研究问题</h4><p>相干光学神经网络用干涉网格实现线性变换，但可调参数受制造复杂度、器件尺寸和控制开销限制。全参数MZI矩形网格需n²个参数，截断后又失去可达性并削弱混模能力。参数受限时如何保持高表达力是核心问题。</p><h4>核心方法</h4><p>提出细粒度蝶形（FGB）架构：以单个可编程移相器加50:50分束器组成的PSBS为基本单元，替代含两个可调参数的MZI；按蝶形拓扑级联log2 n级，每级n/2个PSBS，仅用(n/2)log2 n个可调参数。用路径计数、可达性和矩阵元期望平方模分析统计均匀性，并在Haar随机矩阵重构及Fashion-MNIST前馈/循环网络上做数值对比。</p>
+<h4>实验结果</h4><ul><li>单蝶形结构以(n/2)log2 n个可调参数完成全端口混模，参数数显著少于通用MZI网格的n²量级。</li><li>在Haar随机幺正矩阵重构数值实验中，参数受限区FGB的归一化Frobenius重构误差低于MZI矩形网格，表达力更高。</li><li>在Fashion-MNIST前馈网络、固定参数数下，PSBS-蝶形测试准确率高于对比架构且更稳定。</li><li>在n=64 Elman RNN的Fashion-MNIST任务中，达到平均测试准确率0.863时，PSBS-蝶形需4736个参数，MZI网格需7752个参数。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>每对输入输出唯一路径的蝶形拓扑可让均匀随机初始化直接获得1/n的矩阵元期望平方模，减少类似Haar初始化的校准需求；但论文只验证理想器件，实际设计应把损耗、相位噪声和串扰下的均匀性作为约束。</li><li>若把FGB用于片上可编程干涉网络，版图重点是长程互连和波导交叉：低损耗交叉、三维多层布线或哑交叉均衡可能决定其低深度、低损耗优势能否兑现。</li><li>FGB目前缺少通用分解算法，更适合端到端直接优化的任务专用线性层；需要按目标矩阵确定性映射的通用幺正网格场景仍应优先考虑MZI网格。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>数值评估假设理想器件，未报道芯片制造或实验测试；作者明确需在光损耗、相位噪声、串扰和制造偏差下评估。</li><li>蝶形长程连线在片上可能需要大量波导交叉，引入额外损耗和相位误差；路径相关交叉数和路由长度还会造成通道间损耗与光程不均。</li><li>输入端口数限于2的幂，且尚无通用分解算法保证任意幺正变换的确定性映射。</li></ul></article><article class="paper" id="paper-2611.20697" data-search="Unconventional Magneto-Optical Kerr Effect beyond Magnetization Scaling Driven by Pulse-Field-Induced Metamagnetism in Fe$_2$Mo$_3$O$_8$ Fe2Mo3O8中脉冲场诱导变磁相变驱动的超越磁化标度的非常规磁光克尔效应 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>Fe2Mo3O8中脉冲场诱导变磁相变驱动的超越磁化标度的非常规磁光克尔效应</h3><a class="original" href="https://arxiv.org/abs/2611.20697" target="_blank" rel="noopener noreferrer">Unconventional Magneto-Optical Kerr Effect beyond Magnetization Scaling Driven by Pulse-Field-Induced Metamagnetism in Fe$_2$Mo$_3$O$_8$ ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-16（UTC）</p><p class="reason">读完可掌握60 T脉冲场下全光纤Sagnac MOKE的装置约束、Faraday背景扣除和光热/脉冲历史伪影，判断局部克尔瞬态为何不能直接当体磁化读数；若做磁光材料表征或强场偏振测量值得细读装置部分。</p>
+<h4>研究问题</h4><p>Fe2Mo3O8中AFM–FRM一级变磁相变具有强滞回，体磁化测量会平均掉亚稳态与相共存；需要在60 T脉冲场和1.4 K低温下用局部非对角磁光响应探测相变瞬态，并判断MOKE异常是否只由体磁化标度决定。</p><h4>核心方法</h4><p>样品为K1单晶，采用1550 nm全光纤零面积Sagnac干涉仪和紧凑插芯样品夹具，在极性MOKE几何下以约6 µm光斑、430 µW入射功率测量；脉冲磁体产生最高60 T、约36 ms脉冲，4He低温至1.4 K。以最低温纯AFM态低场数据线性拟合扣除场线性Faraday背景，将此前43 T脉冲场MOKE扩展到60 T并降至1.4 K。</p>
+<h4>实验结果</h4><ul><li>在4.7 K、60 T脉冲下，上扫MOKE在约35 T出现宽正驼峰，幅度约+3 mrad。</li><li>下扫在14–19 T出现比上扫更大且结构化的尖峰异常，显示明显的扫场方向依赖。</li><li>MOKE异常虽追踪AFM–FRM相边界，但不与体磁化呈常规标度，作者称为非常规反常MOKE响应。</li><li>35 K下三个36 T脉冲的MOKE响应在shot间显著变化，表明响应不由瞬时磁场唯一决定。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>全光纤零面积Sagnac干涉仪利用非互易相位检测并理论上抑制互易线性双折射，适合低温/脉冲强场下的极性MOKE；但场线性Faraday背景需按每次插拔重新拟合，所得ΔθK是相对值而非绝对克尔角。</li><li>在脉冲强场测量中，入射光功率引起的局部加热会移动相变场并缩窄滞回；应比较不同功率与重复脉冲，将真实瞬态与热/历史效应分开。</li><li>约6 µm微区光斑对移动相界面或相共存敏感，单点MOKE瞬态不能等同于体平均；若用于磁光材料或器件表征，应与体磁化、空间成像和多次脉冲统计联合解释。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>单晶K1、单点约6 µm光斑，未做实空间成像；AFM–FRM相界面起源是与既有Zn掺杂样品成像类比提出的，界面微观磁结构仍是开放问题。</li><li>场线性Faraday背景按测量组扣除，ΔθK不是样品绝对克尔角；较高光功率下异常场轻微移动，35 K时结果还受脉冲历史和热涨落影响。</li></ul></article><article class="paper" id="paper-2611.20329" data-search="Ternary-Valued FDTD Method for Nonlinear Optics: Third-Harmonic Generation on a Multiplier-Free Solver 三值FDTD方法用于非线性光学：无乘法器求解器上的三次谐波产生 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>三值FDTD方法用于非线性光学：无乘法器求解器上的三次谐波产生</h3><a class="original" href="https://arxiv.org/abs/2611.20329" target="_blank" rel="noopener noreferrer">Ternary-Valued FDTD Method for Nonlinear Optics: Third-Harmonic Generation on a Multiplier-Free Solver ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-15（UTC）</p><p class="reason">可判断两比特/三值FDTD是否值得用于低资源FPGA上的非线性光学前向求解，并了解其噪声-过采样权衡与无参考对称性自检。</p>
+<h4>研究问题</h4><p>常规非线性FDTD依赖浮点字长与乘法器，受存储带宽限制；论文要回答：把Yee网格场量限制为{-1,0,+1}两比特符号后，是否仍能在非均匀Kerr介质和吸收边界下定量产生三次谐波这类弱非线性频率转换信号。</p><h4>核心方法</h4><p>在既有三值Yee格式上，每个网格保存永不排空的整数状态，误差反馈编码器输出{-1,0,+1}符号；非均匀介电常数用五路（1D）或九路（3D）选择器替代乘法，瞬态Kerr系数由材料索引与|a|高6位查ROM，一阶Mur边界用规范符号移位加法，源用精确预分频计数器。以512单元1D真空-Kerr介质为基准，在CPU与Gowin GW2AR-18C FPGA上逐位一致实现。</p>
+<h4>实验结果</h4><ul><li>摘要与结论称，三值求解器的三次谐波转换效率与浮点参考相差不超过1.4%。</li><li>在S=1/256、介质内128单元探针处，三次谐波幅值比η=a3/a1为17.02%，浮点参考17.26%，比值0.9863。</li><li>完整求解器在Gowin GW2AR-18C上占用3285/20,736个逻辑站点（15.8%），数据通路未使用任何乘法器。</li><li>浮点参考的禁戒偶次谐波低于泵浦89–94 dB；三值求解器为59–65 dB，反映量化底噪与未排空累加器非对称分量。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>两比特符号宽度使场量差分只有五值（1D）或九值（3D），可用多路选择+ROM替代DSP乘法器；适合每网格精度需求低、受互连带宽约束的嵌入式非线性前向求解。但当前仅验证1D串行数据通路，3D并行扩展仍是架构外推。</li><li>对中心对称χ(3)介质，偶次谐波在物理上禁戒，可直接作为无参考的自检量；它比与黄金参考逐位比对更能暴露破坏奇对称的定点移位、截断或编码器舍入缺陷，适合固定点/FPGA光学求解器验证。</li><li>三值FDTD存在离散误差下降与噪声底积累的折中，Courant数不应取硬件允许的最小值；应按目标弱非线性信号相对带内量化噪声的余量实测选工作点，本例S=1/256优于相邻点。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文明确仅做1D基准，衍射、横向走离、矢量/各向异性非线性与偏振耦合均缺失；3D九路选择仅推导未布局布线，且数据通路为串行、复制因子Np属架构外推。</li><li>β=2被作者明确为算术压力测试而非材料模型；应用预算为示意而非性能承诺，且应用推算所用S=1/32的噪声底尚未表征。</li></ul></article><article class="paper" id="paper-2611.20226" data-search="Streaming across viewing conditions - The effect of viewing distance and display luminance on video quality 跨观看条件的流媒体：观看距离与显示亮度对视频质量的影响 机构待核验 display">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>跨观看条件的流媒体：观看距离与显示亮度对视频质量的影响</h3><a class="original" href="https://arxiv.org/abs/2611.20226" target="_blank" rel="noopener noreferrer">Streaming across viewing conditions - The effect of viewing distance and display luminance on video quality ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-15（UTC）</p><p class="reason">读完可判断观看距离/亮度变化下哪些质量指标可迁移，以及显示LUT与PPS适配的适用边界。</p>
+<h4>研究问题</h4><p>流媒体压缩与上采样失真的可见度随显示亮度和观看距离变化，但多数图像/视频质量指标假设固定最佳观看条件，无法反映这些变化；现有数据集也缺少同时覆盖4K HDR、观看距离和显示亮度的主观数据，因此难以判断哪些指标可通过预处理修正。</p><h4>核心方法</h4><p>构建HDR-VDC：12条4K+4条FHD HDR参考视频经AV1（preset 4）压缩与Lanczos(a=3)上采样生成失真；在60/120 ppd（1.1/2.2 m）及亮度相差8倍的亮/暗显示条件下，用成对比较+主动采样收集25,762次判断并转成JOD。用LG OLED G2实测LUT建模显示tone mapping，PU21编码建模亮度敏感度，PPS重缩放建模观看距离，评估35个全参考指标。</p>
+<h4>实验结果</h4><ul><li>HDR-VDC含12条4K和4条FHD HDR参考视频，失真来自AV1编码与Lanczos上采样。</li><li>观看距离与显示亮度的效应量分别为0.101（中等）和0.015（小），观看距离影响明显大于亮度。</li><li>在35个全参考指标中，VMAF（两个变体）、HaarPSI、ColorVideoVDP-ML-Transformer和IW-SSIM为最佳组且彼此差异无统计显著性。</li><li>按观看条件调整码率阶梯，在9 JOD和9.5 JOD目标下跨16段内容平均可节省78.1%和85.5%码率（相对最苛刻与最宽松观看条件）。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>做HDR显示或显示质量评测时，应先用实测显示LUT把编码RGB映射到屏幕实际亮色，再送入指标；否则tone mapping和显示饱和会让“输入值”与观察者看到的动态范围不一致。</li><li>PU21+PPS预处理可作为60–120 ppd附近观看距离适配的工程手段；但论文显示多数指标仅在观看距离上有显著提升，亮度适配收益小，且PPS只覆盖中高频失真，迁移到更短距离或低频/显示相关缺陷需重新验证。</li><li>做指标或视觉算法选型时，别只看总体排序：PSNR/SSIM/LPIPS在本数据上很差，而FUNQUE、DSS、IW-SSIM总体表现好却不能正确反映观看距离效应；应增加按条件差分的敏感度测试。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>仅覆盖2个观看距离（60/120 ppd）、2档亮度、1台LG OLED G2、1种编解码/预设、1种上采样和16段无音频短视频；暗条件仍有600 cd/m²峰值，不等同低峰值显示。</li><li>作者明确把PPS称为研究范围内的工程近似，并指出结果不宜外推到更短观看距离、小屏、亮环境或低频/显示相关失真；未做跨亮度比较，参考视频为高质量压缩版，任务测保真度而非偏好。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>平面光子器件中规避悬空膜的两条层工程路线</h3><p>本专题比较两条以附加均匀层替代悬空膜或复杂声子结构的平面光子路线。①双Si3N4层夹140 nm SiO2间隙：利用n2&lt;neff&lt;n1形成杂化TM模，同时满足vL,2&lt;vm&lt;vL,1将18.13 GHz声模限制在同一间隙，数值布里渊增益5 W^-1m^-1；关键工艺窗口是间隙宽度，d过小（小于横向声波半波长）时声模限制失效，还需控制350 nm层厚与2100 nm线宽；验证为全矢量FEM，尚无制备损耗数据。②在垂直非对称Si/SiN光栅上沉积约30.2 nm SiN宇称恢复层，使辐射源恢复确定宇称，FEM辐射Q达10^10–10^11量级；厚度公差仅±0.34 nm（λ=1550 nm），且Q为理想无损辐射Q，实际受吸收和散射限制。工程上（推断）：若做增益型布里渊器件且已有键合或牺牲层间隙工艺，优先评估间隙路线；若做高Q光栅腔且镀膜厚度控制可达亚纳米级，优先评估PRL路线。两条路线都应先做厚度/间隙扫描与角分辨光学测试，再判断是否值得流片。</p><div class="sources"><a href="#paper-2611.21082">平面波导中亚波长光声限制以增强布里渊增益</a> · <a href="#paper-2611.20928">垂直非对称光子晶格中通过辐射源宇称恢复偶然连续域束缚态</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>
