@@ -1,0 +1,134 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-11-11</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-11-11</h1><p class="lede">本期 3 篇，按阅读价值排序。</p><div class="metrics"><div><strong>3</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>可用性能上限受热、机械与光场扰动的稳健性边界约束</h3><p>这是基于当天三篇样本的观察，不代表全行业趋势：金纳米条超表面以损伤阈值限制无损伤二次谐波输出，超稳激光器受腔体振动与温度漂移制约，眼皮血流全息则受组织运动与相干散斑波动影响。三篇均把“扰动—失效或噪声”作为关键设计边界，并指出单一光学指标不能代表可用上限；样机验证需同时给出扰动条件、失效判据与测试几何。</p><div class="sources"><a href="#paper-2611.15590">周期性等离激元超表面的激光诱导损伤阈值</a> · <a href="#paper-2611.15005">基于光电振荡器锁频的外场可部署2U亚赫兹线宽超稳激光器</a> · <a href="#paper-2611.15535">超高速数字全息揭示眼睑及眼周皮下血流</a></div></article><article class="trend"><h3>受限资源下的系统级协同设计与工况量化验证</h3><p>基于当天样本的观察：在功率、体积或帧率受限时，三篇都通过系统级协同设计换取目标性能——超表面选择表面晶格共振位置以平衡增强与损伤，超稳激光把19 mL腔与光电振荡器锁频集成到2U机箱，全息系统以漫射照明和高速相机获取血流对比。共同点是先明确测试工况与折中，再以单器件、单工况或单受试者验证；各自外推范围仍有限，需补充环境、长期或多工况测试。</p><div class="sources"><a href="#paper-2611.15590">周期性等离激元超表面的激光诱导损伤阈值</a> · <a href="#paper-2611.15005">基于光电振荡器锁频的外场可部署2U亚赫兹线宽超稳激光器</a> · <a href="#paper-2611.15535">超高速数字全息揭示眼睑及眼周皮下血流</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2611.15590">周期性等离激元超表面的激光诱导损伤阈值</a><span>金纳米条超表面中，泵浦波长SLR增强SHG却降低LIDT；将SLR调至倍频波长可最大化无损伤SHG输出。 </span></li><li><a href="#paper-2611.15005">基于光电振荡器锁频的外场可部署2U亚赫兹线宽超稳激光器</a><span>2U机架式超稳激光：19 mL腔+OEO锁频，积分线宽约0.42 Hz，1 s稳定度约5×10⁻¹⁵。 </span></li><li><a href="#paper-2611.15535">超高速数字全息揭示眼睑及眼周皮下血流</a><span>852 nm超高速激光多普勒全息在10 mW漫射照明、约16,000帧/s下显示单名志愿者闭眼眼睑及眼周皮下血管分支。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2611.15590" data-search="Laser-induced damage threshold of periodic plasmonic metasurfaces 周期性等离激元超表面的激光诱导损伤阈值 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>周期性等离激元超表面的激光诱导损伤阈值</h3><a class="original" href="https://arxiv.org/abs/2611.15590" target="_blank" rel="noopener noreferrer">Laser-induced damage threshold of periodic plasmonic metasurfaces ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-11（UTC）</p><p class="reason">读完可掌握表面晶格共振位置与SHG效率/LIDT的定量权衡，以及用D²法和SHG光斑畸变判定功能损伤阈值的实验流程。</p>
+<h4>研究问题</h4><p>周期性等离激元超表面可借表面晶格共振增强二次谐波，但强局域场会降低激光损伤阈值；泵浦波长与倍频波长的SLR分别如何影响SHG效率和LIDT，以及如何在损伤前最大化SHG输出，尚缺少系统研究。</p><h4>核心方法</h4><p>样品为熔融石英上矩形晶格金纳米条超表面（Wx=400 nm、Wy=300 nm、T=50 nm，Λx=680 nm、Λy=500 nm）。用270 fs、1030 nm、200 kHz脉冲激光经400 mm透镜聚焦至束腰61.5±0.6 µm，做角分辨SHG并在功率升至700 mW时记录SHG功率与光斑。用D²法从内/外损伤区直径提取阈值，并以FDTD比较泵浦波长吸收、总场增强及纳米条附近局域峰值场与LIDT的关系。</p>
+<h4>实验结果</h4><ul><li>角分辨SHG测量中，激发(1,0)_FF^r对应的SLR时产生最大的SHG信号。</li><li>激发泵浦波长SLR会降低LIDT，而激发倍频波长SLR不降低LIDT；该泵浦SLR降低阈值的趋势在不同Λx周期下均成立。</li><li>按实测内区LIDT评估，最高可达到的无损伤SHG输出出现在倍频波长SLR共振时。</li><li>内区金纳米条不可逆形变与SHG光斑畸变及SHG信号饱和相关。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>高功率非线性超表面设计应优先把SLR调到倍频/出射波长，而非泵浦波长：前者可提高无损伤SHG上限，后者虽增强转换却同步降低LIDT。该策略适用于本文270 fs、1030 nm、金纳米条体系，迁移到其他金属或脉宽/重频时需重测。</li><li>这些超表面的内区平均LIDT约30±15 mJ/cm²，显著低于同方法测得的50 nm连续金膜143±17 mJ/cm²；同时外区轻微形变出现在约一半有效注量且对SHG输入-输出和光斑无可检测影响。因此高功率设计不能直接套用连续膜阈值，在线以SHG光斑/功率异常作为功能失效判据比仅看显微形变更贴近使用阈值。</li><li>FDTD中泵浦波长吸收与1/LIDT的定性一致性最好，可作为扫描入射角时的一阶损伤风险筛选指标；但吸收、总场增强和局域峰值场均不能完整复现不同周期的阈值，不能替代热/热机械建模与实测。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>作者明确指出，所比较的吸收、总场增强和纳米条附近峰值强度均不能完整复现不同周期的LIDT，损伤机制（热、热机械、非热）仍未唯一确定。</li><li>实验仅针对熔融石英上简单金纳米条，固定在270 fs、1030 nm、200 kHz；其他金属、脉宽/重频和阵列几何的适用性未验证（分析者判断）。</li></ul></article><article class="paper" id="paper-2611.15005" data-search="A Field-Deployable 2U Ultra-Stable Laser with Sub-Hertz Linewidth Based on Optoelectronic Oscillator Locking 基于光电振荡器锁频的外场可部署2U亚赫兹线宽超稳激光器 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>基于光电振荡器锁频的外场可部署2U亚赫兹线宽超稳激光器</h3><a class="original" href="https://arxiv.org/abs/2611.15005" target="_blank" rel="noopener noreferrer">A Field-Deployable 2U Ultra-Stable Laser with Sub-Hertz Linewidth Based on Optoelectronic Oscillator Locking ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-11（UTC）</p><p class="reason">读完可掌握如何用OEO锁频和19 mL ULE腔把亚赫兹超稳激光压缩到2U，并了解腔体振动/热设计、自动重锁与体积折中的工程取舍。</p>
+<h4>研究问题</h4><p>现有超稳激光多依赖PDH锁频，对种子激光线宽和伺服环路高频增益要求高；同时10⁻¹⁵级系统常采用125 mL腔和8U机箱，难以外场部署。本文要解决紧凑体积下同时实现亚赫兹线宽、低振动敏感度参考腔、微开尔文级热隔离和无人值守自动重锁的系统集成问题。</p><h4>核心方法</h4><p>将1550.12 nm、自由运转线宽约1 kHz的商用光纤激光器锁定到50 mm长、19 mL的ULE光学参考腔，腔细度约316,000。采用OEO锁频：EOM调制边带与载波在腔反射后形成约158 MHz拍频，经40 dB放大后闭环驱动EOM，并由PZT与AOM分担伺服。光纤链路全程保偏，DOP高于95%。腔体置于10⁻⁵ Pa真空腔，外围采用镀金铝合金被动热屏，有限元优化支撑点距P以降低振动敏感度；以透射峰阈值触发自动锁频和失锁重扫。整机集成于约600 mm×482.6 mm×88.9 mm、约10 kg、约10 W的2U机箱。</p>
+<h4>实验结果</h4><ul><li>50 mm长、19 mL的ULE参考腔实测洛伦兹线宽约9.5 kHz，对应细度约316,000；入腔耦合效率约40%。</li><li>OEO锁定后，原文报告0.1 Hz处相位噪声降至约30 dBc/Hz、较自由运转降低120 dB；1 Hz处约0 dBc/Hz、改善100 dB。</li><li>自动重锁重复约100次，重锁时间中位数约1.14 s。</li><li>表中本工作给出5×10⁻¹⁵@1 s、1.5×10⁻¹⁴@10 s、5.0×10⁻¹⁴@100 s，积分线宽约0.42 Hz，采用OEO、19 mL腔、2U机箱。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>支撑点距P是紧凑低振动腔的关键公差：仿真显示振动灵敏度随P呈二次关系并在某临界距离过零，零交叉附近斜率约67.19×10⁻¹¹ (1/g·mm)，而1–50 N夹紧力影响可忽略。工程上应把P作为关键尺寸并在装配后用拍频或振动试验校核残余灵敏度。</li><li>OEO属于相位鉴别锁，可直接把约1 kHz自由运转光纤激光压到腔热噪声极限，省去窄线宽种子；代价是引入EOM与射频再生环路，硬件环路延迟约10 ns，且100 Hz–100 kHz噪声跟随OEO理论极限。迁移时需把低噪声射频、短环路和保偏光纤作为系统级设计约束。</li><li>将腔工作在ZCT附近不能替代微开尔文级温控：若设定点偏离理想ZCT约0.1°C，需把腔内温度波动限制在1–10 µK才能保持优于1×10⁻¹⁵；约40,000 s热时间常数的镀金铝屏可把1 s热贡献预估压到10⁻¹⁶量级。该思路适合小型真空热屏蔽设计，但长期漂移仍受腔温漂移约束。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>作者明确指出当前短期稳定度主要受机械振动支配，长期稳定度主要受温度引起的腔漂移限制；计划通过把腔振动灵敏度降至10⁻¹¹/g、采用ZCT高于室温的ULE腔和增加第二热屏改进。</li><li>测量采用与第二台实验室超稳激光的短光纤拍频，未做光纤噪声抵消；论文也未报告长期连续外场、温度循环或振动台环境试验数据（分析者判断）。</li></ul></article><article class="paper" id="paper-2611.15535" data-search="Ultrahigh-speed digital holography reveals blood flow beneath the skin 超高速数字全息揭示眼睑及眼周皮下血流 CNRS / ESPCI Paris CNRS ESPCI Paris laser">
+<div class="paper-meta"><span class="pill">CNRS</span><span class="pill">ESPCI Paris</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>超高速数字全息揭示眼睑及眼周皮下血流</h3><a class="original" href="https://arxiv.org/abs/2611.15535" target="_blank" rel="noopener noreferrer">Ultrahigh-speed digital holography reveals blood flow beneath the skin ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-11-11（UTC）</p><p class="reason">读完可掌握852 nm眼睑LDH原型的光路参数、物方NA/分辨率折中及PCA显示流程；但结果仅单例定性演示，不宜当作定量血流仪指标。</p>
+<h4>研究问题</h4><p>研究问题：把原本用于眼底的激光多普勒全息平台扩展到闭合眼睑和眼周皮肤，在不依赖复杂固定程序的条件下获得皮下血管血流对比，并明确852 nm漫射照明、探测NA与中继光学几何对横向分辨率的限制。</p><h4>核心方法</h4><p>在852 nm同轴LDH原型上，二极管激光经保偏光纤按90:10分至照明/参考臂；照明臂含工程扩散器和三片双凸中继透镜（60、60、25 mm），以漫射场覆盖眼睑与面部皮肤；交叉偏振后向散射与参考场干涉，由768×512高速相机记录。单名25岁健康男性双眼在闭/睁眼状态下成像，记录含65,536幅干涉图（约16,000帧/s）。数值Fresnel传播距离508 mm重建；PCA以32帧窗、16帧步长处理，红通道保留8个、青通道28个最小奇异值分量，并将16个连续输出滚动平均后映射颜色。</p>
+<h4>实验结果</h4><ul><li>在单名志愿者、约16,000帧/s、10 mW漫射近红外照明条件下，获得闭合眼睑及眼周区域的血流信号与血管对比。</li><li>传感器受限的物方NA在视场中心约为0.0025（水平）和0.0017（垂直）。</li><li>对应的衍射极限横向分辨率尺度约为208 µm（水平）和306 µm（垂直）。</li><li>闭眼视图中双侧上眼睑均显示清晰的分支血管图案（图1a,b）。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>物方NA仅约0.0025/0.0017，说明把眼底LDH外移到皮肤成像时，分辨率瓶颈在中继几何与传感器尺寸，而不只是帧率；迁移到更高分辨的皮肤/散射介质成像时，应优先联合优化中继放大率与探测NA。</li><li>PCA保留最小奇异值分量可将微弱多普勒展宽转成红/青血管对比，但子空间阈值（8/28）和自适应显示增益会影响相对强度；迁移到在线检测时应保留原始全息信号并控制运动，避免把血流与运动信号一起压掉。</li><li>漫射照明（10 mW）配合交叉偏振探测可降低皮肤表面镜面反射并减少固定要求；对在体或工业散射表面成像，可在照明端加扩散器、探测端用交叉偏振，以均匀照明和抑制眩光。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>单名25岁健康男性、单次演示，仅提供定性血流敏感图像；无绝对血流定量、深度定位或治疗响应证据，数值重聚焦不能确定血管深度。</li><li>皮肤位移与眼动会引入相干光波动，PCA可能同时压制运动与血管信号；定量解释需运动控制、分析自适应显示映射前的信号并重复测量。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>紧凑高灵敏光学系统的扰动—失效判据与验证条件比较</h3><p>三篇样本以LIDT、腔频稳定度和血流对比为有效输出，但都把热、机械或相干扰动与测试条件绑定。超表面在270 fs、1030 nm、200 kHz、束腰61.5 µm下用D²法测阈值：(1,0)泵浦SLR虽增强SHG却降低LIDT，倍频SLR不降阈值，故高功率设计应把SLR调至倍频，并在线监测SHG光斑畸变与饱和；FDTD吸收仅定性对应，损伤机制未定。超稳腔在1550 nm、19 mL、细度约3.16×10⁵、10⁻⁵ Pa真空下，需约1–10 µK腔温波动支撑10⁻¹⁵，振动是短期主因，支撑点距P关键而1–50 N夹紧力可忽略，可用拍频与自动重锁验证，但缺外场长期数据。全息在852 nm、10 mW漫射照明、约16,000帧/s下，低物方NA使分辨率受中继与传感器限制，PCA保留分量数及运动会影响血流与运动信号分离，目前仅单例定性。工程建议（推断）：将扰动边界作为设计输入并区分显微形变、噪声与功能失效；跨金属、脉宽、腔体或活体场景迁移前须重测阈值、噪声谱和运动鲁棒性，不宜直接套用。</p><div class="sources"><a href="#paper-2611.15590">周期性等离激元超表面的激光诱导损伤阈值</a> · <a href="#paper-2611.15005">基于光电振荡器锁频的外场可部署2U亚赫兹线宽超稳激光器</a> · <a href="#paper-2611.15535">超高速数字全息揭示眼睑及眼周皮下血流</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>
