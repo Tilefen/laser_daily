@@ -1,0 +1,150 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-12-17</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-12-17</h1><p class="lede">本期 5 篇，按阅读价值排序。</p><div class="metrics"><div><strong>5</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>2</strong>待重试</div></div><aside class="notice">本期部分任务未完成，错误和待重试论文已保留；以下仅展示已完成的全文解读。</aside><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>把相干损伤与散射效应转化为功能资源</h3><p>样本显示，光子系统正把原本视为损伤或噪声的自由度转化为功能资源：混沌梳线抑制复制峰、多芯光纤SMD/串扰做计算特征、偏心核壳散射力矩驱动旋转。此观察仅基于当天5篇样本，提示设计时需同时评估功能增益与通信、加热或读出代价，不能外推为全行业趋势。</p><div class="sources"><a href="#paper-2612.27805">电光调制混沌克尔微腔光梳的高分辨率无模糊测距</a> · <a href="#paper-2612.28338">多芯光纤链路中通信与光子计算的同时演示</a> · <a href="#paper-2612.28267">通过内部偏心实现低加热光学纳米旋转</a></div></article><article class="trend"><h3>从单项峰值优化转向系统预算约束</h3><p>多篇样本把约束从单项峰值转向系统预算：测距带宽受调制、PD与采集链限制，激光磁读出需腔损耗与增益粒子密度匹配，核壳转子受壳层几何和消光系数牵制。样本共同点是需同时报告窗长、Q值、损耗与温升等边界条件，工程评估宜做多指标联合权衡，而非只追单一指标。</p><div class="sources"><a href="#paper-2612.27805">电光调制混沌克尔微腔光梳的高分辨率无模糊测距</a> · <a href="#paper-2612.27982">亚稳自旋对的激光阈值磁读出</a> · <a href="#paper-2612.28267">通过内部偏心实现低加热光学纳米旋转</a></div></article><article class="trend"><h3>模型与数值预测需明确验证边界</h3><p>三篇以模型或数值方法为主的样本均在给出性能预测时明确材料参数、几何或离散化边界，并指出实测、三维或全矢量验证尚待完成。基于当天样本可推断，这些结果更适合设计筛选和测试规划；在缺少实验阈值、样品制备或现场扰动数据前，应保留工艺与模型误差余量。</p><div class="sources"><a href="#paper-2612.27982">亚稳自旋对的激光阈值磁读出</a> · <a href="#paper-2612.28267">通过内部偏心实现低加热光学纳米旋转</a> · <a href="#paper-2612.28068">基于DEN子空间Rayleigh–Ritz方法的光子晶体能带快速计算</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2612.27805">电光调制混沌克尔微腔光梳的高分辨率无模糊测距</a><span>在氮化硅混沌克尔微梳上叠加宽带电光CS-SSB调制，以演化混沌载波压低周期复制峰，实现7.89 mm分辨率、1 µs窗10.8 µm精度和约12 dB复制抑制。 </span></li><li><a href="#paper-2612.27982">亚稳自旋对的激光阈值磁读出</a><span>理论提出用hBN亚稳自旋对布居存储调控微环激光阈值，在1 mW等效探测下预测66 pT/√Hz散粒噪声极限。 </span></li><li><a href="#paper-2612.28338">多芯光纤链路中通信与光子计算的同时演示</a><span>60 km四芯光纤链路上同时实现320 Gbps QPSK通信与基于SMD/芯间串扰的ELM光子计算，MNIST准确率94.2%。 </span></li><li><a href="#paper-2612.28267">通过内部偏心实现低加热光学纳米旋转</a><span>偏心核壳球在紧聚焦圆偏振光中靠散射力矩实现低加热、相干纳米旋转，并可由散射光偏振读出转向。 </span></li><li><a href="#paper-2612.28068">基于DEN子空间Rayleigh–Ritz方法的光子晶体能带快速计算</a><span>用DEN预测子空间并以Ritz投影求光子晶体能带，在简并附近稳定；2D TM测试中在线吞吐约百倍于GPU FEM。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2612.27805" data-search="High-Resolution Ambiguity-Free Ranging with Electro-Optically Modulated Chaotic Kerr Microcombs 电光调制混沌克尔微腔光梳的高分辨率无模糊测距 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>电光调制混沌克尔微腔光梳的高分辨率无模糊测距</h3><a class="original" href="https://arxiv.org/abs/2612.27805" target="_blank" rel="noopener noreferrer">High-Resolution Ambiguity-Free Ranging with Electro-Optically Modulated Chaotic Kerr Microcombs ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-17（UTC）</p><p class="reason">读完可判断“宽带EO调制+混沌微梳”架构能否用于高分辨率、低周期模糊LiDAR，并了解其带宽链、统计窗口和多目标判读取舍。</p>
+<h4>研究问题</h4><p>随机调制连续波测距中，探测波形带宽决定距离分辨率，而有限序列周期重放产生相关复制峰、限制无模糊距离；混沌微梳虽能降低相邻周期相关性，但氮化硅等平台本征混沌带宽有限，难以同时获得高分辨率与低周期模糊。</p><h4>核心方法</h4><p>以约33 dBm连续泵浦经透镜光纤耦合至高Q氮化硅微环（FSR 99.99 GHz），调谐失谐产生混沌克尔微梳；抑制残余泵浦后，整梳进入由64 GSa/s AWG随机RF驱动的I/Q调制器，通过偏置实现宽带载波抑制单边带（CS-SSB）调制，WDM选线后测得单边调制带宽约25 GHz。调制光分测距臂与参考臂，回波与参考由30 GHz PD探测、40 GSa/s示波器同步采集并计算互相关；对比单频相干载波与混沌梳线载波，分离外部调制对主峰宽度和混沌演化对周期复制峰的贡献。</p>
+<h4>实验结果</h4><ul><li>在匹配光功率、相同随机调制/探测与信号处理条件下，单频相干载波与混沌梳线载波的ACF主峰FWHM分别为66.32 ps和52.62 ps，对应测距分辨率9.94 mm和7.89 mm。</li><li>混沌梳线载波将最强周期复制峰归一化幅度降至0.029，PSLR提高到30.75 dB，较单频相干载波改善29.99 dB，说明相邻波形周期相关性显著降低。</li><li>自由空间测量在1 µs相关窗下获得10.8 µm测距精度；原文统计为5次独立采集、共95个1 µs非重叠窗估计的总体标准差。</li><li>双目标测量中，混沌梳线载波对固定/动态目标的复制抑制比均值为11.5 dB和11.9 dB，原文总结约12 dB，使真目标峰可与相邻周期的复制峰区分。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>该架构把分辨率与无模糊性解耦：分辨率主要由外部宽带EO调制提供，复制峰抑制由混沌载波的非周期演化提供。若已有混沌/随机光源但本征带宽不足，可优先增加共享宽带EO调制前端；24条梳线均达亚厘米级也提示多波长扩展潜力，但需同步扩展WDM并行探测与采集链。</li><li>相关窗长度是精度-更新率取舍的关键参数：原文中窗长从10 ns增至1 µs使测距标准差约从150 µm降至8 µm，5–20 µs进一步到约4–5 µm；工程测试报告应同时给出窗长与独立估计样本数。</li><li>多目标/多周期判读需避开强峰重叠区；原文在峰间距&lt;0.30 ns时排除定量统计，而强重叠时混沌载波峰位偏移为3.3 ps、相干载波为19.8 ps，说明复制峰抑制可减小偏差但不能完全消除重叠风险。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文指出可用带宽仍受I/Q调制器、光电探测器及采集电子学频响限制，实际测距带宽还受调制与滤波条件约束。</li><li>分析者判断：复制抑制统计排除了峰间距&lt;0.30 ns的强重叠区；24条梳线为逐线表征，原文把WDM并行探测列为后续可扩展方向而非已演示；自由空间与双目标均为实验室台架测试，未见现场环境、振动或温度鲁棒性数据。</li></ul></article><article class="paper" id="paper-2612.27982" data-search="Laser-threshold magnetic readout with metastable spin pairs 亚稳自旋对的激光阈值磁读出 RMIT University RMIT University laser">
+<div class="paper-meta"><span class="pill">RMIT University</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>亚稳自旋对的激光阈值磁读出</h3><a class="original" href="https://arxiv.org/abs/2612.27982" target="_blank" rel="noopener noreferrer">Laser-threshold magnetic readout with metastable spin pairs ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-12-17（UTC）</p><p class="reason">可快速判断激光阈值磁测量对Q值、模场重叠和增益粒子密度的量化门槛，以及它目前为何仍停留在模型阶段。</p>
+<h4>研究问题</h4><p>常规ODMR靠自发荧光，收集立体角大、自旋对比度和光耦合弱；金刚石NV的激光阈值磁测量又受泵浦电离、宽声子边带和集成困难限制。论文要回答：亚稳电荷转移自旋对能否作为增益介质，在分离的亮光学循环中把自旋布居变化转成可读的激光阈值移动，并给出腔与材料指标。</p><h4>核心方法</h4><p>建立基于已发表电荷转移动力学的平均布居—光子数激光模型：在hBN覆盖的平面微环中，532 nm泵浦亮循环，约630 nm LO声子边带提供增益，金共面微波线驱动亚稳自旋对u/v混合；慢返回态v的储存布居被释放后提高增益、降低阈值。推导阈值、开关窗口和亮支输出关系，并把χ=κ/G映射到QL、Γov和ρ630等腔与材料要求。与NV方案相比，自旋传感流形与光泵浦循环分离，光学泵浦不直接阻尼u–v相干。</p>
+<h4>实验结果</h4><ul><li>在选择性速率类、χ=0.01时，微波共振使阈值由7.73 μs−1降至7.02 μs−1，绝对位移0.72 μs−1，泵浦窗口为关共振阈值的9.25%。</li><li>窗口中点泵浦7.38 μs−1时，|B|&lt;2.10 mT内激光开启、区间外关闭，可作为磁场开关。</li><li>在匹配的选择性速率类、Λ=8.12 μs−1、kMW(0)=10 μs−1、49 MHz混合宽度和1 mW@600 nm等效探测光子率下，无腔荧光为618 pT/√Hz，激光亮支读出为66 pT/√Hz，改善9.4倍。</li><li>设计点A选择QL=1×10^7、Γov=0.20、ρ630=6.0×10^16 cm−3，作为固定泵浦Λ=40 μs−1下的腔—增益粒子密度设计参考；原文另一设计点通过提高QL和Γov降低所需密度。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>不要把Q或增益单项最大化：模型显示高增益、χ→0极限会压低分数窗口和绝对阈值位移，设计应把κ/G匹配到窗口高处（如χ约0.01–0.03）以换取开关余量，代价是更高泵浦阈值。</li><li>对芯片化读出，过耦合低本征损耗腔的探测收集分数ϵ=ηdκout/κ可接近1，理论上优于自由空间荧光&lt;10%；但hBN薄膜转移和散射会把实际ϵ与Q拉低，需把薄膜引入的损耗纳入腔预算。</li><li>若目标是实际hBN薄膜而非理想选择性速率类，49 MHz线宽与0.30%对比度只给出0.05–0.16%的开关窗口，且中点开关需把泵浦与腔需求控制在万分之一量级；优先做自旋活性富集/窄线选择，或在亮支连续读出以放宽漂移要求。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>全文为解析/数值模型，未给出激光阈值实验；G、κ为假设腔参数，630 nm净模增益及强532 nm泵浦下的激发态吸收或光致电荷不稳定性仍待实测（E13）。</li><li>现有hBN薄膜受49 MHz线宽和0.30%对比度限制，χ=0.01时窗口仅0.05–0.16%，开关需泵浦与腔需求控制在万分之一量级（E11、E12）；已报道hBN负载SiN微环QL=1512，远低于裸SiN的2.8×10^7（E9、E10），芯片集成尚需降低hBN引入的散射损耗。</li></ul></article><article class="paper" id="paper-2612.28338" data-search="Demonstration of Simultaneous Communication and Photonic Computing over Multicore Fiber Links 多芯光纤链路中通信与光子计算的同时演示 Soochow University Soochow University laser">
+<div class="paper-meta"><span class="pill">Soochow University</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>多芯光纤链路中通信与光子计算的同时演示</h3><a class="original" href="https://arxiv.org/abs/2612.28338" target="_blank" rel="noopener noreferrer">Demonstration of Simultaneous Communication and Photonic Computing over Multicore Fiber Links ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-12-17（UTC）</p><p class="reason">读后可判断是否值得把MCF的SMD/IC-XT当作无源计算资源，以及共链路设计中的SMD—通信Q因子折中与校准需求。</p>
+<h4>研究问题</h4><p>分布式光纤传感节点产生的数据若需长距离回传后再处理，会增加时延并占用通信资源；同时，多芯光纤中的芯间串扰（IC-XT）与空间模色散（SMD）通常被视为传输损伤。论文要回答：能否把这些色散与空间耦合特性转化为光子极限学习机（ELM）的特征提取资源，并在同一MCF链路上同时维持QPSK通信与图像分类，且如何在SMD增益与通信性能之间取折中。</p><h4>核心方法</h4><p>设计并制备标准125 µm包层4芯MCF：芯径9 µm、相对折射率差0.35%；通过芯间距调控耦合，采用35 µm弱/中度耦合段获得高SMD，19 µm强耦合段实现随机混模。实验用10 km 35 µm + 50 km 19 µm组成60 km异质链路，两纤实测衰减0.28与0.21 dB/km；通信为20 Gbaud DP-QPSK（1550.12 nm、4芯SDM，320 Gbps），计算信号在1549.72 nm、40 Gbaud IQ，将15×15像素、12灰度级MNIST图像串行编码为幅度波形，取4芯×2偏振输出幅度构成ELM隐层特征，600训练/100测试。</p>
+<h4>实验结果</h4><ul><li>数值仿真中，优化IC-XT与SMD后，基于SMF和4芯MCF的ELM总体分类准确率分别为83.7%和96.1%。</li><li>35-µm芯间距4芯MCF的实测SMD约为69.88 ps/km。</li><li>MNIST测试分类准确率达到94.2%。</li><li>50-km强耦合MCF链路的通信Q因子高于9 dB。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>可将MCF设计拆成“高SMD计算段+强耦合均化段”的异质链路：先用35 µm左右弱/中度耦合段提供特征展宽，再用19 µm强耦合段混合空间模式并平衡四芯功率；适用条件是系统能容忍SMD带来的通信Q因子代价，并允许优化链路顺序与拼接。</li><li>固定实验室条件下约2小时、10次独立测量的读出权重变异系数为0.335%，说明短时特征映射可重复；但温度、弯曲和机械应力会改变芯间与偏振耦合，工程上应预留周期性探测图像传输与读出权重在线重拟合，或对MCF段做温控/应力隔离。</li><li>实验上60-km异质MCF相对光背靠背的分类准确率最大提升9.2%，50-km强耦合MCF提升6.8%；而50-km SMF反而低于背靠背（82.60%对85.0%），说明增益主要来自空间维度与SMD而非单纯增加传输距离。对低延迟边缘计算，可优先利用MCF空间复用而非延长SMF。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>DAC存储深度（524,288样本）限制单次连续波形仅含600训练和100测试图像，测试集规模小且作者指出可能欠拟合；分类结论的统计置信度有限（分析判断）。</li><li>稳定性与通信评估均在实验室固定链路、约2小时窗口和20 GHz电带宽受限条件下完成；未给出温度/弯曲/应力扰动或现场海缆试验，且60-km异质链路Q因子因SMD恶化而下降。</li></ul></article><article class="paper" id="paper-2612.28267" data-search="Low-Heating Optical Nanorotation through Internal Eccentricity 通过内部偏心实现低加热光学纳米旋转 RMIT University RMIT University optical_design">
+<div class="paper-meta"><span class="pill">RMIT University</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>通过内部偏心实现低加热光学纳米旋转</h3><a class="original" href="https://arxiv.org/abs/2612.28267" target="_blank" rel="noopener noreferrer">Low-Heating Optical Nanorotation through Internal Eccentricity ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-12-17（UTC）</p><p class="reason">读完可掌握偏心核壳转子在1064 nm与532 nm下的功率—相干性—加热权衡、几何/损耗设计窗口和偏振检测指标，判断是否值得在自己的光镊或纳米光学系统中复现。</p>
+<h4>研究问题</h4><p>吸收驱动光镊纳米转子会加热周围水并改变待测黏度；而光学各向同性无损球在圆偏振光中通常无自旋力矩。如何在保持球形外表面和已知流体阻力的同时，用散射力矩驱动约200 nm级转子并保持相位相干，且能从同一束光读出转向？</p><h4>核心方法</h4><p>提出内部偏心核壳球：低折射率SiO2核偏离高折射率Si或SiC壳中心，外表面仍为单一材质；利用壳层磁偶极Mie共振附近的散射力矩驱动，并以有限平衡倾角维持进动相干。用偏心球多极T矩阵、Richards–Wolf紧聚焦场、稳态热传导/热布朗运动及过阻尼朗之万轨迹耦合计算，再以散射光经线偏振片后的2Ω Stokes信号和反对称相关读出转向。</p>
+<h4>实验结果</h4><ul><li>在1064 nm、200 mW下，a/b/d=100/50/45 nm的SiO2@Si（直径200 nm）以137 Hz进动，Peφ=2.6（95%区间1.7–4.3），颗粒致表面温升2.4 K。</li><li>在532 nm、20 mW下，a/b/d=90/70/15 nm的SiO2@SiC（直径180 nm）达400 Hz、Peφ=9.1（8.0–10.8），每周期1±0.18圈，且颗粒致加热为零。</li><li>仿真散射光偏振通道中，SiO2@SiC在20 mW下达到单窗口SNR=5仅需1.9 ms，快于一个进动周期。</li><li>SiC薄壳几何窗口很窄：20 mW下外径由90 nm增至92.5 nm使轴向势垒由37 kBT降至3 kBT，而力矩增益仅约1%。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>对需要低加热的纳米转动/黏度测量，优先选透明高折射率薄壳并把工作点放在磁偶极散射共振长波侧，用散射力矩代替吸收力矩；同时应避免偏心轴被对齐到近光轴，否则虽转速更高，相位相干性会显著下降（文内nw@Si在155°、249 Hz时Peφ仅0.38）。</li><li>转向读出可优先考虑散射光的2Ω偏振调制；若收集透射光做前向外差，相对调制度会降低但绝对2Ω信号增大约1.6–5倍，需按探测器噪声预算在散射光与外差通道间取舍。</li><li>薄壳Mie共振设计对几何与损耗敏感：SiC方案增加高折射率材料会把颗粒推向下游，工艺上宜偏向略少高折射率材料一侧，并把壳层消光系数控制在低水平（k从1e-4升至1e-3时20 mW温升由1.6 K升至16 K）。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>全部结果为电磁—热—布朗动力学耦合仿真，未给出样品制备或实验验证；文中仅提出包封偏心SiO2核/低损耗高折射率壳的可行工艺路线。</li><li>动力学未包含自热泳力；偏振读出假设理想全瞳收集，偏振相关像差和有限探测器接收角需按仪器另行建模，技术噪声预算也是启发式目标。</li></ul></article><article class="paper" id="paper-2612.28068" data-search="Fast Band Structure Calculation of Photonic Crystals via Rayleigh-Ritz Method on DEN Subspace 基于DEN子空间Rayleigh–Ritz方法的光子晶体能带快速计算 机构待核验 display">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>基于DEN子空间Rayleigh–Ritz方法的光子晶体能带快速计算</h3><a class="original" href="https://arxiv.org/abs/2612.28068" target="_blank" rel="noopener noreferrer">Fast Band Structure Calculation of Photonic Crystals via Rayleigh-Ritz Method on DEN Subspace ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-17（UTC）</p><p class="reason">读完可判断是否值得把子空间学习+Ritz代理用于二维光子晶体能带扫描与逆向设计，并知道其精度、加速比和OOD边界。</p>
+<h4>研究问题</h4><p>光子晶体能带计算需在多个Bloch波矢与大量候选介电分布上反复求解参数化特征值问题；直接回归按幅值排序的特征值在能带简并或交叉附近不光滑，特征函数还会交换指标，给快速正向求解与后续逆向设计带来困难。</p><h4>核心方法</h4><p>在DEN基础上预测m维子空间（m≥n）而非直接回归按幅值排序的n个特征值；推理时先将预测子空间QR后投影到周期约束空间，再用Rayleigh–Ritz求n个最小Ritz值及特征向量。Bloch波矢k不直接拼接，而是经MLP(kx,ky,kxky)生成权重并线性组合若干带状低秩跨模态混合矩阵，形成Bloch自适应融合层；网络以子空间距离损失训练。实验为二维正方晶格TM模、ε∈{1,8.9}的p4m对称像素单胞、P1有限元网格；800个训练单胞×10个k点共8000样本，监督前10条带，默认m=20，并输出基于投影残差的无参考指标。</p>
+<h4>实验结果</h4><ul><li>分布内200个单胞/2000个(ε,k) triplet测试中，前10个特征值平均MAE为6.1×10^-5，特征函数相对L1误差量级10^-3。</li><li>在相同GPU、在线计时（两侧均不计矩阵组装）下，DEN–Rayleigh–Ritz吞吐约为所测试批量GPU FEM实现的112倍。</li><li>OOD的Beta介电分布与不可约布里渊区内部k采样测试中，MAE保持约10^-4量级，带隙IoU损失可忽略。</li><li>带大带隙的OOD设计更难：MAE升至10^-3量级，带隙IoU损失约2%。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>把目标从有序特征值改为稳定子空间+Ritz投影，可规避简并处特征函数换序；对光子晶体波导/微腔等需要模态形状和模态重叠的设计目标更有用，并可用无参考投影残差筛查预测，但本文仅在2D TM标量问题验证。</li><li>对k以算子方式进入的问题，应把k注入混合算子而非当普通输入；这种结构化注入思路可迁移到其他含波矢/传播常数的周期光学本征求解，但适用性取决于算子结构是否可被低秩混合近似。</li><li>若需要略高于监督范围的条带或更严误差预算，可增大m：本文m从20到40使频率MAE由5.2771×10^-5降至1.5624×10^-5，但每对在线时间由1.050 ms增至1.727 ms；同时仅监督前10带时11–15带仍较准、16–17带出现明显偏差，外推需配合残差监控。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>仅验证二维正方晶格TM标量模、p4m对称二值像素单胞和固定P1有限元网格；三维、全矢量Maxwell、更丰富几何和自适应离散是作者列出的未来工作。</li><li>在线加速计时在两侧均排除矩阵组装，实际设计循环仍需计入K(k)、M(ε)组装；投影残差只是离散方程违背度量，原文明确不是逐带特征值误差界；逆向设计尚未实际演示。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>微腔与波导中的增益—损耗—读出匹配边界</h3><p>围绕微纳光学中的增益/损耗与读出匹配，三篇样本给出不同边界。2612.27805用氮化硅混沌微梳加CS-SSB电光调制，把分辨率交给约25 GHz调制链、把复制峰抑制交给混沌演化，实测优势明显但受I/Q、PD和采集带宽限制，且1 µs窗才获10.8 µm精度。2612.27982的hBN自旋对微环激光阈值读出为模型，理想设计窗口9.25%，而按现有hBN 49 MHz线宽/0.30%对比度仅0.05–0.16%，需QL~1e7与万分之一泵浦/腔稳定度。2612.28267的偏心核壳转子用散射力矩代替吸收加热，SiC模型20 mW达400 Hz且零颗粒加热，但外壳90→92.5 nm可使势垒37→3 kBT，消光系数1e-4→1e-3使温升1.6→16 K。工程适用上（推断）：测距先做链路带宽预算并同时报告窗长；激光传感先降低hBN引入散射/选窄线再追求高Q；转子宜选透明高折射率薄壳并偏向略少高折射率材料，严控壳层损耗和检测收集。三者都不能只优化单一Q值或功率。</p><div class="sources"><a href="#paper-2612.27805">电光调制混沌克尔微腔光梳的高分辨率无模糊测距</a> · <a href="#paper-2612.27982">亚稳自旋对的激光阈值磁读出</a> · <a href="#paper-2612.28267">通过内部偏心实现低加热光学纳米旋转</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>
