@@ -1,0 +1,142 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-11-10</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-11-10</h1><p class="lede">本期 4 篇，按阅读价值排序。</p><div class="metrics"><div><strong>4</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>气体光栅的机制分化与工作窗口匹配</h3><p>基于当天样本的观察与推断：两项气体光栅研究分别采用CO2振动布居数光栅与稀薄气体动理学密度光栅。前者用4.356 µm多步共振泵浦获得Δn≈2×10^-5和≥92%衍射，响应为百纳秒至微秒；后者以无碰撞模型给出受激/相干散射普适谱形，并用相混合时间解释线宽。两者都需按泵浦失谐、气压/碰撞与探测时序匹配工作点，但分别面向光束控制与增益谱诊断，样本不足以断言全行业趋势。</p><div class="sources"><a href="#paper-2611.13242">利用振动布居数密度折射的分子气体光学</a> · <a href="#paper-2611.13341">激光驱动稀薄气体密度光栅非线性光散射的普适谱形</a></div></article><article class="trend"><h3>结构微扰带来新功能也带来模式稳定性代价</h3><p>基于当天样本的推断：FIB在激光二极管腔面引入随机槽后出现约8 mA回滞、脉冲记忆和模式竞争，但微分量子效率由51%降至7%；旋扭环芯光纤中，扭距可抑制N=2椭圆扰动，却可能在 N=1芯偏移下引发相位匹配OAM转换。可见可控微扰可作为功能设计变量，但必须按主导扰动阶数和工作模式联合评估效率、保真度与工作窗，不能只看单一新功能指标。</p><div class="sources"><a href="#paper-2611.13328">FIB工程化随机激光二极管中的滞后与模式切换</a> · <a href="#paper-2611.13743">锥形旋扭环芯光纤放大器中的结构扰动与全矢量模态场演化</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2611.13242">利用振动布居数密度折射的分子气体光学</a><span>CO2振动布居数光栅在4.356 µm泵浦下实现≥92%一级衍射与Δn≈2×10^-5，是面向超高功率激光的瞬态气体光学概念验证。 </span></li><li><a href="#paper-2611.13328">FIB工程化随机激光二极管中的滞后与模式切换</a><span>FIB在635 nm FP激光器输出腔面铣出随机槽，形成片上随机反馈，出现功率/光谱滞后、脉冲记忆和定流模式竞争。 </span></li><li><a href="#paper-2611.13743">锥形旋扭环芯光纤放大器中的结构扰动与全矢量模态场演化</a><span>理论结合耦合模与速率方程，提出复模态保真度，表明扭距可抑制扰动或实现OAM模式转换。 </span></li><li><a href="#paper-2611.13341">激光驱动稀薄气体密度光栅非线性光散射的普适谱形</a><span>用无碰撞玻尔兹曼方程导出稀薄气体受激/相干散射的因果闭式谱形，并用氩、氪实验谱验证。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2611.13242" data-search="Molecular Gas Optics Using Vibrational Population Density Refraction 利用振动布居数密度折射的分子气体光学 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★★</span></div>
+<h3>利用振动布居数密度折射的分子气体光学</h3><a class="original" href="https://arxiv.org/abs/2611.13242" target="_blank" rel="noopener noreferrer">Molecular Gas Optics Using Vibrational Population Density Refraction ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-09（UTC）</p><p class="reason">可了解一种不依赖热温度、面向超高功率激光的瞬态气体折射率调控与光束偏转方案，以及其多步共振泵浦、气压和时序窗口。</p>
+<h4>研究问题</h4><p>超高功率激光需要10×10 cm口径、损伤阈值≥1 kJ/cm²且高均匀的光学元件，固体光学受限；等离子体光学不稳定且能耗高，已有气体热光栅或声光光栅Δn小或需有毒O3。需回答能否用分子振动激发在室温气体中获得10^-4–10^-5折射率调制和高衍射效率。</p><h4>核心方法</h4><p>采用Fe:ZnSe中红外激光（3.9–5 µm可调，FWHM线宽约2 nm，脉宽约20 ns），两束4.356 µm泵浦光以约6°在10 cm CO2/He气室中相交形成干涉，总能量30 mJ、峰值约200 mJ/cm²。利用CO2 v3模非谐红移，2 nm带宽覆盖000–001、001–002、002–003多步共振，在室温气体中形成振动布居数密度光栅（VPDG），经分子极化率增强改变线性折射率。用658 nm探测光测衍射，并以窄线宽约200 MHz的10 µm CO2激光测001/002小信号增益反演T3。</p>
+<h4>实验结果</h4><ul><li>在380 Torr CO2、约1 atm He展宽、4.356 µm泵浦条件下，170 ns的658 nm探测脉冲在散射峰值处测得一级衍射效率≥92%。</li><li>由T3=2100 K、文献g_CO2=1.5×10^-5 K^-1及380 Torr CO2按干涉效应估算，Δn0≈2×10^-5。</li><li>4.356 µm红侧泵浦测得T3=2100 K，约为4.2 µm蓝侧泵浦的2倍。</li><li>探测散射在泵浦后150 ns开始增长，约400 ns达峰，约1 µs后下降约5倍，呈百纳秒量级瞬态响应。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>泵浦波长应选在分子吸收带红侧并保证光谱带宽覆盖多级非谐红移跃迁；仅提高吸收（蓝侧4.2 µm）反而使栅效率降一个量级。该规则可迁移到CO2或其它分子VPDG设计，并用T3/增益诊断校准，而非只优化吸收。</li><li>该光栅是纳秒泵浦后数百纳秒达峰、微秒内衰减的瞬态元件，需与待偏转脉冲同步；若泵浦失谐到4.2 µm会转为微秒级单调增长并拖尾的热光栅，不适合作为快响应气体光学工作点。</li><li>放大孔径时，气室总压、He碰撞展宽和气氛CO2吸收是主要工程约束；最佳380±50 Torr且He用于展宽，但泵浦传输中大气CO2吸收已限制效率。可优先考虑N2吹扫/密闭气路与无窗气动窗口，同时必须单独实测损伤阈值。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文未实测损伤阈值，0.5–1 kJ/cm²为预期值；泵浦峰值仅约200 mJ/cm²，测试限于658 nm探测的瞬态体积光栅，尚未演示透镜或隔离器等完整元件。</li><li>T3反演采用玻尔兹曼近似；Treanor分布显示v≥3布居高得多，高阶振动动力学和Δn定量关系仍需进一步研究；最佳CO2压力约380±50 Torr，需He展宽与气室窗口，气氛CO2吸收已限制泵浦效率。</li></ul></article><article class="paper" id="paper-2611.13328" data-search="Hysteresis and mode switching in FIB engineered random laser diodes FIB工程化随机激光二极管中的滞后与模式切换 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>FIB工程化随机激光二极管中的滞后与模式切换</h3><a class="original" href="https://arxiv.org/abs/2611.13328" target="_blank" rel="noopener noreferrer">Hysteresis and mode switching in FIB engineered random laser diodes ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-09（UTC）</p><p class="reason">可据此判断是否值得将FIB腔面随机化用于紧凑非线性光源，并了解其效率代价、回滞窗与模式竞争测试方法。</p>
+<h4>研究问题</h4><p>传统半导体激光器的复杂非线性动力学通常依赖外腔、光注入或多段结构，体积大且难集成；已有脉冲激光烧蚀在FP激光器输出镜上引入随机缺陷的随机激光二极管，但缺陷尺寸和空间分布不可控、重复性差。问题是能否用可控的FIB图形化输出腔面，在单一FP激光二极管内形成随机反馈，并系统表征其电流相关光谱重构、功率回滞、脉冲记忆与定偏置模式切换。</p><h4>核心方法</h4><p>以商用AlGaInP FP激光二极管（635 nm，腔长1.45 mm、宽180 µm）为母器件，开封后在输出腔面用FIB按预设掩模随机铣槽：单元槽1 µm×10 µm，在180个位置中选32个（18%），Au+离子35 kV、290 pA、剂量0.8 nC/µm²，目标深约1 µm、轮廓实测约0.65 µm。随后在20 °C温控下做CW功率/光谱、100次上下扫回滞统计、5 µs/85 µs、0.7 V脉冲（190 mA直流偏置）及245 mA定流光谱采样（约110 ms/9 Hz）。相较早期脉冲烧蚀的不可控缺陷，掩模FIB提供可设计的随机散射腔面。</p>
+<h4>实验结果</h4><ul><li>FIB处理后器件在CW下阈值电流118 mA、斜率效率0.14 W/A、微分量子效率ηD=7%。</li><li>上下扫描的开关电流集合均值约200.6 mA与192.6 mA，平均回滞宽度约8 mA。</li><li>高态光脉冲持续时间均值33 µs、标准差9 µs。</li><li>模式竞争表现为Mode #8增强时其余模式集合同步减弱，呈明显反相关。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>该器件的合理定位是片上多稳态/非线性平台（光计算、储层计算探索），而非高效率或稳频源；ηD仅7%，阈值以上线宽在0.15–1.9 nm变化且随机跳模，定偏置下还有11个纵模间竞争。</li><li>回滞窗约8 mA、开关分布标准差0.6/1.2 mA而测试电流步进1 mA；高态还能越过电脉冲持续，特征寿命约8 µs，慢热涨落会影响状态占比。迁移到光记忆或脉冲整形时，偏置电流分辨率与温控需压过随机抖动和慢热漂移。</li><li>FIB槽的深度和边壁受有源/限制层与体材料刻蚀速率差及再沉积影响（目标约1 µm、实测约0.65 µm）；工艺移植前应以牺牲片标定剂量并评估图形邻近效应，否则随机反馈强度难重复。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>仅研究单一18%铣削比和固定槽深，且开关电流统计受1 mA电流步进限制；不同掩模/深度及长期可靠性尚未验证（后者为分析判断）。</li><li>效率代价明显：ηD由51%降至7%、阈值由90 mA升至118 mA，作者将低ηD归因于背向非导模散射损耗和腔面FIB损伤导致的非辐射复合增加，不太适合高功率或高能效场景。</li></ul></article><article class="paper" id="paper-2611.13743" data-search="Structural Perturbations and Full Field Evolution in Tapered Spun Ring-Core Fiber Amplifiers 锥形旋扭环芯光纤放大器中的结构扰动与全矢量模态场演化 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>锥形旋扭环芯光纤放大器中的结构扰动与全矢量模态场演化</h3><a class="original" href="https://arxiv.org/abs/2611.13743" target="_blank" rel="noopener noreferrer">Structural Perturbations and Full Field Evolution in Tapered Spun Ring-Core Fiber Amplifiers ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-10（UTC）</p><p class="reason">可快速判断扭距设计如何在抑制几何扰动与实现OAM模式转换之间取舍，并了解复模态保真度指标及模型的适用假设。</p>
+<h4>研究问题</h4><p>锥形旋扭环芯光纤放大器在高功率OAM放大中，几何缺陷（椭圆度、芯偏移）与螺旋扭距共同导致全矢量模态串扰；已有分析多侧重偏振或强度，缺少同时量化强度、相位与偏振演化的指标，也不清楚如何选择扭距以抑制扰动或实现模式转换。</p><h4>核心方法</h4><p>采用实验室坐标系下z相关周期螺旋结构的耦合模方程（CME）与稳态速率方程（RE）联合模型，计入局部反转与径向空间烧孔（RSHB）；对N=1芯偏移与N=2椭圆扰动按总角动量选择规则及相位匹配条件Δβ=βj−βq±NΥ=0处理，并定义归一化复模态保真度ℱ(z)同时涵盖强度、相位和偏振。仿真对象为3 m长Yb3+掺杂环芯锥形光纤，信号λs=1.040 µm、泵浦λp=0.976 µm、Pp=10 W、Ps=0.1 W、NA=0.11，后向包层泵浦，绝热taper下忽略taper诱导耦合。</p>
+<h4>实验结果</h4><ul><li>在椭圆扰动d2=0.3、Λ=5 mm条件下，输入LCP OAM11的归一化复模态保真度在四个传播位置保持100%、≈98%、≈98%、≈99%，显示短扭距可稳定该模式。</li><li>在芯偏移扰动d1=0.3、Λ=5 mm条件下，LCP OAM11几乎完全转到LCP OAM01；仿真中LCP OAM01获取约94%的总输出信号功率。</li><li>在输入LCP OAM01、芯偏移d1=0.3、Λ=2.3 mm时，输出端LCP OAM21获取约90%总输出信号功率，对应经LCP OAM11的级联转换。</li><li>在N=2椭圆扰动d2=0.3下，TM01对扰动的敏感性高于LCP OAM11。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>扭距是双刃剑：Λ=5 mm对N=2椭圆扰动保护LCP OAM11（保真度≈98–99%），但同一扭距对N=1芯偏移可在满足相位匹配后将功率转到LCP OAM01（≈94%）；放大器设计应按主导缺陷阶数选择Λ，而不是一味提高扭率。</li><li>长/短节距下的全矢量保真度对比可辅助识别制造缺陷类型：同一LCP OAM11在Λ=100 mm下，椭圆扰动使保真度降至≈27–52%，而芯偏移下仍≈99–100%；Λ=5 mm下芯偏移输出保真度却降至≈5%。</li><li>复模态保真度同时纳入强度、相位和偏振，适合作为OAM放大器/转换器的输出模式质量指标；仅测偏振可能漏判相位畸变，例如芯偏移转换后出现近乎平坦而非螺旋的相位分布。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>作者仅分别计算单一几何扰动（N=1或N=2），未合并多种扰动；论文明确称可扩展分析但未在本工作中完成。</li><li>全文为理论/数值仿真，无实验样机或实测验证；模型忽略绝热taper诱导耦合，且只包含l=0、1、2模式，未评估更高阶模和强taper场景。</li></ul></article><article class="paper" id="paper-2611.13341" data-search="Universal spectral shapes of nonlinear light scattering from laser-driven dilute-gas density gratings 激光驱动稀薄气体密度光栅非线性光散射的普适谱形 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>激光驱动稀薄气体密度光栅非线性光散射的普适谱形</h3><a class="original" href="https://arxiv.org/abs/2611.13341" target="_blank" rel="noopener noreferrer">Universal spectral shapes of nonlinear light scattering from laser-driven dilute-gas density gratings ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-09（UTC）</p><p class="reason">可快速掌握稀薄气体SBS增益谱的无量纲普适标度及‘相混合时间’线宽解释，用于判断测量谱或拟合模型是否可用。</p>
+<h4>研究问题</h4><p>研究低/中气压稀薄气体中激光驱动密度光栅的受激与相干光散射谱形：此时光栅间距小于粒子平均自由程，传统流体声学SBS图像失效。已有动理学模型多依赖BGK/Tenti等线性化碰撞算子，谱形缺乏物理直观性；论文要回答受激/相干谱如何由自发高斯密度涨落谱演化而来、因果性如何体现，以及增益与线宽应如何物理解释。</p><h4>核心方法</h4><p>从无碰撞玻尔兹曼方程出发，将激光有质动力作为外场，在麦克斯韦速度分布下求自由飞行微扰分布函数；用Sokhotski–Plemelj处理(Ω−Kv)^-1动力学共振，将三阶极化率和受激增益表示为Faddeeva函数一阶导数的组合，并由Hilbert变换给出实部，得到满足Kramers–Kronig关系与涨落–耗散定理的闭式谱。基准数据包括Ar 0.9 atm、296 K、585 nm染料激光、交叉角约179°，以及Kr 1 atm、约300 K、266 nm四倍频Nd:YAG、交叉角约175°。</p>
+<h4>实验结果</h4><ul><li>稀薄气体自发密度涨落谱为Gaussian；受激增益谱与相干散射谱可由Faddeeva函数导数映射得到，作者给出无量纲θ=Ω/(Kv0)下的通用闭式谱形。</li><li>该分析把稀薄气体非线性散射谱的带宽解释为相混合时间的量度，即平均热速度粒子穿过密度光栅间距所需时间，而非声子寿命。</li><li>相干散射谱Q(θ)的FWHM仅比自发密度涨落谱S(θ)宽约9%，但大θ端衰减更慢。</li><li>所给闭式谱与She等的Ar受激增益/损耗谱及Mironov等的Kr受激增益谱均吻合良好。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>在低气压SBS气体池或流动诊断中，当体系进入稀薄气体动理学区时，应优先用θ=Ω/(Kv0)和τ0=(Kv0)^-1解释线宽、拟合增益谱，避免把展宽误归因于声子寿命；该标度也可用于快速核对不同气压/气体下的谱形。</li><li>测得的SBS增益谱可用Stokes增益与anti-Stokes损耗等幅反号、以及Kramers–Kronig/涨落–耗散一致性做质量检查；若反号或色散关系不满足，应考虑碰撞、泵浦耗尽或标定问题。</li><li>该闭式谱可作为高能激光气体SBS脉冲压缩/合束的快速零维解析基线，用于筛选气压、波长与交叉角组合；但只能作为无碰撞稀薄气体近似，不能替代含碰撞或系统级增益优化。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文所用Ar/Kr基准是已发表实验数据，作者明确不认为本文方法能比既有模型给出更高的实验增益谱拟合精度。</li><li>推导以无碰撞玻尔兹曼方程为前提，适用于稀薄气体动理学区；论文还把‘该区能否为高功率激光脉冲压缩提供显著增益增强’列为未答的实际问题。</li><li>未涉及泵浦耗尽、碰撞算子、光学系统公差或整机实验验证，实际气体SBS装置需另行校核。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>激光驱动气体密度光栅：振动布居数调控与动理学散射谱的工程边界</h3><p>两项工作都利用激光在气体中写入密度/布居光栅，但物理机制与工程边界不同。振动布居数方案以4.356 µm、约2 nm带宽、20 ns泵浦在380±50 Torr CO2和约1 atm He中形成光栅，658 nm、170 ns探测测得≥92%一级衍射，响应约400 ns达峰并于1 µs衰减；其关键是红侧多步共振、碰撞展宽和探测同步，而4.2 µm泵浦可使效率降一个量级，且大气CO2吸收与预期损伤阈值仍限制放大。动理学谱工作从无碰撞玻尔兹曼方程导出受激/相干散射闭式谱，以θ=Ω/(Kv0)描述谱形，把线宽解释为相混合时间而非声子寿命，并用Ar/Kr已发表增益谱（约175°–179°交叉）验证。推断：做光束偏转/隔离时，应优先红侧共振、380 Torr附近和百纳秒同步窗，同时采用吹扫/密闭气路并实测损伤阈值；做SBS脉冲压缩或流动诊断时，低气压动理学区可先用θ判别谱宽来源，但碰撞、泵浦耗尽或高增益系统仍需扩展模型，不能直接把闭式谱当作整机增益设计。</p><div class="sources"><a href="#paper-2611.13242">利用振动布居数密度折射的分子气体光学</a> · <a href="#paper-2611.13341">激光驱动稀薄气体密度光栅非线性光散射的普适谱形</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>
