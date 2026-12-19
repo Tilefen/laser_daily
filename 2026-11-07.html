@@ -1,0 +1,142 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-11-07</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-11-07</h1><p class="lede">本期 4 篇，按阅读价值排序。</p><div class="metrics"><div><strong>4</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>以相位与时序状态为核心的在线诊断与调控</h3><p>基于当天样本的观察：四篇工作虽分属集成纳米激光、中红外超快探测、锁模动力学与多芯光纤，但都把相位或时序状态作为可测量与可调控变量。2611.09690用差频拍音判别共同注入锁定，2611.09841用时隙相位描述时间晶体，2611.10290用传输矩阵补偿芯间相位，2611.09783则使用时域门控放大相干尾场。该共性仅是样本层面的方法学观察，不宜外推为全行业趋势。</p><div class="sources"><a href="#paper-2611.09690">利用射频拍频探测集成纳米激光器对的注入锁定</a> · <a href="#paper-2611.09783">时间门控光学参量放大与中红外自由感应衰减信号的场分辨探测</a> · <a href="#paper-2611.09841">主动锁模半导体激光器中的离散时间晶体与异宿切换</a> · <a href="#paper-2611.10290">柔性多芯光子灯笼光纤的自适应波前整形</a></div></article><article class="trend"><h3>半导体激光器从输出指标转向锁定与分岔状态的可预测判据</h3><p>基于当天样本的推断：2611.09690与2611.09841分别从实验和理论处理半导体激光器的非平凡状态。前者以Arnold舌重叠界定双锁区域，并用2 MHz拍音给出直接射频标志；后者以保留载流子记忆的主方程给出时间晶体稳定区及无稳定区。两者共同提示，工程上不仅看阈值和功率，还要识别锁定/失锁、部分锁定及分岔边界；但样本仅覆盖一对器件与特定模型，不能断言行业普遍路线。</p><div class="sources"><a href="#paper-2611.09690">利用射频拍频探测集成纳米激光器对的注入锁定</a> · <a href="#paper-2611.09841">主动锁模半导体激光器中的离散时间晶体与异宿切换</a></div></article><article class="trend"><h3>用外部主动增益或自适应校正扩展弱信号与畸变光场的可用窗口</h3><p>基于当天样本的观察：2611.09783通过ZGP时间门控光学参量放大，把晚到中红外自由感应衰减提升到电光采样动态范围内；2611.10290通过波前整形和传输矩阵反演，补偿多芯光纤弯曲引起的芯间相位误差。两者均以额外主动资源换取更长的可观测时间或更高的空间聚焦质量，但分别受相位匹配与泵浦延时、光纤过渡段刚性和标定时间约束，属于不同技术路线的样本对照。</p><div class="sources"><a href="#paper-2611.09783">时间门控光学参量放大与中红外自由感应衰减信号的场分辨探测</a> · <a href="#paper-2611.10290">柔性多芯光子灯笼光纤的自适应波前整形</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2611.09690">利用射频拍频探测集成纳米激光器对的注入锁定</a><span>同一主激光经共享硅波导同时锁定两只波长失配的光子晶体纳米激光器，以2 MHz差频拍音标志双锁重叠区。 </span></li><li><a href="#paper-2611.09783">时间门控光学参量放大与中红外自由感应衰减信号的场分辨探测</a><span>用Cr:ZnS泵浦的ZGP时间门控OPA放大中红外FID，EOS电场×10、动态范围提升两个数量级，异丙醇C–C/C–O观测窗延长72%/66%。 </span></li><li><a href="#paper-2611.09841">主动锁模半导体激光器中的离散时间晶体与异宿切换</a><span>用保留载流子记忆的Haus主方程与有效运动方程，揭示主动锁模半导体激光器亚谐时间晶体态的层级、形成机制与无胜者竞争。 </span></li><li><a href="#paper-2611.10290">柔性多芯光子灯笼光纤的自适应波前整形</a><span>保偏多芯加光子灯笼光纤实现近全模控制，并用导星或反射法在线补偿弯曲相位。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2611.09690" data-search="Probing injection locking of an integrated nanolaser pair through RF beating 利用射频拍频探测集成纳米激光器对的注入锁定 CNRS CNRS laser">
+<div class="paper-meta"><span class="pill">CNRS</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>利用射频拍频探测集成纳米激光器对的注入锁定</h3><a class="original" href="https://arxiv.org/abs/2611.09690" target="_blank" rel="noopener noreferrer">Probing injection locking of an integrated nanolaser pair through RF beating ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-11-06（UTC）</p><p class="reason">读完可掌握共波导主注入下双纳米激光器的Arnold舌重叠判据及泵调制差频诊断方法，并判断其迁移到集成激光阵列同步与在线监测的可行性。</p>
+<h4>研究问题</h4><p>集成光子晶体纳米激光器阵列若要用同一外部主激光实现同步，面临工艺无序导致的百皮米级频率失配：注入强度与失谐必须同时覆盖所有从激光器的锁定范围，而且仅凭光谱难以区分单管锁定与多管同时锁定。已有耦合纳米激光器工作多利用腔间相互耦合，缺少对共同主激光全局锁定的实验验证与紧凑诊断手段。</p><h4>核心方法</h4><p>器件为SOI波导上的两只一维光子晶体纳米激光器，InP膜内含四层InGaAsP量子阱；因工艺无序，两管自由运转波长残差约270 pm。波导宽400 nm时耦合Qc≈4000，室温下用1064 nm连续光泵浦。可调谐主激光经光纤耦合注入公共总线波导，扫描注入波长与功率，记录两管锁定/失锁边界并绘制Arnold舌；再用AOM对两管泵浦分别施加5 MHz和7 MHz幅度调制，由光电二极管和电谱仪检测2 MHz差频拍音。耦合模场速率方程用于解释拍音出现的条件。</p>
+<h4>实验结果</h4><ul><li>两只纳米激光器在各自泵浦下测得阈值分别为350 µW和582 µW。</li><li>两只从激光器的Arnold舌随注入功率增大而展宽，并在Pinj≈−20 dBm开始重叠；重叠区内两只从激光器被同一主激光同时锁定。</li><li>在双锁重叠区，输出RF频谱出现2 MHz差频拍音；无锁定或仅单管锁定时该拍音不存在，可作为同时锁定的直接RF标志。</li><li>耦合模分析表明，RF调制响应不只由腔内光子数变化决定，还取决于腔场相对相位，因此拍音反映两腔的幅相耦合动力学。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>可将“独立泵浦调制+差频拍音”作为多激光器共主注入的在线判据：只有双锁且相位稳定时差频峰出现，适合筛查全局锁定/部分锁定；迁移前提是每只管可独立调制且PD/ESA带宽覆盖调制频率与差频。</li><li>保留约百pm量级的工艺致波长失配反而能把两只管的Arnold舌在注入功率-失谐图上分开，便于逐管标定；代价是注入功率需跨过舌重叠阈值（本器件约−20 dBm）。用于阵列同步或相干合束时，应把波长失配、波导传播相位和注入功率作为联合设计变量。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>（分析者判断）目前仅为一对器件的实验室演示，未验证更大阵列、不同波导间距/传播相位或温度工况；作者明确把同步检测各RF信号幅度与相位、区分部分锁定与全局锁定列为后续工作。</li><li>（分析者判断）论文未给出拍音信噪比、拍线宽、锁定保持时间或长期稳定性，也未量化注入功率校准与光谱仪分辨率对锁定边界提取的影响。</li></ul></article><article class="paper" id="paper-2611.09783" data-search="Time-gated optical-parametric-amplification and field-resolved detection of mid-infrared free-induction decay signals 时间门控光学参量放大与中红外自由感应衰减信号的场分辨探测 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>时间门控光学参量放大与中红外自由感应衰减信号的场分辨探测</h3><a class="original" href="https://arxiv.org/abs/2611.09783" target="_blank" rel="noopener noreferrer">Time-gated optical-parametric-amplification and field-resolved detection of mid-infrared free-induction decay signals ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-06（UTC）</p><p class="reason">可了解如何用时间门控ZGP OPA把中红外FID微弱尾场提升到EOS动态范围内，并评估其对宽带中红外测量系统灵敏度与动态范围的增益。</p>
+<h4>研究问题</h4><p>中红外场分辨光谱通过电光采样读取分子自由感应衰减（FID），但弱或宽振动模衰减快，尾场很快落入探测噪声，限制可观测相干时间、光谱分辨率与动态范围。核心问题是在不进一步提高样品激发的前提下，把晚到微弱FID提升到EOS探测器的动态范围。</p><h4>核心方法</h4><p>采用高重频Cr:ZnS锁模光源（1.4–2.8 µm、&lt;10 fs、25 MHz、12 nJ）：分束后透射光经Cr:ZnS多级放大到132 nJ（2 µm），用20 mm蓝宝石+5 mm CaF2及色散镜由230 fs压缩到44 fs；25%透射光在4 mm ZGP中经IPDFG产生中红外，75%反射光（100 nJ）经延迟线泵浦2 mm ZGP OPA，对MIR FID做与EOS同步扫描的时间门控放大。EOS以0.1 mm ZnSe片反射光为门控，在0.1 mm z切GaSe中II类相位匹配采样；谱学测试用3 mm ZnSe窗液态异丙醇并氮气吹扫。</p>
+<h4>实验结果</h4><ul><li>MIR信号经OPA后，EOS测得的电场强度增强10倍（原文口径为“amplification of 10”）。</li><li>OPA后EOS的SNR和DR在0 ps为133和115 dB，在2.71 ps为51和85 dB；原文给出相对无OPA为SNR提升2倍、DR提升2个数量级。</li><li>中红外光谱强度经OPA提升超过1个数量级。</li><li>异丙醇模型中，OPA将C–C伸缩模可观测时间窗口由4.78 ps延长至8.24 ps，增加72%。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>无OPA时从0 ps到2.71 ps，SNR由62降至25、DR由95降至65 dB；时间门控OPA后2.71 ps仍有SNR 51、DR 85 dB。推断对中红外场分辨探测，可在EOS前仅放大待测时间窗，以探测链路动态范围换取更长分子相干尾场，前提是ZGP内泵浦-信号延时与相位匹配稳定。</li><li>同一OPA还将C–O模可观测时长由4.39 ps延长到7.29 ps（+66%），说明增益可覆盖相邻指纹区；但文中2 µm泵浦焦斑为88/97 µm，迁移到其他波段时仍需重新平衡泵浦与MIR焦斑及ZGP相位匹配带宽。</li><li>OPA在泵浦与种子重叠时把平均功率由28 mW提高到129 mW（4.6倍），为高重频中红外仪器提供探测功率预算；但扩展泵浦功率时需同时解决ZGP声子吸收与杂质损耗，否则增益难以线性外推。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>分析者判断：验证限于液态异丙醇模型（3 mm ZnSe窗、氮气吹扫）和实验室EOS装置，未在复杂生物体液或强背景基质中测试，不能据此推断临床检测性能。</li><li>作者在展望中指出需提升泵浦功率并改进ZGP晶体以抑制声子吸收与杂质损耗；本文未给出功率扩展后的损伤阈值、热稳定性或长期稳定性数据。</li></ul></article><article class="paper" id="paper-2611.09841" data-search="Discrete time crystals and heteroclinic switching in actively mode-locked semiconductor lasers 主动锁模半导体激光器中的离散时间晶体与异宿切换 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>主动锁模半导体激光器中的离散时间晶体与异宿切换</h3><a class="original" href="https://arxiv.org/abs/2611.09841" target="_blank" rel="noopener noreferrer">Discrete time crystals and heteroclinic switching in actively mode-locked semiconductor lasers ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-06（UTC）</p><p class="reason">读完能知道亚谐时间晶体态的稳定顺序、增益耗尽导致脉冲重排的机理，以及重复率整数分频的设计边界。</p>
+<h4>研究问题</h4><p>主动锁模半导体激光器可在蓝失谐时出现亚谐时间晶体态，但已有延时微分方程模型因周期长而难以做分岔分析；传统Haus主方程又忽略往返间载流子记忆，因而脉冲抑制、TC态层级和态间转换机制尚不清楚。</p><h4>核心方法</h4><p>将载流子记忆以异步边界条件纳入Haus主方程，用pde2path伪弧长延拓做一/两参数分岔，并以2×10^5周次分裂步长模拟校验；再把N个高斯脉冲的能量、相对调制透过率最大值的位移和槽内局域增益作为变量，投影推导2N维有效运动方程，用DDE-Biftool延拓并与HME比较。相对已有工作，使此前难做分岔分析的记忆HME可延拓，并显式分离调制恢复力与增益耗尽漂移。</p>
+<h4>实验结果</h4><ul><li>四时隙分析中，TC2态出现为两种对称简并构型，每个脉冲后跟一个空时隙。</li><li>TC4支在两个折叠点间稳定，构型为四槽中一个脉冲、后接三个空槽。</li><li>两参数延拓显示TC2具有较大的存在与稳定区，而TC4仅限较小增益和失谐范围。</li><li>有效运动方程的周期解支在全局分岔点附近，其周期随与分岔点距离按约1/x发散。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>若要在不降低调制频率的前提下做整数分频，可把工作点放在蓝失谐侧，利用增益耗尽引起的脉冲漂移把幸存脉冲重新推近调制透过率最大值；迁移前需核对载流子恢复与调制周期的比值是否足以产生该漂移。</li><li>两参数稳定图可作为偏置与调制频偏的选点依据：TC2稳定区宽于TC4，但解共存、α=1.5时的复杂振荡区及无稳定TC区会压缩可用窗口，样机应留出远离分岔边界的裕量。</li><li>WLC的无限周期是理想化约化模型的极限预测；实际中噪声和相邻槽残余脉冲重叠会限制鞍点停留时间，若用于稳定重复率分频，应控制噪声并保证槽间隔离。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>论文为纯理论与数值分析，未给出器件实验或样机测试；所用N=4、τ=4约对应400 ps腔长和10 GHz调制，而文中引用的实验为约54 ns腔长、72次谐波，尺度差距很大。</li><li>有效运动方程假设小失谐、高斯脉冲和槽间良好分离，并忽略Kerr、电致伸缩等效应；附录采用周期增益边界，排除了自Q开关等慢时间不稳定性。</li></ul></article><article class="paper" id="paper-2611.10290" data-search="Adaptive wavefront shaping through flexible multicore photonic lantern fibres 柔性多芯光子灯笼光纤的自适应波前整形 机构待核验 display">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>柔性多芯光子灯笼光纤的自适应波前整形</h3><a class="original" href="https://arxiv.org/abs/2611.10290" target="_blank" rel="noopener noreferrer">Adaptive wavefront shaping through flexible multicore photonic lantern fibres ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-06（UTC）</p><p class="reason">读完可掌握模式匹配光子灯笼光纤的设计权衡、三种在线弯曲补偿的功率比与扩展瓶颈。</p>
+<h4>研究问题</h4><p>柔性光纤全息成像需要在光纤任意弯曲时仍把光聚焦到远端指定位置；多模光纤传输矩阵对弯曲极敏感，而多芯光纤芯间分离造成模式欠采样、衍射混叠和对比度下降。问题是在无法光学接触远端时恢复高对比度、任意位置的聚焦与成图。</p><h4>核心方法</h4><p>将98芯保偏MCF（约1 m）一端套F掺杂套管，约4 cm拉锥成21 μm多模波导，使输出模数约110与98芯匹配，测得NA≈0.2、平均偏振耦合约6%；用DMD在633 nm做波前整形和相移全息测TM，当前约10 s。弯曲只给每芯附加全局相位，模型T&#x27;=T0B（B为对角酉矩阵）；分别用远端导星（以单相机像素模拟）测新TM一行，以及反射矩阵共路参考行/外参考列反演B。</p>
+<h4>实验结果</h4><ul><li>模数匹配后，理论最大可整形功率比例为η=Nc/Nd≈0.9。</li><li>导星辅助在线补偿后，远端均值功率比pbar=0.62。</li><li>共路参考反射法校正后，远端均值功率比pbar=0.42。</li><li>外参考反射法校正后，远端均值功率比pbar=0.59。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>完整TM下初始均值功率比0.66，光纤弯曲且未补偿时降至0.07，导星校正后回到0.62；说明对角弯曲算符抓住主要芯间相位误差，但残余模斑结构畸变和测量噪声仍使性能未完全回到初始值。迁移到柔性链路时，在线标定应重点估计Nc个芯相位，同时控制其他模式扰动。</li><li>外参考反射法原理上可用单次探测同时获得弯曲算符全部元素，适合向数千芯扩展；但单核探测仅0.33，受输入面高阶衍射杂散光淹没，合并5个核心测量后可到0.59。工程上需考虑输入面斜切/抛光、把整形器尽量靠近输入面像面并做多核平均。</li><li>锥形灯笼过渡区本身对弯曲高度敏感，且其退化不像多模光纤那样形成局部等晕斑，而是在整个远端面上近似均匀下降；因此封装时应把该短过渡区刚固定，例如置于刚性针或毛细管内。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>导星法目前只用单个相机像素模拟，真实端面荧光导星还需额外封装；导星法和共路反射法均需Nc次顺序测量，向数千芯扩展会限制校正速率。</li><li>锥形灯笼段必须保持刚性和未弯，论文补偿的是MCF段弯曲；外参考反射法受输入面杂散背反射限制，且当前为633 nm原理实验，未展示整机或在体验证。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>失配、弱信号与相位漂移下的在线状态判别及窗口扩展</h3><p>以下为基于样本的推断。三条路线都在系统偏离理想工作点时，用可测的相位或时序量换取可用窗口。2611.09690以共享波导注入并映射Arnold舌，在双锁重叠区利用5 MHz与7 MHz泵浦调制产生2 MHz拍音，适用片上激光阵列同步，但前提是各管可独立调制且电谱仪覆盖差频，注入功率需跨过舌重叠阈值。2611.09783在电光采样前用ZGP时间门控OPA只放大晚到自由感应衰减，电场增强10倍，2.71 ps处动态范围仍为85 dB，适合弱相干尾场测量；代价是泵浦-种子延时与Ⅱ类相位匹配须稳定，且验证限于液态异丙醇。2611.10290测量传输矩阵并以导星或反射法反演弯曲对角相位，导星校正后均值功率比0.62、外参考法0.59，适合柔性多芯光束整形；但光子灯笼过渡段必须刚性固定，顺序测量向更多芯扩展会限制校正速率。工程选型上，若只需判别锁定/失锁，优先采用拍音或类似离散状态标志；若瓶颈是微弱尾场而非空间畸变，采用时域门控增益；若为空间相位漂移，则用传输矩阵校正，并须把标定耗时计入闭环控制带宽。</p><div class="sources"><a href="#paper-2611.09690">利用射频拍频探测集成纳米激光器对的注入锁定</a> · <a href="#paper-2611.09783">时间门控光学参量放大与中红外自由感应衰减信号的场分辨探测</a> · <a href="#paper-2611.10290">柔性多芯光子灯笼光纤的自适应波前整形</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>
