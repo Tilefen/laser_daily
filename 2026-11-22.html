@@ -1,0 +1,118 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-11-22</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-11-22</h1><p class="lede">本期 1 篇，按阅读价值排序。</p><div class="metrics"><div><strong>1</strong>全文解读</div><div><strong>0</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><p class="muted">本期没有足够的跨论文证据生成趋势判断。</p></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2611.30266">通过精密处理光纤实现传输中计算</a><span>在弱FBG光纤上用8级反射权重实现无源传输中卷积，单波MNIST/MIT-BIH准确率87.90%/79.07%，并做四波WDM。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2611.30266" data-search="Computation in flight through precision-processed optical fiber 通过精密处理光纤实现传输中计算 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>通过精密处理光纤实现传输中计算</h3><a class="original" href="https://arxiv.org/abs/2611.30266" target="_blank" rel="noopener noreferrer">Computation in flight through precision-processed optical fiber ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-11-23（UTC）</p><p class="reason">读完能知道如何用准分子激光相位掩模在连续光纤上写入多级弱FBG，把固定卷积核嵌入传输链路，以及WDM扩展的精度-损耗-串扰代价。</p>
+<h4>研究问题</h4><p>分布式传感与AI集群中，传统“先传输后计算”需光电转换、缓冲与调度，数据搬运成为瓶颈；现有MZI网格、色散卷积和相干张量处理器多为独立有源模块，难以直接嵌入传输光纤。论文要验证能否在光传播过程中由无源光纤器件完成固定线性卷积，同时不破坏前向数据流。</p><h4>核心方法</h4><p>方案为FBG-CA：沿光纤写入空间分布的弱FBG，以纵向位置对应时延、布拉格波长对应WDM通道、脉冲计数控制1–7个子FBG的反射强度（加未曝光0态成8级权重）；反向反射分量按强度延迟累加得到卷积，前向弱扰动信号继续传输。写入用UV透明涂覆光纤、248 nm准分子激光、可编程快门、相位掩模与光纤长度计量同步，连续走纤自动编码；并用QAT+SAM训练抵抗量化与制造偏差。</p>
+<h4>实验结果</h4><ul><li>单波1440 m计算光纤上，实测卷积相关系数0.987；分类准确率87.90%（MNIST十类）和79.07%（MIT-BIH三类）。</li><li>单波MNIST实现估计聚合吞吐288 GOPS，计算光纤长度1440 m。</li><li>分布式FBG提取后，重建MNIST图像平均SSIM 0.9930，MIT-BIH心拍波形MSE 0.005826。</li><li>四通道WDM实现四类Fashion-MNIST准确率92.25%，估计吞吐115.2 GOPS。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>该结构本质是光纤抽头延迟线：采用宽带/低相干光源使各段反射按强度叠加，可避免相干干涉；但约2000节、单节反射率约10^-4的分布式提取会带来约20%前向功率下降（0.97 dB）。适合链路中固定或慢变的相关、匹配滤波和特征提取。</li><li>对离散多级光栅权重，QAT+SAM可把量化与制造偏差纳入训练；在实测扰动模型下模拟准确率87.51%、性能下降仅2.2个百分点，说明硬件感知训练可迁移到其他有限反射级数或离散权重光子器件。</li><li>WDM可把多个波长核共纤并行，但会引入波长-位置误差、谱重叠、通道串扰和波长相关损耗。若扩展至8×100 GBaud，架构外推可达1.6 POPS/m，但论文明确该值为理想估计，实际受写入间距与精度、收发带宽、累积损耗和色散限制。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>权重由非易失折射率结构固定，架构仅适合固定或慢变卷积核；热/应变调谐只提供后校准和有限调整，有符号权重需差分编码/平衡探测等，论文未做实验验证。</li><li>288/115.2 GOPS为实验条件下估计吞吐，1.6 POPS/m为理想外推；实际受FBG写入间距与精度、收发带宽、累积损耗、动态范围和色散/串扰限制，且WDM制造复杂度使相对GPU精度降幅大于单波（92.25% vs 94.82%）。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>弱FBG分布式光纤卷积的写入工艺窗口与WDM扩展取舍</h3><p>器件结构上，FBG-CA沿光纤连续写入弱FBG：纵向位置映射时延，布拉格波长映射WDM通道，以1–7个子FBG脉冲计数加未曝光0态构成8级反射权重；宽带光源使各段反射按强度叠加，避免相干干涉，权重由非易失折射率结构固定。工艺窗口方面，248 nm准分子激光经相位掩模与可编程快门曝光，光纤长度计量单元同步快门时序与相位掩模地址，实现UV透明涂覆连续走纤自动编码；关键约束是单节极低反射率与节数的折中，约2000节累计带来约20%前向功率损失（0.97 dB），须在不中断前向数据流的前提下控制链路功率预算。测试条件差异明显：单波1440 m链路上卷积相关系数0.987，MNIST/MIT-BIH准确率87.90%/79.07%，估计288 GOPS；四通道WDM在Fashion-MNIST上达92.25%，估计115.2 GOPS，但通道相关系数降至0.917–0.968，谱重叠、串扰与波长相关损耗上升，1.6 POPS/m仅为理想外推。推断：工程上宜先用于固定或慢变卷积核的链路内匹配滤波与特征提取；若扩展WDM，应优先做通道隔离与损耗预算，并用QAT+SAM等硬件感知训练吸收量化与写入偏差（实测退化约2.2个百分点），热/应变调谐仅可作有限后校准。</p><div class="sources"><a href="#paper-2611.30266">通过精密处理光纤实现传输中计算</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>
