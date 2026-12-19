@@ -1,0 +1,142 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>激光与光学设计日报 · 2026-12-06</title>
+<style>
+:root{
+  --bg:#f7f7f5;--surface:#ffffff;--ink:#1f2421;--muted:#6b726e;
+  --line:#e3e6e2;--accent:#0f766e;--accent-soft:#e5f3f0;--chip:#eef1ee;
+  --notice-bg:#fdf6e3;--notice-line:#e7d9b8;--topic-bg:#173a35;--topic-ink:#eaf3f0;--topic-link:#7fd4c8;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141615;--surface:#1c1f1d;--ink:#e8eae7;--muted:#9aa39d;
+    --line:#2e3330;--accent:#5ec4b8;--accent-soft:#16302d;--chip:#262a28;
+    --notice-bg:#2e2a1c;--notice-line:#4a4130;--topic-bg:#122b27;--topic-ink:#e2efeb;--topic-link:#7fd4c8;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{max-width:1000px;margin:0 auto;padding:28px 24px 18px;display:flex;justify-content:space-between;
+  align-items:baseline;gap:16px}
+.brand{color:var(--ink);font-weight:700;font-size:14px;letter-spacing:.12em}
+header span{font-size:12.5px;color:var(--muted)}
+.site-nav{margin:0;padding:0;border:0;gap:8px 22px;font-size:14px}
+.site-nav a{padding:4px 0;color:var(--muted)}
+.site-nav a[aria-current="page"]{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 14px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:20px;letter-spacing:-.01em;margin:0 0 18px}
+h2 .no{color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.22em}
+h3{font-size:17.5px;line-height:1.5;margin:0 0 8px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:15.5px}
+.muted{color:var(--muted);font-size:13px}
+.metrics{display:flex;flex-wrap:wrap;gap:40px;margin:22px 0;padding:16px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{font-size:12.5px;color:var(--muted)}
+.metrics strong{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.notice{margin:16px 0;padding:12px 16px;font-size:14px;background:var(--notice-bg);
+  border:1px solid var(--notice-line);border-radius:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:12px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+section{margin-top:44px;scroll-margin-top:16px}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.trend{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.trend p{font-size:14.5px}
+.sources{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.briefs{list-style:none;margin:0;padding:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px}
+.briefs li{padding:14px 20px;border-top:1px solid var(--line)}
+.briefs li:first-child{border-top:none}
+.briefs li a{font-weight:600;color:var(--ink)}
+.briefs li a:hover{color:var(--accent);text-decoration:none}
+.briefs li span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+input{width:100%;margin:0 0 18px;padding:12px 16px;font:inherit;font-size:14.5px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgb(0 0 0/.03);padding:26px 30px;margin:20px 0}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;
+  font-size:12.5px;color:var(--muted)}
+.paper-meta>span{color:var(--accent);letter-spacing:.08em}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--accent);font-size:12px;font-weight:600}
+.original{display:inline-block;margin:2px 0 4px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.reason{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--accent);font-size:14.5px}
+.paper ul{margin:6px 0;padding-left:22px}
+li{margin:5px 0}
+.insight{margin:18px 0;padding:14px 18px;background:var(--chip);border-radius:10px}
+.insight h4{margin-top:4px;color:var(--accent)}
+.insight small{margin-left:6px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.topic{padding:24px 26px;border-radius:12px;background:var(--topic-bg);color:var(--topic-ink)}
+.topic a{color:var(--topic-link)}
+.archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.edition{display:block;padding:20px 22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink)}
+.edition:hover{border-color:var(--accent);text-decoration:none}
+.edition h2{margin:4px 0 6px;font-size:18px}
+.edition p{margin:0 0 8px;font-size:14px;color:var(--muted)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+.section-heading h2{margin:0}
+.section-heading>a{font-size:13.5px;white-space:nowrap}
+.library-preview{display:grid;gap:12px}
+.library-preview .edition h3{margin:4px 0 6px}
+.library-preview .edition .original{display:block;font-size:12.5px}
+.reading-link{display:inline-block;font-size:13px;margin:4px 0 8px;font-weight:600}
+.empty{margin-top:20px;padding:36px 30px;background:var(--surface);
+  border:1px dashed var(--line);border-radius:12px}
+.steps{padding:14px 0;color:var(--accent);font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:640px){
+  header{padding:22px 18px 14px}
+  main{padding:4px 18px 32px}
+  h1{font-size:25px}
+  .metrics{gap:24px}
+  .paper{padding:20px 18px}
+  .topic{padding:20px}
+}
+</style></head><body class="">
+<header><a class="brand" href="index.html">LASER / OPTICS LAB</a><nav class="site-nav" aria-label="主导航"><a href="daily/index.html" aria-current="page">日报</a><a href="papers/index.html">论文索引</a></nav></header>
+<main><div class="eyebrow">LASER / OPTICS LAB · 激光与光学设计日报</div><h1>激光与光学设计日报 · 2026-12-06</h1><p class="lede">本期 4 篇，按阅读价值排序。</p><div class="metrics"><div><strong>4</strong>全文解读</div><div><strong>1</strong>优先团队</div><div><strong>0</strong>待重试</div></div><nav><a href="#trends">样本观察</a><a href="#briefs">今日速览</a><a href="#digest">全文解读</a><a href="#topic">今日专题</a></nav><section id="trends"><h2><span class="no">01</span>当日样本观察</h2><div class="trends"><article class="trend"><h3>样本观察：物理层标定与漂移控制决定光学系统的实际可用性能</h3><p>仅就当天4篇样本看，限制性能的往往不是名义结构，而是未建模损耗、逐通道差异和时变漂移：VUV腔受未镀膜晶体Fresnel损耗与臭氧污染制约，多纤扫描存在幅值差异和20–350 µs触发延迟，可编程光子芯片依赖含制造误差的标定模型，伊辛机则受读出偏差影响。此为样本归纳与推断，不能外推全行业。</p><div class="sources"><a href="#paper-2612.10887">面向²²⁹Th核钟的高功率全固态连续波真空紫外激光器</a> · <a href="#paper-2612.11258">用于可扩展激光投影的多路复用光纤扫描架构</a> · <a href="#paper-2612.10367">神经网络控制光子集成电路的任意光谱合成：数值研究</a> · <a href="#paper-2612.10119">测量驱动光子优化的精度、记忆与读出设计</a></div></article><article class="trend"><h3>样本观察：复用与并行结构以补偿和整定开销换取扩展能力</h3><p>当天样本中，多纤共用单个压电振子、MZI–微环混合级联共享耦合器、以及并行对角读出，都以复用或并行换取通道数、面积或采集次数；代价是器件差异、解简并难度和读出预算。相关论文分别用逐纤轨迹映射、可微模型训练和采集成本分析应对。该观察仅基于这些样本，属于推断。</p><div class="sources"><a href="#paper-2612.11258">用于可扩展激光投影的多路复用光纤扫描架构</a> · <a href="#paper-2612.10367">神经网络控制光子集成电路的任意光谱合成：数值研究</a> · <a href="#paper-2612.10119">测量驱动光子优化的精度、记忆与读出设计</a></div></article><article class="trend"><h3>样本观察：峰值演示与长期稳定、端到端加速之间仍有验证差距</h3><p>4篇样本的验证层级差异明显：VUV腔演示了152 µW但小时尺度下降10.5%，多纤投影为0.5–1 Hz概念验证，可编程光子电路和并行读出主要为数值或小规模验证，后者明确未测得光学读出时间与加速。基于此样本，验收应同时考察长期稳定性、帧率和端到端时延，而非只看峰值指标。</p><div class="sources"><a href="#paper-2612.10887">面向²²⁹Th核钟的高功率全固态连续波真空紫外激光器</a> · <a href="#paper-2612.11258">用于可扩展激光投影的多路复用光纤扫描架构</a> · <a href="#paper-2612.10367">神经网络控制光子集成电路的任意光谱合成：数值研究</a> · <a href="#paper-2612.10119">测量驱动光子优化的精度、记忆与读出设计</a></div></article></div></section><section id="briefs"><h2><span class="no">02</span>今日速览</h2><ol class="briefs"><li><a href="#paper-2612.10887">面向²²⁹Th核钟的高功率全固态连续波真空紫外激光器</a><span>腔增强296.8 nm倍频产生148.4 nm，最高连续波VUV功率152±26 µW，效率3.75×10⁻⁶ µW/mW²，较此前纪录提升15倍。 </span></li><li><a href="#paper-2612.11258">用于可扩展激光投影的多路复用光纤扫描架构</a><span>六根单模光纤分两层共用一个压电振子，以500 Hz谐振螺旋扫描和逐纤轨迹映射实现拼接投影，面积达单场平均4.3倍。 </span></li><li><a href="#paper-2612.10367">神经网络控制光子集成电路的任意光谱合成：数值研究</a><span>数值比较六类可编程光子电路，发现MZI-微环混合级联光谱拟合最优，并用精确可微电路模型训练的神经网络显著降低整定计算量。 </span></li><li><a href="#paper-2612.10119">测量驱动光子优化的精度、记忆与读出设计</a><span>以禁对角N皇后为基准，分析光子优化中光学读出的采集成本、存储偏差与并行读出几何，8×8实验未证实加速。 </span></li></ol></section><section id="digest"><h2><span class="no">03</span>重点论文 · 全文 insight</h2><input id="search" type="search" placeholder="筛选标题、机构、标签…" aria-label="筛选论文"><article class="paper" id="paper-2612.10887" data-search="A high-power solid-state continuous-wave vacuum ultraviolet laser for $^{229}$Th nuclear clocks 面向²²⁹Th核钟的高功率全固态连续波真空紫外激光器 IPG Photonics / NIST IPG Photonics NIST laser">
+<div class="paper-meta"><span class="pill">IPG Photonics</span><span class="pill">NIST</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>面向²²⁹Th核钟的高功率全固态连续波真空紫外激光器</h3><a class="original" href="https://arxiv.org/abs/2612.10887" target="_blank" rel="noopener noreferrer">A high-power solid-state continuous-wave vacuum ultraviolet laser for $^{229}$Th nuclear clocks ↗</a>
+
+<p class="muted">全文机构行（模型提取） · 论文更新于 2026-12-07（UTC）</p><p class="reason">读完能掌握高功率CW VUV腔增强SHG的腔参数、阻抗匹配和二向色输出耦合取舍，以及VUV污染与稳定性瓶颈。</p>
+<h4>研究问题</h4><p>²²⁹Th核钟依赖148.4 nm连续波VUV激光，但现有固态方案受限于功率：随机准相位匹配SBO仅nW级，Cd蒸气约10 µW且不利紧凑固态集成，周期极化BMF仅48 pW；需要可确定性扩展功率、且能与晶体核钟兼容的全固态腔增强倍频光源。</p><h4>核心方法</h4><p>以商用296.8 nm连续激光为基频，使用IPG开发生长的倍频晶体，先在单通中优化入射角和温度，再放入蝶形增强腔进行腔内SHG；输入镜R=90.04%，晶体处束腰约22.2 µm，二向色镜按Brewster角分离并输出VUV，腔置于真空室并连续通入含臭氧的氧/臭氧混合气，用CsI涂层PMT测量148.4 nm功率。</p>
+<h4>实验结果</h4><ul><li>在148.4 nm连续波输出上获得(152±26) µW，为作者所知该波长连续波激光最高功率。</li><li>真空中VUV功率随腔内基频功率呈二次方增长，拟合转换效率η=(3.75±0.13)×10⁻⁶ µW/mW²，误差为95%置信区间。</li><li>臭氧吹扫缺失时VUV功率在数分钟内下降超过75%，因此真空腔内需连续臭氧/氧气吹扫以抑制吸收和污染。</li><li>连续臭氧吹扫下，约1小时尺度内VUV功率下降10.5%。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>在紫外/真空紫外腔内倍频中，把二向色镜置于Brewster角，可同时分离VUV输出并充当p偏振基频的偏振元件；该结构还适合Hänsch-Couillaud锁定。迁移时需保证晶体相位匹配对应p偏振，并评估二向色镜的VUV反射率与基频插入损耗。</li><li>无镀膜晶体的Fresnel损耗主导腔内损耗时，输入镜反射率应接近晶体透射率；本文R=90.04%仅略欠耦合，就使增强因子7.54达到最大值7.69的98.02%。若改用Brewster切割或AR镀膜降低损耗，必须重新匹配输入镜R，否则易落入欠耦合区而快速损失增强因子。</li><li>VUV腔内痕量氧、臭氧和碳氢化合物会造成强吸收与表面污染；本文臭氧吹扫避免了数分钟内&gt;75%的功率骤降，但小时尺度仍下降10.5%。工程上宜同时考虑氮气充填/密封干燥、低出气材料与在线功率监测。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>VUV功率在约1小时内下降10.5%，而腔内基频仅波动0.73%；作者明确表示VUV下降机理未明，长期稳定性尚未解决。</li><li>当前为实验室台面演示；10 mm长晶体、AR/Brewster切割、更小焦点等至少10倍或数倍提升均为作者展望，尚未在本工作验证；论文未给出线宽/频率噪声及与²²⁹Th核钟闭环集成数据。</li></ul></article><article class="paper" id="paper-2612.11258" data-search="Multiplexed fiber scanning architecture for scalable laser projection 用于可扩展激光投影的多路复用光纤扫描架构 机构待核验 laser">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★★☆</span></div>
+<h3>用于可扩展激光投影的多路复用光纤扫描架构</h3><a class="original" href="https://arxiv.org/abs/2612.11258" target="_blank" rel="noopener noreferrer">Multiplexed fiber scanning architecture for scalable laser projection ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-07（UTC）</p><p class="reason">读完可掌握共享一维执行器实现多纤二维螺旋投影的装调、时序同步、逐通道轨迹标定与拼接方法，并了解其面积扩展、分辨率与帧率取舍。</p>
+<h4>研究问题</h4><p>传统像素阵列显示提高分辨率依赖更多可寻址发光或调制单元，制造与控制复杂度上升；激光扫描投影虽可用时间调制生成图像，但增加扫描通道和投影面积通常需要每通道独立扫描器，或使用复杂多光束大镜面。论文要解决如何在单一紧凑一维压电执行器上复用多根扫描光纤，实现二维螺旋扫描、重叠视场拼接和大面积投影。</p><h4>核心方法</h4><p>在单一压电弯曲振子上按1×1、1×2、2×3（行×列）布置SM600单模光纤，槽距0.5 mm、悬臂调至约500 Hz谐振；用单路斜坡正弦驱动，借夹具内壁接触耦合正交运动，竖螺钉调圆形度。三路&lt;5 mW、635 nm红光经双胶合准直器耦合入纤，二进制调制最高2 MHz；采集卡与微控制器用数字触发同步，并补偿20–350 µs输出延迟及毫秒级起振延迟。投影镜头后2 m处椭圆扫描场约27.9 cm²、光斑FWHM 376.8 µm。图像映射到实测螺旋轨迹，用参考“R”图案缩放对齐各纤，速度相关消隐改善中心过曝。</p>
+<h4>实验结果</h4><ul><li>2×3六纤配置中，六根光纤共用一个压电振子；以每场最大中心正方形为参考，单场平均面积21.4 cm²，缩放对齐后的拼接投影面积92.3 cm²，为单场平均值的4.3倍。</li><li>在2 m投影距离下，2000点/转的等效圆扫描周向采样间隔估计为93.6 µm，约为每个光斑直径4个采样间隔。</li><li>微控制器输出相对公共数字触发波形的延迟实测为20–350 µs（示波器测量），是激光调制序列对齐物理扫描起点时需补偿的时序量。</li><li>在5 m距离投影USAF-1951靶标时，均匀时间采样比速度相关消隐保留更多有效点，并在水平和垂直方向均呈现更细的可分辨线特征，说明消隐以降低中心分辨率换取亮度均匀性。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>共享一维振子可把扫描通道数从执行器数解耦，但实测各纤幅值、椭圆轨迹和延迟并不一致；工程化时应把逐纤PSD轨迹测量、时延标定和数字图像预畸变纳入装调流程，而非要求机械轨迹完全相同。</li><li>速度相关消隐本质上是牺牲有效采样点的二值时空抖动，适合低成本TTL调制且亮度均匀性优先的场景；若中心分辨率关键，应改用激光电流或脉宽模拟调制，或按半径调整驻留与采样策略。</li><li>扫描尺寸与光斑随距离近似等比缩放，采样间隔与光斑直径之比基本不随投影距离变化；因此该采样-光斑匹配设计可外推到不同投影距离，但分辨率仍同时受光斑尺寸与采样密度约束。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>演示为台式概念验证：单色红光、帧率仅0.5–1 Hz，无法实时观看；论文指出用于AR/VR还需RGB激光、提升帧率并小型化投影镜头与耦合光学。</li><li>速度相关消隐会降低中心可分辨细节；各纤轨迹和幅值差异来源（阻尼、驱动耦合、装配公差）未逐项表征，扩展通道或提高频率时需控制光纤长度、夹持一致性和相位同步。</li></ul></article><article class="paper" id="paper-2612.10367" data-search="Arbitrary Spectral Synthesis with Neural-Network-Controlled Photonic Integrated Circuits: A Numerical Study 神经网络控制光子集成电路的任意光谱合成：数值研究 机构待核验 optical_design">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>神经网络控制光子集成电路的任意光谱合成：数值研究</h3><a class="original" href="https://arxiv.org/abs/2612.10367" target="_blank" rel="noopener noreferrer">Arbitrary Spectral Synthesis with Neural-Network-Controlled Photonic Integrated Circuits: A Numerical Study ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-07（UTC）</p><p class="reason">读完可了解可编程MZI–微环滤波器为何难以整定，以及如何用可微物理模型训练神经网络作为LSQ初值、并用一次性标定把目标搜索移到离线。</p>
+<h4>研究问题</h4><p>可编程光子集成电路在流片后几何固定，需反求数十个调制器设置以逼近任意目标光谱；该逆问题高维、非凸且高度简并，不同设置可给出近同光谱，随机多起点最小二乘代价大，在硬件上每次评估还需实测。</p><h4>核心方法</h4><p>数值比较六类前馈电路：无环MZI晶格、全通环链、MZI–微环混合级联、二叉分裂树、Reck和Clements网格。混合级联每单元含输入/输出耦合器、两臂及每臂一个可调全通环，共6N+1个调制器；N=8时49个。采用2 µm×220 nm硅条形波导、TE基模，1550 nm处neff=2.82、ng=3.72，损耗1 dB/cm，窗口1540–1560 nm。用精确雅可比LSQ在200点拟合网格、约1991点评分；神经网络通过PyTorch可微精确电路模型以光谱损失无标签训练，并比较设置回归、谱网络和混合损失，最终加入边沿损失、抖动网格与在线生成光谱；还测试多head/MDN及8个73参数模拟芯片的800谱标定。</p>
+<h4>实验结果</h4><ul><li>六类前馈电路在相同物理、目标与拟合流程下比较，最大尺寸的混合MZI–微环级联误差最低，比次优的MZI晶格和Reck网格低2倍以上，而后两者使用更多调制器。</li><li>N=8时，一个经可微电路模型训练的谱网络预测经一次LSQ精修，比单次随机起点好8.5倍，并与约750次随机起点LSQ的最好结果相当。</li><li>64分量谱MDN的64个中心各经一次LSQ，在N=8达到6.7×10^-5中位MSE、42 core-s/目标，误差约为4,096次随机起点的一半，计算量少60倍。</li><li>在8个含制造扰动的模拟芯片上，网络在真实或标定模型上细调后，中位误差分别从1.43/1.53倍降至1.20/1.26倍于理想电路中位数。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>在简并可编程光学器件整定中，用可微精确正向模型做无标签光谱训练比回归LSQ设置标签更可靠：标签回归会把不同解平均成不复现目标的中间设置。可迁移到可调滤波器/光谱整形器的离线整定，前提是正向模型精确可微且训练覆盖目标谱类。</li><li>可编程滤波器架构取舍上，环加载MZI级联用微环产生锐边、非平衡MZI产生宽特征，并由输出耦合器回收两臂光；树/网格将光分到多波导却单端口读取会损失光。但微环非线性同时提高简并度，随机起点需求随尺寸上升，设计与整定算法需一起优化。</li><li>可调光子芯片可先测少量谱标定含制造误差的模型，再把逐目标优化移到离线，网络只需短时微调；若模型漏掉主导物理，标定残差会升高且拟合显著变差，应把残差作为模型验收指标。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>全部结果来自数值仿真；8个芯片是带73个未知参数扰动的仿真芯片，未给出流片实测，真实硬件噪声、漂移和测量误差下的表现未验证。</li><li>网络只服务单一电路，只有随机起点成本高的高表达电路才值得训练；最困难的目标仍受电路表达能力限制，优化不能消除。</li></ul></article><article class="paper" id="paper-2612.10119" data-search="Precision, Memory and Read-Out Design for Measurement-Driven Photonic Optimization 测量驱动光子优化的精度、记忆与读出设计 机构待核验 display">
+<div class="paper-meta"><span class="pill">机构待核验</span><span>阅读优先级 ★★★☆☆</span></div>
+<h3>测量驱动光子优化的精度、记忆与读出设计</h3><a class="original" href="https://arxiv.org/abs/2612.10119" target="_blank" rel="noopener noreferrer">Precision, Memory and Read-Out Design for Measurement-Driven Photonic Optimization ↗</a>
+
+<p class="muted">作者机构中未确认目标大公司 · 论文更新于 2026-12-06（UTC）</p><p class="reason">可快速了解SLM空间光子伊辛机读出光路的设计取舍、光子预算与Amdahl瓶颈，但并行读出未搭建且无加速实证。</p>
+<h4>研究问题</h4><p>测量驱动光子优化中，光学测量给出能量，数字控制器决定配置更新。额外读取移除分数能否抵消采集与噪声成本、测量值应存储还是重测、以及如何用并行光学读出一次获得能量和全部分数，是系统设计需回答的问题。</p><h4>核心方法</h4><p>以禁对角N皇后为基准，将棋盘编码为排列，比较均匀交换与按移除分数加权的知情交换；标量读出需读取当前板和N个移除板（N+3次采集）。相对逐次标量读出，并行方案把格点映射到(r+c,r−c)网格，用双路变形/柱面光学沿一轴成像、另一轴做傅里叶变换，狭缝只取零空间频率，从而一次获得4N−2个对角占据强度。实验在SLM上用双帧辅助自旋编码测量标量能量，并用测得能量驱动Metropolis搜索。</p>
+<h4>实验结果</h4><ul><li>8×8掩模实验中，三个掩模的成功次数分别为10、5、2次（精确95%二项区间：69–100%、19–81%、2.5–56%），只验证了用测得标量能量做搜索。</li><li>在匹配轨迹比较中，按并行读出自付的知情搜索比均匀搜索高6.0、9.6、2.0、25.2个百分点。</li><li>在(20,15)案例中，保留读数后知情搜索相对均匀搜索的差值变为+11.8个百分点（95%区间7.4–16.6），相对新鲜读数排序发生反转。</li><li>理想投影几何下，分辨检测对角通道所需的占据位输入光子预算为O(N^2 ln N)，这是分析界而非实测结果。</li></ul>
+<div class="insight"><h4>工程启示 <small>分析推断</small></h4><ul><li>采集次数与存储策略会改变算法排序：标量知情搜索每步需N+3次采集而均匀搜索仅2次，若硬件读出慢于被替代的数字更新，额外信息反成负担。设计光子加速器应先按每步读出次数、存储刷新和控制器使用读数的时间建模。</li><li>并行对角读出用柱面光学+一维傅里叶狭缝实现通道分辨；按泊松分析，单皇后计数可对数增长，占据位光子预算O(N^2 ln N)，而汇总探测需Ω(N^3)。这支持通道分辨读出架构，但论文未搭建也未测功率优势，迁移前需实测插损、串扰和相位误差。</li><li>控制器已知皇后位置即可数字维护占据数和分数，存储并行读出的采集节省可由数字分数达到相同轨迹；因此光学并行读出的价值应体现在缩短读出时间，而不是减少采集次数。密集Ising每步O(N)场更新或O(N^2)矩阵向量乘，比N皇后更有替代空间。</li></ul></div>
+<h4>局限与阅读提醒</h4><ul><li>8×8实验只用标量能量做搜索，未展示加速；所提并行读出未测试，相位掩模制备时间未测。</li><li>读出时间要求为乐观估计且未测光学读出时间；搜索与成功率仿真限于N≤20；保留读数会带来向下偏置并降低接受率，平均不能消除系统误差。</li></ul></article></section><section id="topic"><h2><span class="no">04</span>今日专题</h2><div class="topic"><h3>物理模型、离线标定与在线监测的协同：四类光学系统的工程取舍</h3><p>当天4篇样本共享一条线索：高性能光学系统需要把可测物理模型、离线标定与有限在线监测结合。VUV腔方案中，输入镜R=90.04%需匹配未镀膜晶体Fresnel损耗，使增强因子达7.54，接近最大值7.69；测试在真空加臭氧吹扫下进行，但1 h内VUV下降10.5%，说明静态匹配不足以保障长期功率。多纤扫描方案把差异留给后标定：500 Hz谐振、逐纤实测螺旋轨迹、20–350 µs触发延迟和毫秒起振延迟需预畸变与同步补偿，适合低帧率但紧凑的大面积投影，拼接面积达92.3 cm²。可编程光子方案用精确可微MZI–微环模型无标签训练再经LSQ细修，并用800谱标定含73个参数的仿真芯片，适合高表达电路离线整定；模型漏项会反映在残差中。SLM伊辛机方案说明读出采集次数与存储策略会改变算法排序，8×8仅验证标量能量搜索，并行读出与加速未实测。工程建议（推断）：先以标定残差、重复性和端到端时延筛选模型；把高维搜索和光谱整定移到离线，在线只保留低维漂移、时延与污染补偿；验收同时看峰值指标、小时级稳定性及每步读出或整定成本。</p><div class="sources"><a href="#paper-2612.10887">面向²²⁹Th核钟的高功率全固态连续波真空紫外激光器</a> · <a href="#paper-2612.11258">用于可扩展激光投影的多路复用光纤扫描架构</a> · <a href="#paper-2612.10367">神经网络控制光子集成电路的任意光谱合成：数值研究</a> · <a href="#paper-2612.10119">测量驱动光子优化的精度、记忆与读出设计</a></div></div></section></main>
+<footer style="max-width:1000px;margin:48px auto 0;padding:22px 24px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span style="font-weight:700;letter-spacing:.12em;color:var(--ink)">LASER / OPTICS LAB</span><span>激光与光学设计日报 · 内容由模型辅助整理，关键数字请回原文核对</span></footer>
+<script>const search=document.querySelector('#search'); if(search) search.addEventListener('input',()=>{
+ const q=search.value.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{el.hidden=!el.dataset.search.toLowerCase().includes(q)});
+});</script></body></html>
